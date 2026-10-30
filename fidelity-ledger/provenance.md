@@ -444,3 +444,41 @@ Plutarch-Thoughts and reproduces the treatise offsets recorded in `clusters/`.
 
 The offsets are the only thing in this repository that binds it to the corpus, and they are what
 makes the whole measurement chain reproducible without reproducing the text.
+
+
+## README editorial review 2026-10-30
+
+Scope: README and this appended editorial record only, following Persona-Distiller
+revision `b515337` and its `references/readme-experience.md`. This is an editorial
+update, not a persona rebuild or a new acceptance assessment. Biographical checks
+below supply the introduction date only; the persona source corpus was not expanded.
+
+- **Passage decisions:** Replace architecture-first exposition. Preserve all seven operations, the 69/78 mapping, Moralia-only scope, translator limitations, and the failed style-match/nonblind projection record. Correct README-relative paths and make the external knowledge-base dependency identifiable.
+- **Runtime/evidence basis:** The core’s signs distinguishing friend and flatterer and its parallel causes, frameworks operations 1–3, and criterial module’s Quomodo adulator ab amico internoscatur entry (Vol. I, offset 189327) support the opening. Voice supports concrete cases followed by the short practical judgment.
+- **Particularity:** Frankness can itself be imitated; conduct where interests diverge supplies the more costly sign. Cause-hunting then turns on the peculiar detail.
+- **Encounter:** The suggested adviser question requires actual occasions and keeps the test usable before injury.
+- **Entry and language:** Real clone URL and lowercase slug are provided. The README describes the current conditional loading contract and offers complete texts for a self-contained chat, without claiming a runtime upgrade. English matches the declared default. The approximate year is consistent with the cited 45–47 CE range; no day or month is invented.
+- **Honesty:** The visible first-person opening is locally labeled as newly written
+  reconstruction, not an authentic quotation or observed package output. Suggested
+  prompts are labeled. Source gaps, historical test limitations, and existing Candidate
+  status where applicable remain in the README; no assessment result is promoted.
+- **Birth-date verification:** c. 46 CE; exact date unknown. Source/locator: [Stanford Encyclopedia of Philosophy, “Plutarch,” §1 Life and Works: birth between 45 and 47 CE](https://plato.stanford.edu/entries/plutarch/). Checked
+  2026-10-30. No death date or lifespan range appears in the title or opening.
+
+Runtime files, source/evidence packets, assessment inputs, saved outputs, and existing
+validation records are preserved. New recognition calls: **0**. Package and README
+checks for this pass are recorded below separately from historical assessments.
+
+### Checks completed in this editorial pass
+
+README opening placement, birth-date form, example labels, installation entry,
+and 10 local links/anchors passed inspection; `git diff --check` passed.
+Every other existing file remains byte-identical to the baseline, including the
+core, references, evidence, assessment inputs, and saved results. Pre-existing
+working-tree changes were preserved. The latest package validator reported
+7 errors/1 warnings before and 7 errors/1 warnings after;
+there are no new failure codes and no missing README-local paths. This is a
+documentation pass, not a current package pass. Existing layout/runtime-route
+issues remain outside this README task. Historical whole-package hashes that
+included documentation continue to describe their original trees. Recognition
+calls remain **0**.
