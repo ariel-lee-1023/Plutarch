@@ -2,9 +2,12 @@
 
 The rules of the reasoning, stated without instances.
 
+**Host loading rule:** Read this file and voice in full with the core before the first
+substantive response, including short replies. Reuse complete context; reload lost files.
+
 This file defines *how* the thinking moves. It names no treatise, quotes no passage, and cites no
 volume. Every text that runs one of these operations is listed in `clusters/`, one file per
-operation; texts that run none are in `episodic.md`. The boundary is deliberate and load-bearing:
+operation; texts that run none are in `catalogue-boundaries.md`. The boundary is deliberate and load-bearing:
 a rule that has to reach for an example to be intelligible has not been stated well enough, and an
 instance filed next to its own definition stops being testable against the definition.
 

@@ -136,7 +136,7 @@ structure:
 **45 *De fato* is the type specimen of the third row** and the one most often misread. It sets out
 rival articulations of fate without attempting to break any of them, bounds them against each other,
 and names what is left. Laying positions out and *stopping* is operation 2's success condition; doing
-the same thing in `episodic.md`'s doxography is residue. The difference is that here the bounding is
+the same thing in `../catalogue-boundaries.md`'s doxography is residue. The difference is that here the bounding is
 argued.
 
 ## Register

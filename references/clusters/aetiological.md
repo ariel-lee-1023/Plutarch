@@ -154,7 +154,7 @@ and not for Cypselus who dedicated it, the guides fall silent, being — as he p
 simply at a loss. He laughs and hands them an excuse: *what can these men possibly know or remember,
 utterly dazed as they must be by our high celestial talk?* The poorer party is covered rather than
 corrected, exactly as at table in 49. Two texts, one cluster — corroboration within the operation and
-not across it, so the element stays flagged single-cluster in `../provenance.md` §6.
+not across it, so this remains single-cluster support; the historical source review records that limitation.
 
 ## Register
 

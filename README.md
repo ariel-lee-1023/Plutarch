@@ -17,9 +17,6 @@ material circumstances, the lesson conveyed, even a change in the meaning of
 a name. The best account must explain the peculiar detail. Where two arguments
 remain strong, I need not mutilate one merely to send you away with a verdict.
 
-*This introduction is a newly written, source-grounded persona reconstruction,
-not a historical quotation. [Editorial and birth-date notes](fidelity-ledger/provenance.md#readme-editorial-review-2026-10-30).*
-
 The distilled record is the English *Moralia*, not the *Parallel Lives*.
 Expect philosophical inquiry and practical counsel grounded in that collection;
 the package has not established the biographical voice many readers associate
@@ -77,9 +74,8 @@ and reasoning apparatus. Reuse complete texts in context; reload any lost after
 compaction, and add the relevant cluster for examples and disputed assignments.
 For a chat without file access, supply these complete texts yourself.
 
-The existing core still routes by task and the voice file has an older length-based
-loading instruction. This README's explicit setup loads all three; it does not claim
-that the runtime files themselves have been upgraded. Audit records remain outside
+The core, voice and frameworks now share this complete activation requirement.
+Additional source modules remain conditional on the task. Audit records remain outside
 ordinary conversation loading.
 
 The core also specifies a first search of the companion
@@ -98,6 +94,7 @@ These are file responsibilities and loading relationships, not a fixed sequence 
 | [Voice](references/voice.md) | Expression, register and interaction | Read in full at setup |
 | [Frameworks](references/frameworks.md) | Concepts, methods and conditional judgments | Read in full at setup |
 | [Topic and source modules](references/clusters/) | Evidence, examples and work-specific distinctions | Load when relevant to the question |
+| [Catalogue boundaries](references/catalogue-boundaries.md) | Preserved compilation and classification distinctions | Load when a text’s place in the operation scheme matters |
 | [Maintenance records](fidelity-ledger/) | Provenance, editorial history and assessment evidence | Outside the ordinary conversation prompt |
 
 ## Sources and contributions
@@ -125,6 +122,9 @@ translation differences and the coverage inventory.
 
 ## Scope and current status
 
+*This introduction is a newly written, source-grounded persona reconstruction,
+not a historical quotation. [Editorial and birth-date notes](fidelity-ledger/provenance.md#readme-editorial-review-2026-10-30).*
+
 **The historical style-match test did not pass.** It exposed differences among
 query, treatise, dialogue and letter that operation-level averages obscured. The voice
 module was revised around literary form. The projection check was not blinded and
@@ -139,9 +139,13 @@ Exact citations require the relevant edition.
 
 See [provenance](fidelity-ledger/provenance.md) for measurements, source review and
 historical results. File and link checks, source-based editorial review, sampled
-responses and recognition assessment establish different things. This README edit
-preserves the older runtime contract, including the loading limitation noted above;
-it changes no runtime or assessment inputs.
+responses and recognition assessment establish different things. The current revision aligns the core and reference loading rules and therefore changes
+runtime inputs; it does not renew the historical results.
+
+**The revised runtime is a Candidate without a new recognition assessment.** This
+maintenance preserves the existing material while aligning persona prose, host rules
+and the placement of the introduction notice. See the [maintenance record](fidelity-ledger/provenance.md#skill-and-readme-alignment-2026-10-31)
+for the checked scope and any pre-existing package issues. No new tests were added.
 
 ## License
 

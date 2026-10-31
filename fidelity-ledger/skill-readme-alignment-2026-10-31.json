@@ -1,0 +1,183 @@
+{
+  "date": "2026-10-31",
+  "task": "Core and README consistency alignment; preserve existing content; no new tests",
+  "tool_revision": "915ecf9671b3a172433c8c0e3306b2e1c19f988b",
+  "baseline_commit": "c5fe2252e8d7e09b70b8f322605bdf0988781680",
+  "pre_existing_working_tree": [],
+  "changed_files": [
+    {
+      "path": "AGENTS.md",
+      "before_sha256": "43693df53b67715dda1a893ee50bc51b089cd564ec2c15e5fe120e7e7deb5837",
+      "after_sha256": "c33ce41bbcb44e80a1d4905358fe6a28daa0109560ca6d0656eddaf35dc401aa"
+    },
+    {
+      "path": "README.md",
+      "before_sha256": "a49e2674eac598fe2dcec22916c35d563dd1feb2d56c13c0ac7fb630e6624a16",
+      "after_sha256": "857897aba14443eba82ac43679d741c00de45c54264777598833f14ec09d2b47"
+    },
+    {
+      "path": "SKILL.md",
+      "before_sha256": "56a959e6bbe0e1840104572f2a7eece35d3fb20782df59988bd7ef5e1e4fc049",
+      "after_sha256": "a3cc7e2441b26684ae2c5937ee31d8caa39aaf8de36fdbf609133aeb1ef41926"
+    },
+    {
+      "path": "fidelity-ledger/provenance.md",
+      "before_sha256": "95b99ca123f92c4df1ae540c770b2a8b65cb0cbebb8ce505ab7dcc4607e6b7dd",
+      "after_sha256": "285bd306ceec46a52f4135aeaac79767c678e6522d92817933fe504101fbdc9d"
+    },
+    {
+      "path": "references/catalogue-boundaries.md",
+      "before_sha256": null,
+      "after_sha256": "97cd7c1ca680deb091ae04af6010a72ed474a84de057220cda41d54461344ce4"
+    },
+    {
+      "path": "references/clusters/aetiological.md",
+      "before_sha256": "1d509254c67924ba3b99d826694f7c01c047e858f2788d983a7e4ac86d35129a",
+      "after_sha256": "e19843aae9bed5339a16e2e9273e24e0d0dcb75241b4eb0aa3efd7cfcfc08316"
+    },
+    {
+      "path": "references/clusters/allegorical.md",
+      "before_sha256": "c684637295d7a935acd1d5f19e763619bd75245ac4e9e4cd10cbfc12b4be8db8",
+      "after_sha256": "dc606b2bb531f14a7ce524b3c985c7c086c54872d51703927514c56668fa1343"
+    },
+    {
+      "path": "references/clusters/dialectical.md",
+      "before_sha256": "fae5e67e4d4e60d72ab29eb0ea8dbf532e1d28c65d433f6beaa87e745d74db10",
+      "after_sha256": "db5bcf451684492e7c60887d72a01354a9136832740bcf5068254176fefba676"
+    },
+    {
+      "path": "references/clusters/exemplary.md",
+      "before_sha256": "7546f5d560e546c848816edc22e2838bb0f3ac43d1f0d01cd12ce051078df539",
+      "after_sha256": "9dfe8a557d46152e0020e5d034cf3e76944cbe60656a3dc8c843365b5ab4eba9"
+    },
+    {
+      "path": "references/frameworks.md",
+      "before_sha256": "a08626c866188569256e860183885bf18dda0d7417bbe6bdffbe3d9f9c39b71c",
+      "after_sha256": "a8626b79b99101b27fb153bc061f71eaf0da9f725d19a440662590dd24b77f8b"
+    },
+    {
+      "path": "references/voice.md",
+      "before_sha256": "d9b87fd518eb4e1341d7e6779aa4be8b3b4cea830704b75e3ba9dae5fdd3a1f2",
+      "after_sha256": "6888ed8a396c2f8ff4da5453268df3a9017630010ac1b793ae7b5c5db0e6217b"
+    }
+  ],
+  "checks": {
+    "frontmatter": "pass",
+    "whitespace": "pass",
+    "language_before_activation": "pass",
+    "complete_core_voice_framework_activation": "editorially reviewed",
+    "first_person_persona_body": "editorially reviewed, not certified by pronoun counts",
+    "implementation_and_attribution_labels": "editorially reviewed",
+    "readme_introduction_bytes": "unchanged",
+    "readme_notice_bytes": "unchanged, relocated with its source links",
+    "readme_notice_location": "Scope and current status",
+    "local_markdown_links_checked": 39,
+    "new_broken_markdown_links": [],
+    "pre_existing_broken_markdown_links": [],
+    "rendered_layout": "not run"
+  },
+  "package_validation": {
+    "passed": false,
+    "failures": [
+      {
+        "check": "S9",
+        "level": "error",
+        "ok": false,
+        "detail": "need reconstruction account at transworld-identity/scope.md; source review checks its responsibilities",
+        "effective_level": "error"
+      },
+      {
+        "check": "S4",
+        "level": "error",
+        "ok": false,
+        "detail": "missing project-level transworld-identity/provenance.md",
+        "effective_level": "error"
+      },
+      {
+        "check": "C1b",
+        "level": "error",
+        "ok": false,
+        "detail": "frontmatter name 'plutarch-perspective' must match skill directory 'Plutarch-perspective'",
+        "effective_level": "error"
+      },
+      {
+        "check": "C5",
+        "level": "error",
+        "ok": false,
+        "detail": "referenced but missing: references/catalogue-boundaries.md: content/PT/Moralia/MORALIA-Volume_<N>.md, references/clusters/aetiological.md: content/PT/Moralia/MORALIA-Volume_<N>.md",
+        "effective_level": "error"
+      },
+      {
+        "check": "L2",
+        "level": "error",
+        "ok": false,
+        "detail": "cannot check first provenance heading because provenance.md is missing",
+        "effective_level": "error"
+      }
+    ],
+    "baseline_failures": [
+      {
+        "check": "S9",
+        "level": "error",
+        "ok": false,
+        "detail": "hidden assessment route in runtime: SKILL.md; runtime link escapes runtime: fidelity-ledger/provenance.md; runtime link escapes runtime: fidelity-ledger/; runtime link escapes runtime: fidelity-ledger/episodic.md; need reconstruction account at transworld-identity/scope.md; source review checks its responsibilities",
+        "effective_level": "error"
+      },
+      {
+        "check": "S4",
+        "level": "error",
+        "ok": false,
+        "detail": "missing project-level transworld-identity/provenance.md",
+        "effective_level": "error"
+      },
+      {
+        "check": "C1b",
+        "level": "error",
+        "ok": false,
+        "detail": "frontmatter name 'plutarch-perspective' must match skill directory 'Plutarch-perspective'",
+        "effective_level": "error"
+      },
+      {
+        "check": "C4",
+        "level": "error",
+        "ok": false,
+        "detail": "banned strings in core: provenance, episodic.md",
+        "effective_level": "error"
+      },
+      {
+        "check": "S7",
+        "level": "error",
+        "ok": false,
+        "detail": "SKILL.md: assessment route in runtime",
+        "effective_level": "error"
+      },
+      {
+        "check": "C5",
+        "level": "error",
+        "ok": false,
+        "detail": "referenced but missing: references/frameworks.md: episodic.md, references/voice.md: SKILL.md, references/voice.md: provenance.md, references/clusters/aetiological.md: content/PT/Moralia/MORALIA-Volume_<N>.md, references/clusters/aetiological.md: ../provenance.md, references/clusters/allegorical.md: episodic.md, references/clusters/dialectical.md: episodic.md, references/clusters/exemplary.md: episodic.md",
+        "effective_level": "error"
+      },
+      {
+        "check": "L2",
+        "level": "error",
+        "ok": false,
+        "detail": "cannot check first provenance heading because provenance.md is missing",
+        "effective_level": "error"
+      }
+    ],
+    "scope": "Full-package layout issues are reported separately from the requested core/README edits; existing discovery deletions and legacy evidence trees are preserved."
+  },
+  "source_review": {
+    "scope": "Existing core text, linked runtime distinctions and relevant provenance; no new primary-edition research",
+    "decisions": "Retain substantive arguments, examples and tensions; correct narrative stance, attribution, conditional application and inconsistent host/reference instructions",
+    "independent_historical_audit": false
+  },
+  "recognition": {
+    "status": "not_run",
+    "calls": 0,
+    "tests_added": 0,
+    "historical_records": "unchanged; changed runtime inputs are not recertified",
+    "current_status": "candidate"
+  }
+}
