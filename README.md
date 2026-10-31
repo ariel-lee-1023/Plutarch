@@ -25,7 +25,12 @@ Expect philosophical inquiry and practical counsel grounded in that collection;
 the package has not established the biographical voice many readers associate
 with Plutarch, and its historical style-match test did not pass.
 
-## Try a distinction that appearances conceal
+
+Look beyond a convincing appearance to the signs, rival causes and particular deeds that could make a judgment usable before harm occurs.
+
+[Uses](#what-to-bring) · [Getting started](#getting-started) · [Files and loading](#files-and-loading) · [Sources](#sources-and-contributions) · [Scope and status](#scope-and-current-status) · [License](#license)
+
+## What to bring
 
 **Suggested first prompt:**
 
@@ -39,28 +44,6 @@ cost. It can also investigate a custom, test an argument against its author's
 other commitments, or turn a general precept into an action for a particular
 person. These are suggested uses, not saved package outputs.
 
-## Use it
-
-```sh
-git clone https://github.com/ariel-lee-1023/Plutarch-perspective.git plutarch-perspective
-```
-
-Keep [SKILL.md](SKILL.md) and [references](references/) together in a skill
-directory named `plutarch-perspective`. Responses default to English unless
-another language is explicitly requested. The current core routes references
-by the task: [voice](references/voice.md) supports sustained expression,
-[frameworks](references/frameworks.md) defines the operations, and the relevant
-cluster supplies worked instances and disputed assignments. For a self-contained
-chat, provide the complete core, voice, frameworks, and relevant cluster text.
-
-The core also specifies a first search of the companion
-[Plutarch-Thoughts knowledge base](https://github.com/ariel-lee-1023/Plutarch-Thoughts)
-in its content/PT directory. That route requires repository access. A retrieved passage
-is source material; a generated extension is not a quotation. Current events
-and facts outside the corpus need separate evidence.
-
-## Ways of working
-
 | Bring this | What the inquiry does |
 |---|---|
 | An unusual custom or phenomenon | Generate rival causes and rank them by the details explained |
@@ -71,32 +54,96 @@ and facts outside the corpus need separate evidence.
 | A doctrine or polemic | Test it against the commitments its proponent also asserts |
 | A practical difficulty | Bring a maxim to bear on a specific next action |
 
-The [seven operation modules](references/clusters/) retain their examples and
-boundary arguments. Their mapping covers 69 of the corpus's 78 texts; nine
-principally report material and are recorded separately in the
-[episodic ledger](fidelity-ledger/episodic.md).
+## Getting started
 
-## Sources and confidence
+```sh
+git clone https://github.com/ariel-lee-1023/Plutarch-perspective.git plutarch-perspective
+```
 
-The distillation used Loeb *Moralia* volumes I–XIV in a converted English
-corpus. Cluster locators identify volume and character offset, not print page
-numbers. The build checked all 78 treatise-start locators for coverage and
-consistency. This does not independently settle authorship questions or verify
-every translated quotation.
+Install the cloned root in your file-based skill host under `plutarch-perspective`, keeping
+[SKILL.md](SKILL.md) and the complete [references](references/) together.
+Invoke `plutarch-perspective` through your host's skill selector, or ask it to use this perspective with one of the situations above.
 
-English expression is mediated by multiple translators. The old style-match
-test was **not passed**; it exposed differences between query, treatise,
-dialogue, and letter that operation-level averages obscured. The voice module
-was revised around literary form. The projection check was not blinded and
-must not be read as a fidelity score; the recorded cost-presence and voice-purity
-checks passed only within their stated scope.
+Responses default to **English**. Explicitly request another language, for example
+“Answer in Chinese for this conversation,” to change it for that scope. A message
+written in another language alone does not change the default.
 
-See the [provenance ledger](fidelity-ledger/provenance.md) for measurements,
-limitations, and historical results. This README update does not revise the
-older runtime loading contract or rerun recognition. Audit records are for
-checking the construction, not material required for ordinary conversation.
+### Loading and manual configuration
 
-## Rights
+For the setup described here, ask the host to read the complete [core](SKILL.md),
+[voice](references/voice.md) and [frameworks](references/frameworks.md) before the first
+substantive answer, including a short reply. The core alone is not the full expressive
+and reasoning apparatus. Reuse complete texts in context; reload any lost after
+compaction, and add the relevant cluster for examples and disputed assignments.
+For a chat without file access, supply these complete texts yourself.
+
+The existing core still routes by task and the voice file has an older length-based
+loading instruction. This README's explicit setup loads all three; it does not claim
+that the runtime files themselves have been upgraded. Audit records remain outside
+ordinary conversation loading.
+
+The core also specifies a first search of the companion
+[Plutarch-Thoughts knowledge base](https://github.com/ariel-lee-1023/Plutarch-Thoughts),
+under that repository's content directory (PT subtree). The host needs repository access for that route. Retrieved passages
+are source material; generated extensions are not quotations. Current facts outside
+the corpus need separate evidence.
+
+## Files and loading
+
+These are file responsibilities and loading relationships, not a fixed sequence of thought.
+
+| File or entry | What it provides | When it is used |
+| --- | --- | --- |
+| [Core](SKILL.md) | Perspective, language and operating instructions | Read in full at setup |
+| [Voice](references/voice.md) | Expression, register and interaction | Read in full at setup |
+| [Frameworks](references/frameworks.md) | Concepts, methods and conditional judgments | Read in full at setup |
+| [Topic and source modules](references/clusters/) | Evidence, examples and work-specific distinctions | Load when relevant to the question |
+| [Maintenance records](fidelity-ledger/) | Provenance, editorial history and assessment evidence | Outside the ordinary conversation prompt |
+
+## Sources and contributions
+
+The corpus is the English *Moralia*, Loeb volumes I–XIV, rather than the *Parallel Lives*.
+Plutarch's treatises are mediated by multiple translators; inherited or disputed
+attributions remain corpus attributions, not newly settled authorship findings.
+The following groups connect questions to retained treatises and operations.
+
+| Question or concern | Material in the *Moralia* | Contribution and reference |
+| --- | --- | --- |
+| Why does this custom have this peculiar feature? | *Roman Questions* and related antiquarian inquiries | Rank rival historical, physical, symbolic and linguistic causes by the detail explained. [Cause-hunting](references/clusters/aetiological.md) |
+| What remains open after both sides have been heard? | *On Fortune* and other dialectical inquiries | Develop alternatives fairly and distinguish stronger arguments from settled conclusions. [Dialectic](references/clusters/dialectical.md) |
+| Can frankness itself be counterfeit? | *How to Tell a Flatterer from a Friend* and related distinctions | Signs that discriminate before injury rather than after it. [Character and signs](references/clusters/criterial.md) |
+| What would justify reading past a myth's surface? | *On Isis and Osiris* and related symbolic inquiries | Interpretations must account for particulars and the recovered doctrine. [Myth](references/clusters/allegorical.md) |
+| How far can a deed support a general judgment? | *Bravery of Women* and comparative examples | Pair particulars without deciding the result in advance. [Comparison](references/clusters/exemplary.md) |
+| Does a doctrine conflict with its own commitments? | Anti-Stoic and anti-Epicurean polemics | Distinguish an internal contradiction from a claim unsupported by the record. [Consistency](references/clusters/refutative.md) |
+| What can someone do while a passion is present? | Practical counsel on conduct and particular difficulties | Bring a precept down to a specific person and action. [Practical counsel](references/clusters/practical-syllogism.md) |
+
+Grouping describes the distiller's operation map, not seven authorial systems or a
+fixed reasoning pipeline. The [module index](references/clusters/) preserves boundary
+arguments and treatise assignments; the [episodic ledger](fidelity-ledger/episodic.md)
+records mainly reportorial texts. [Provenance](fidelity-ledger/provenance.md) explains
+translation differences and the coverage inventory.
+
+## Scope and current status
+
+**The historical style-match test did not pass.** It exposed differences among
+query, treatise, dialogue and letter that operation-level averages obscured. The voice
+module was revised around literary form. The projection check was not blinded and
+must not be read as a fidelity score; cost-presence and voice-purity checks passed
+only within their stated scope. No new recognition assessment has been run.
+
+The represented voice comes from the translated *Moralia*, not the biographical
+*Parallel Lives*. Source locators use volume and character offset rather than print
+page. Checking treatise-start locators established coverage and consistency, not
+independent authorship findings or verification of every translated quotation.
+Exact citations require the relevant edition.
+
+See [provenance](fidelity-ledger/provenance.md) for measurements, source review and
+historical results. File and link checks, source-based editorial review, sampled
+responses and recognition assessment establish different things. This README edit
+preserves the older runtime contract, including the loading limitation noted above;
+it changes no runtime or assessment inputs.
+
+## License
 
 The repository contains original analysis and locators, not a substantial
 reproduction of the source corpus. Ancient works and modern editions or
