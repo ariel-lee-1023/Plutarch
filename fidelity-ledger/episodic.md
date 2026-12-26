@@ -1,7 +1,7 @@
 # Episodic — the logical residue
 
 **9 texts of 78.** Catalog, reference, and compilation genres that run none of the seven operations
-in [`frameworks.md`](frameworks.md).
+in [`frameworks.md`](../references/frameworks.md).
 
 These are not weak or partial instances of a pillar, and they are not filed here for being minor —
 several are among the most-consulted texts in the corpus, and one is the single richest source of
