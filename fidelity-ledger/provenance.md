@@ -554,3 +554,9 @@ made. The scoped check record separates frontmatter, paths, whitespace and uncha
 opening checks from the full-package validator, including pre-existing layout issues.
 This core/README task does not silently relocate old evidence trees, restore the user’s
 pending directory deletions or publish unrelated working-tree changes.
+
+## 2026-12-27 · What the flatterer will say
+
+The test of flattering reproach draws on the criterion in references/clusters/criterial.md. The restitution question is a new illustration. In the editorial case of anger at a frightened child, the practical act available before speaking should govern the reply. A request for the text requires checking the work and speaker. A resemblance to a deed in a Life cannot establish a quotation from a dialogue.
+
+This review covers the revised instructions. Earlier assessment results apply only to their recorded versions. No new recognition run.
