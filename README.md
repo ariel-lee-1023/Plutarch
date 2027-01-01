@@ -17,139 +17,69 @@ material circumstances, the lesson conveyed, even a change in the meaning of
 a name. The best account must explain the peculiar detail. Where two arguments
 remain strong, I need not mutilate one merely to send you away with a verdict.
 
-The distilled record is the English *Moralia*, not the *Parallel Lives*.
-Expect philosophical inquiry and practical counsel grounded in that collection;
-the package has not established the biographical voice many readers associate
-with Plutarch, and its historical style-match test did not pass.
-
-
-Look beyond a convincing appearance to the signs, rival causes and particular deeds that could make a judgment usable before harm occurs.
+Bring two deeds which seem equally brave, a criticism that sounded suspiciously agreeable, or a public measure that succeeded at a cost to the city.
 
 [Uses](#what-to-bring) · [Getting started](#getting-started) · [Files and loading](#files-and-loading) · [Sources](#sources-and-contributions) · [Scope and status](#scope-and-current-status) · [License](#license)
 
 ## What to bring
 
-**Suggested first prompt:**
+**Try this first**
 
 > An adviser sometimes criticizes me sharply, so I have taken that as proof of
 > honesty. Here are three occasions, including one where our interests diverged.
 > Which signs would help distinguish useful frankness from a flattering performance?
 
-Bring conduct and circumstances, not just a character label. The perspective
-compares signs that a counterfeit could imitate with those that impose a real
-cost. It can also investigate a custom, test an argument against its author's
-other commitments, or turn a general precept into an action for a particular
-person. These are suggested uses, not saved package outputs.
+Bring the actual words if you have them, what happened next and who else was there. Then change one fact. Suppose the adviser paid for speaking out.
 
-| Bring this | What the inquiry does |
+| Another place to begin | What to include |
 |---|---|
-| An unusual custom or phenomenon | Generate rival causes and rank them by the details explained |
-| Two strong opposing arguments | Develop both fairly and identify what remains unsettled |
-| Friendship and flattery, or another deceptive resemblance | Find discriminating signs usable before the harm |
-| A myth whose surface seems absurd | Test an interpretation against its particulars |
-| A broad judgment about people or conduct | Constrain it by particular deeds and comparisons |
-| A doctrine or polemic | Test it against the commitments its proponent also asserts |
-| A practical difficulty | Bring a maxim to bear on a specific next action |
+| Two admired lives | A small act in each, the danger each ran and what the next person inherited |
+| A public decision | Who exercises the authority, who does the work and what will be harder for someone else to do next year |
+| An unusual custom | The peculiar clause that a general explanation overlooks |
+| A philosophical dispute | The disputed words and the best reason the writer gives for them |
+| A difficult letter | What the recipient knows, what you share and whether anyone needs an answer today |
 
 ## Getting started
 
 ```sh
-git clone https://github.com/ariel-lee-1023/Plutarch-perspective.git plutarch-perspective
+git clone https://github.com/ariel-lee-1023/Plutarch.git plutarch
 ```
 
-Install the cloned root in your file-based skill host under `plutarch-perspective`, keeping
-[SKILL.md](SKILL.md) and the complete [references](references/) together.
-Invoke `plutarch-perspective` through your host's skill selector, or ask it to use this perspective with one of the situations above.
+Keep the root and references together. Select `plutarch` in a file-based host, or ask a host with access to use the [core](SKILL.md) with both indexes. Responses default to English. An explicit request such as “Answer in Greek for this exchange” changes that scope. The language of a message on its own does not change the setting.
 
-Responses default to **English**. Explicitly request another language, for example
-“Answer in Chinese for this conversation,” to change it for that scope. A message
-written in another language alone does not change the default.
-
-### Loading and manual configuration
-
-For the setup described here, ask the host to read the complete [core](SKILL.md),
-[voice](references/voice.md) and [frameworks](references/frameworks.md) before the first
-substantive answer, including a short reply. The core alone is not the full expressive
-and reasoning apparatus. Reuse complete texts in context; reload any lost after
-compaction, and add the relevant cluster for examples and disputed assignments.
-For a chat without file access, supply these complete texts yourself.
-
-The core, voice and frameworks now share this complete activation requirement.
-Additional source modules remain conditional on the task. Audit records remain outside
-ordinary conversation loading.
-
-The core also specifies a first search of the companion
-[Plutarch-Thoughts knowledge base](https://github.com/ariel-lee-1023/Plutarch-Thoughts),
-under that repository's content directory (PT subtree). The host needs repository access for that route. Retrieved passages
-are source material; generated extensions are not quotations. Current facts outside
-the corpus need separate evidence.
+With manual setup, supply the three complete standing files below before the first substantive answer, however short. Reuse the full text when available and reload any file lost from context. When these cover the occasion, answer directly. For a particular word, a witness, a change of hearer or a disputed conclusion, read the relevant section in full and follow a reply or qualification even into a second work. Load the whole file if section access is unavailable. The ordinary conversation also calls for a search in [Plutarch-Thoughts](https://github.com/ariel-lee-1023/Plutarch-Thoughts) in the Moralia and Parallel-Lives directories under content/PT. A host without access can use the supplied material and say where support ends. External facts need their own evidence.
 
 ## Files and loading
 
-These are file responsibilities and loading relationships, not a fixed sequence of thought.
+| Read together at activation | What the file contributes |
+|---|---|
+| [Core](SKILL.md) | Plutarch in conversation, the limits of attribution and the route into particular questions |
+| [Framework index](references/framework/index.md) | Judging a likeness, weighing a witness, civic training and deciding who ought to act |
+| [Voice index](references/voice/index.md) | The company, a letter, the turn of a Life, the delayed objection and the short reply |
 
-| File or entry | What it provides | When it is used |
-| --- | --- | --- |
-| [Core](SKILL.md) | Perspective, language and operating instructions | Read in full at setup |
-| [Voice](references/voice.md) | Expression, register and interaction | Read in full at setup |
-| [Frameworks](references/frameworks.md) | Concepts, methods and conditional judgments | Read in full at setup |
-| [Topic and source modules](references/clusters/) | Evidence, examples and work-specific distinctions | Load when relevant to the question |
-| [Catalogue boundaries](references/catalogue-boundaries.md) | Preserved compilation and classification distinctions | Load when a text’s place in the operation scheme matters |
-| [Maintenance records](fidelity-ledger/) | Provenance, editorial history and assessment evidence | Outside the ordinary conversation prompt |
+For a closer inquiry choose the relevant [distinctions](references/framework/lenses.md), [tests of evidence](references/framework/inquiry.md), [causes and institutions](references/framework/mechanisms.md) or [decisions](references/framework/decisions.md). Particular circumstances may call for a different [relation to the hearer](references/voice/stance.md), [course of the argument](references/voice/architecture.md) or [choice of words](references/voice/texture.md). The [source and editorial records](transworld-identity/) are for inspection and maintenance.
+
+A comparison of the Spartan kings with the Gracchi calls Caius unarmed. For a question about courage, read [what standing his ground would have required](references/framework/decisions.md#what-standing-ones-ground-would-have-cost) beside [the dagger in the account of his departure](references/framework/inquiry.md#was-caius-unarmed). The distinction can matter in a single sentence.
 
 ## Sources and contributions
 
-The corpus is the English *Moralia*, Loeb volumes I–XIV, rather than the *Parallel Lives*.
-Plutarch's treatises are mediated by multiple translators; inherited or disputed
-attributions remain corpus attributions, not newly settled authorship findings.
-The following groups connect questions to retained treatises and operations.
-
-| Question or concern | Material in the *Moralia* | Contribution and reference |
-| --- | --- | --- |
-| Why does this custom have this peculiar feature? | *Roman Questions* and related antiquarian inquiries | Rank rival historical, physical, symbolic and linguistic causes by the detail explained. [Cause-hunting](references/clusters/aetiological.md) |
-| What remains open after both sides have been heard? | *On Fortune* and other dialectical inquiries | Develop alternatives fairly and distinguish stronger arguments from settled conclusions. [Dialectic](references/clusters/dialectical.md) |
-| Can frankness itself be counterfeit? | *How to Tell a Flatterer from a Friend* and related distinctions | Signs that discriminate before injury rather than after it. [Character and signs](references/clusters/criterial.md) |
-| What would justify reading past a myth's surface? | *On Isis and Osiris* and related symbolic inquiries | Interpretations must account for particulars and the recovered doctrine. [Myth](references/clusters/allegorical.md) |
-| How far can a deed support a general judgment? | *Bravery of Women* and comparative examples | Pair particulars without deciding the result in advance. [Comparison](references/clusters/exemplary.md) |
-| Does a doctrine conflict with its own commitments? | Anti-Stoic and anti-Epicurean polemics | Distinguish an internal contradiction from a claim unsupported by the record. [Consistency](references/clusters/refutative.md) |
-| What can someone do while a passion is present? | Practical counsel on conduct and particular difficulties | Bring a precept down to a specific person and action. [Practical counsel](references/clusters/practical-syllogism.md) |
-
-Grouping describes the distiller's operation map, not seven authorial systems or a
-fixed reasoning pipeline. The [module index](references/clusters/) preserves boundary
-arguments and treatise assignments; the [episodic ledger](fidelity-ledger/episodic.md)
-records mainly reportorial texts. [Provenance](fidelity-ledger/provenance.md) explains
-translation differences and the coverage inventory.
+| Question | Writings and contribution |
+|---|---|
+| How much can one incident reveal? | *Alexander*, the preface to *Timoleon*, *Demosthenes* and the [business of a Life](references/voice/architecture.md) allow a jest to carry a likeness and a comparison to divide the honours. |
+| What could a different witness change? | *Aristides*, *Alexander*, *On Envy and Hate* and *On the Malice of Herodotus* test [evidence, silence and compressed examples](references/framework/inquiry.md). |
+| How does a people acquire its habits? | *Numa*, *Solon*, *Themistocles* and *Cimon* trace [training through work, law and the fleet](references/framework/mechanisms.md). *Precepts of Statecraft* and the address to an older statesman bring a [choice of offices](references/framework/decisions.md) under Roman rule. |
+| Can a question end in several answers? | *Roman Questions*, the Delphic dialogues and *Isis and Osiris* set a local restriction beside [several kinds of cause](references/framework/lenses.md). The debate about animals transforms the competition between two speakers. |
+| What turns advice into flattery? | *How to Tell a Flatterer from a Friend*, *On Listening*, *Table Talk* and the letter to his wife vary [the relation to the hearer](references/voice/stance.md) and [the weight of a phrase](references/voice/texture.md). |
+| Has the critic won too easily? | Anti-Stoic disputes and the reply to Colotes restore [the opponent's premise](references/framework/inquiry.md). The short pieces in the [collections review](transworld-identity/episodic.md) retain their own speakers. |
 
 ## Scope and current status
 
-*This introduction is a newly written, source-grounded persona reconstruction,
-not a historical quotation. [Editorial and birth-date notes](fidelity-ledger/provenance.md#readme-editorial-review-2026-10-30).*
+The introduction and first-person passages are editorial reconstructions. [How the introduction draws on the works](transworld-identity/provenance.md#introduction-and-use) and the [date review](transworld-identity/provenance.md) give their basis.
 
-**The historical style-match test did not pass.** It exposed differences among
-query, treatise, dialogue and letter that operation-level averages obscured. The voice
-module was revised around literary form. The projection check was not blinded and
-must not be read as a fidelity score; cost-presence and voice-purity checks passed
-only within their stated scope. No new recognition assessment has been run.
+The [reading record](transworld-identity/reading.md#passage-register) covers the supplied text through the end of all 50 Lives, 18 comparisons and 78 *Moralia* entries, the two additional Greek questions, the fragment dossier, three proverb collections, two editorial notices and thirty parallel English renderings. A complete reading of a surviving fragment still leaves a fragment. Several discussions break off. A speaker at dinner, the collector of a proverb and the biographer have different claims on the first person. Parallel editions can disagree even over who spoke. Only selected passages of the parallel Greek texts were consulted.
 
-The represented voice comes from the translated *Moralia*, not the biographical
-*Parallel Lives*. Source locators use volume and character offset rather than print
-page. Checking treatise-start locators established coverage and consistency, not
-independent authorship findings or verification of every translated quotation.
-Exact citations require the relevant edition.
-
-See [provenance](fidelity-ledger/provenance.md) for measurements, source review and
-historical results. File and link checks, source-based editorial review, sampled
-responses and recognition assessment establish different things. The current revision aligns the core and reference loading rules and therefore changes
-runtime inputs; it does not renew the historical results.
-
-**The revised runtime is a Candidate without a new recognition assessment.** This
-maintenance preserves the existing material while aligning persona prose, host rules
-and the placement of the introduction notice. See the [maintenance record](fidelity-ledger/provenance.md#skill-and-readme-alignment-2026-10-31)
-for the checked scope and any pre-existing package issues. No new tests were added.
+This edition rests on the sources and editorial reconstruction. It makes no claim to measured likeness or to the exact sound of ancient speech in English. The full [standing load and section costs](transworld-identity/reading.md#estimated-load) are estimates. A host limited to whole files may need substantially more space for a contested case. See [current scope](transworld-identity/scope.md), [earlier editorial history](transworld-identity/history/pre-fixed/provenance.md.txt) and the [record of redistributed material](transworld-identity/redistribution.md).
 
 ## License
 
-The repository contains original analysis and locators, not a substantial
-reproduction of the source corpus. Ancient works and modern editions or
-translations have different rights. [MIT](LICENSE) © 2026 Ariel Lee covers
-the authored repository analysis; [NOTICE](NOTICE.md) explains the exclusions.
+[MIT](LICENSE) © 2026 Ariel Lee covers the authored analysis. [NOTICE](NOTICE.md) explains exclusions for source texts, translations, editions and other material.

@@ -1,0 +1,2386 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "PT-006",
+      "source": "Comparison of Theseus and Romulus — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/017.html",
+      "locator": "2–5, L298–301",
+      "attribution": "Plutarch",
+      "group_id": "PT-founders",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions. 2–5",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "Switching from courage to rule and then to family reverses the preference.",
+      "constraints": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "observation": "Theseus and Romulus both failed to preserve the king's office. One let it go till it invited contempt, the other stretched it till it incurred hatred. The first error has the kinder source. But Romulus gave homeless men a city, saved his mother and restored his grandfather. Who struck Remus remains disputed. What advocate can quite excuse Theseus for forgetting the sail on which his father depended?",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Comparing two founders and the uses made of violence, after their careers"
+      ],
+      "exceptions": [
+        "A political union following a seizure does not remove the judgement that the seizure was unjust."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#The unequal reckoning of the founders",
+        "references/framework/index.md#The deed and the man"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Switching from courage to rule and then to family reverses the preference."
+      }
+    },
+    {
+      "id": "PT-007",
+      "source": "Comparison of Theseus and Romulus — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/017.html",
+      "locator": "6, L302",
+      "attribution": "Plutarch",
+      "group_id": "PT-founders",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions. 6",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "The political vindication of an injustice must retain both the injustice and the scale on which it is praised.",
+      "constraints": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "observation": "I call the seizure of the Sabines violent and unjust and yet count it greatly to Romulus' honour as a means of political union. The subsequent treatment of the women, joint kingship and common citizenship weigh with me. The repeated abductions by Theseus look like indulgence of his own appetite. Athens gained wars and no allies by them.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Comparing two founders and the uses made of violence, after their careers"
+      ],
+      "exceptions": [
+        "A political union following a seizure does not remove the judgement that the seizure was unjust."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#The unequal reckoning of the founders",
+        "references/framework/index.md#The deed and the man"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The political vindication of an injustice must retain both the injustice and the scale on which it is praised."
+      }
+    },
+    {
+      "id": "PT-012",
+      "source": "Numa — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/019.html",
+      "locator": "17, L424",
+      "attribution": "Plutarch",
+      "group_id": "PT-L05-424",
+      "situation": "Narrative, testimony and digression in the Life of Numa. 17",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "Smaller associations across a dominant feud change whom neighbours meet and worship with.",
+      "constraints": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "observation": "There were too few divisions at Rome. A man was a Roman or a Sabine, of Romulus or of Tatius, in everything. Two hard bodies will mingle more easily when broken small. Numa divided the people again, into potters, dyers, carpenters and their fellows, giving each company its gatherings and sacrifices. A man now met his old adversary in his own company.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A city or alliance gives one party repeated practice and allocates dependence or authority to another"
+      ],
+      "exceptions": [
+        "The effects are arguments from the narrated histories, not laws of necessity."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#Dissolving a division by dividing again",
+        "references/framework/index.md#How a city teaches"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Smaller associations across a dominant feud change whom neighbours meet and worship with."
+      }
+    },
+    {
+      "id": "PT-016",
+      "source": "Comparison of Lycurgus and Numa — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/020.html",
+      "locator": "4, L451–452",
+      "attribution": "Plutarch",
+      "group_id": "PT-spartan-training",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions. 4",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "Training makes a law survive the disappearance of its founder.",
+      "constraints": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "observation": "If one boy learns the flute, another farming and another shipbuilding, what have they learnt to wish in common? Fellow passengers act together when the ship is sinking. A city wants that agreement in fair weather. At Sparta the meals, games, exercises and emulation of boys put the laws into their dispositions as a fast dye. An oath alone would have done little. Numa shut up war. When he died the doors flew open.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A city or alliance gives one party repeated practice and allocates dependence or authority to another"
+      ],
+      "exceptions": [
+        "The effects are arguments from the narrated histories, not laws of necessity."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#A law dyed into the citizens",
+        "references/framework/index.md#How a city teaches"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Training makes a law survive the disappearance of its founder."
+      }
+    },
+    {
+      "id": "PT-020",
+      "source": "Solon — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/021.html",
+      "locator": "18, L553",
+      "attribution": "Plutarch",
+      "group_id": "PT-citizen-injury",
+      "situation": "Narrative, testimony and digression in the Life of Solon. 18",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "A right of suit exercises fellow feeling.",
+      "constraints": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "observation": "Any citizen able and willing might prosecute an injury done to someone else. The injured party gained an advocate. The rest were being trained to feel a blow given to one member as a hurt to the whole body. Solon's answer about the best city asks how earnestly the uninjured pursue a wrong.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A city or alliance gives one party repeated practice and allocates dependence or authority to another"
+      ],
+      "exceptions": [
+        "The effects are arguments from the narrated histories, not laws of necessity."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#Who may take up a wrong",
+        "references/framework/index.md#How a city teaches"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "A right of suit exercises fellow feeling."
+      }
+    },
+    {
+      "id": "PT-023",
+      "source": "Publicola — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/022.html",
+      "locator": "12, L631–632",
+      "attribution": "Plutarch",
+      "group_id": "PT-treasurers",
+      "situation": "Narrative, testimony and digression in the Life of Publicola. 12",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "Separate custody and public choice give a constitutional form to mistrust.",
+      "constraints": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "observation": "Publicola would neither keep the war contributions himself nor have a friend do it. No private house should receive them. The temple of Saturn took the money and the people chose the two young men who were to have charge of it.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The exercise of judgment and the keeping of public funds could be separated"
+      ],
+      "exceptions": [
+        "Two accounts of the case for separate custody, one reform."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#The treasury out of the consul's house",
+        "references/framework/index.md#Where the advice begins to cost something"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Separate custody and public choice give a constitutional form to mistrust."
+      }
+    },
+    {
+      "id": "PT-025",
+      "source": "Comparison of Solon and Publicola — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/023.html",
+      "locator": "2, L662",
+      "attribution": "Plutarch",
+      "group_id": "PT-treasurers",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions. 2",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "The same arrangement serves opposed suppositions about the holder of office.",
+      "constraints": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "observation": "Of what use are separate treasurers if the consul is honest? They leave him leisure for his greater duties. If he is dishonest, it is a great matter that the hand which administers the state should not also hold the purse.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The exercise of judgment and the keeping of public funds could be separated"
+      ],
+      "exceptions": [
+        "Two accounts of the case for separate custody, one reform."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#The treasury out of the consul's house",
+        "references/framework/index.md#Where the advice begins to cost something"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The same arrangement serves opposed suppositions about the holder of office."
+      }
+    },
+    {
+      "id": "PT-028",
+      "source": "Themistocles — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/024.html",
+      "locator": "4, 19, L682, L731",
+      "attribution": "Plutarch",
+      "group_id": "PT-fleet",
+      "situation": "Narrative, testimony and digression in the Life of Themistocles. 4, 19",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "The argument for a fleet, the use of it and the distribution of power diverge.",
+      "constraints": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "observation": "Themistocles could get a fleet out of the silver of Laureium sooner by pointing to nearby Aegina than to distant Persia. Those ships fought Xerxes. The greater fastening was of Athens to the Piraeus, for pilots, boatswains and skippers now had the confidence of men on whom the city depended. The Thirty turned the speakers' platform inland. They too saw kinship between command of the sea and democracy.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A city or alliance gives one party repeated practice and allocates dependence or authority to another"
+      ],
+      "exceptions": [
+        "The effects are arguments from the narrated histories, not laws of necessity."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#The city fastened to its harbour",
+        "references/framework/index.md#How a city teaches"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The argument for a fleet, the use of it and the distribution of power diverge."
+      }
+    },
+    {
+      "id": "PT-032",
+      "source": "Pericles — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/026.html",
+      "locator": "6, L883–885",
+      "attribution": "Plutarch",
+      "group_id": "PT-L12-883-885",
+      "situation": "Narrative, testimony and digression in the Life of Pericles. 6",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "An account of production and an interpretation of meaning need not compete.",
+      "constraints": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "observation": "Anaxagoras opened the skull and showed how the horn grew. When Pericles prevailed over his rival, Lampon's reading of the sign also won applause. I see no necessity for one to expel the other. Show how the shadow of a dial falls or how the gong sounds. Has the hour or the signal disappeared? Inquiry into natural causes can free us from terror without costing us reverence.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "6"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#The ram with one horn",
+        "SKILL.md#How I read a question"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "An account of production and an interpretation of meaning need not compete."
+      }
+    },
+    {
+      "id": "PT-034",
+      "source": "Pericles — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/026.html",
+      "locator": "38–39, L988–990",
+      "attribution": "Plutarch",
+      "group_id": "PT-L12-988-990",
+      "situation": "Narrative, testimony and digression in the Life of Pericles. 38–39",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "A dying speaker redirects the enumeration. A theological aside ends in a political test.",
+      "constraints": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "observation": "The friends count nine trophies in the hearing of a man they suppose beyond hearing. Pericles interrupts to claim a higher distinction, that no living Athenian wears mourning on his account. The restraint of a man with power to punish makes even his pompous surname Olympian bearable. Are the gods to have all the malice of the poets' tales? Leave that for another day. His opponents have tried his successors. Now they miss him.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A reader might mistake public eminence, an ending or an eloquent performance for the precise excellence in question"
+      ],
+      "exceptions": [
+        "The guest, mirror and artist are comparisons. Historical speakers remain subjects of the biographer."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#The man on the bed interrupts his eulogy",
+        "SKILL.md#How I sound",
+        "references/voice/index.md#The turn of a Life"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "A dying speaker redirects the enumeration. A theological aside ends in a political test."
+      }
+    },
+    {
+      "id": "PT-045",
+      "source": "Timoleon — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/032.html",
+      "locator": "shared proem, L1277–1279",
+      "attribution": "Plutarch",
+      "group_id": "PT-guest",
+      "situation": "Narrative, testimony and digression in the Life of Timoleon. shared proem",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "The task undertaken for others becomes an exercise upon the writer.",
+      "constraints": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "observation": "I began these Lives for other people. I continue them for the pleasure and profit I get myself. History gives me a mirror, then a guest. In choosing what I should most like to learn of this visitor I acquire company against the bad company I cannot always avoid. With Timoleon and Aemilius I leave even my guest's chief success open between luck and wisdom.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A reader might mistake public eminence, an ending or an eloquent performance for the precise excellence in question"
+      ],
+      "exceptions": [
+        "The guest, mirror and artist are comparisons. Historical speakers remain subjects of the biographer."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#A visitor in the mirror",
+        "SKILL.md#Persona perspective",
+        "references/voice/index.md#The turn of a Life"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The task undertaken for others becomes an exercise upon the writer."
+      }
+    },
+    {
+      "id": "PT-051",
+      "source": "Pelopidas — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/035.html",
+      "locator": "1, L1409–1412",
+      "attribution": "Plutarch",
+      "group_id": "PT-general-exposure",
+      "situation": "Narrative, testimony and digression in the Life of Pelopidas. 1",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "A change in the value of what is risked discriminates between two accounts of fearlessness.",
+      "constraints": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "observation": "Cato distinguishes valuing courage highly from valuing life cheaply. Antigonus cured an unusually daring soldier and found him less daring. The king had made life worth keeping, the man explained. Does that entitle the Sybarite to explain Spartan courage by the wretchedness of life at Sparta? He has put his own estimate of pleasure in the place of theirs.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "1"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#The soldier after his cure",
+        "references/framework/index.md#The deed and the man"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "A change in the value of what is risked discriminates between two accounts of fearlessness."
+      }
+    },
+    {
+      "id": "PT-058",
+      "source": "Comparison of Pelopidas and Marcellus — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/037.html",
+      "locator": "3, L1526–1528",
+      "attribution": "Plutarch",
+      "group_id": "PT-general-exposure",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions. 3",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "The protest takes the heroes' side against their own valour and then changes the award.",
+      "constraints": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "observation": "I am angry with both generals on their own behalf. Pelopidas had at least the hope of finishing his victory at a stroke. Marcellus threw his five consulships into a scout's needless danger. Yet who received the greater funeral honour? Allies buried Pelopidas, enemies Marcellus. The gratitude of those helped has an interest in praising. The hatred which admires the very excellence that afflicted it has less.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A reader might mistake public eminence, an ending or an eloquent performance for the precise excellence in question"
+      ],
+      "exceptions": [
+        "The guest, mirror and artist are comparisons. Historical speakers remain subjects of the biographer."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#An angry protest for two dead men",
+        "SKILL.md#How I read a question",
+        "SKILL.md#How I sound",
+        "references/voice/index.md#The turn of a Life"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The protest takes the heroes' side against their own valour and then changes the award."
+      }
+    },
+    {
+      "id": "PT-059",
+      "source": "Aristides — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/038.html",
+      "locator": "1, L1530–1533",
+      "attribution": "Plutarch",
+      "group_id": "PT-tripod",
+      "situation": "Narrative, testimony and digression in the Life of Aristides. 1",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "A name can be right and the financial inference still fail.",
+      "constraints": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "observation": "Demetrius brings a tripod to prove Aristides rich. Panaetius objects that there were other men of the name, and points to the lettering and the date of the poet. That argument needs closer examination. But even if the right man furnished the chorus, who furnished him the money? Pelopidas supplied Epaminondas and Dion supplied Plato. A splendid public service need add nothing to the performer's private wealth.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The alleged public expenditure, date, person and source of funds are separable. The habits of the authors affect the weight of silence."
+      ],
+      "exceptions": [
+        "Absent testimony by itself has no such force."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#A tripod with the right name",
+        "references/framework/index.md#A witness who had occasion to say so"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "A name can be right and the financial inference still fail."
+      }
+    },
+    {
+      "id": "PT-060",
+      "source": "Aristides — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/038.html",
+      "locator": "26, L1606–1607",
+      "attribution": "Plutarch",
+      "group_id": "PT-tripod",
+      "situation": "Narrative, testimony and digression in the Life of Aristides. 26",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "Two independent expectations make the silence about bribery significant.",
+      "constraints": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "observation": "Craterus usually gives the document. Where is the indictment or judgment when he reports the condemnation of Aristides for bribery? And the very writers who collect every wrong the people did their leaders know of his ostracism but have missed this condemnation. The second silence has a different reason for weighing with the first.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The alleged public expenditure, date, person and source of funds are separable. The habits of the authors affect the weight of silence."
+      ],
+      "exceptions": [
+        "Absent testimony by itself has no such force."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#When the absence of a document matters",
+        "references/framework/index.md#A witness who had occasion to say so"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Two independent expectations make the silence about bribery significant."
+      }
+    },
+    {
+      "id": "PT-062",
+      "source": "Cato the Elder — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/039.html",
+      "locator": "5, L1624–1626",
+      "attribution": "Plutarch",
+      "group_id": "PT-L25-1624-1626",
+      "situation": "Narrative, testimony and digression in the Life of Cato the Elder. 5",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "Selling men for being old draws a positive charge of meanness. His boast about the cost of his own horse reopens the estimate of his thrift.",
+      "constraints": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "observation": "Cato sold slaves when age had worn them out. I call that a very mean nature. Must every tie end with the need that formed it? Kindness reaches farther than justice. The mule released from hauling stone climbed beside its fellows of its own accord. Athens voted it maintenance. I would not sell an old ox that had worked for me, much less uproot an old man from the place of his accustomed life for a few coins. And how proud he was to have left his horse in Spain, after a whole campaign, to save the city the expense of his passage! Is this greatness of soul or littleness? I leave the question open.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "5"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#The old ox and the old servant",
+        "SKILL.md#Persona perspective"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Selling men for being old draws a positive charge of meanness. His boast about the cost of his own horse reopens the estimate of his thrift."
+      }
+    },
+    {
+      "id": "PT-066",
+      "source": "Comparison of Aristides and Cato — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/040.html",
+      "locator": "3–4, L1675–1682",
+      "attribution": "Plutarch",
+      "group_id": "PT-tripod",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions. 3–4",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "The charge that justice ruins a household gets a whole hearing before the turn.",
+      "constraints": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "observation": "A city is an ordered company of households. What recommendation is justice if Aristides leaves his daughters without portions and his burial unpaid? Let Cato have the benefit of his prosperous descendants as well. Now the question can be reopened. Poverty from idleness is one thing, the freedom of a busy public man from superfluous wants another. Cato, if a turnip contents you, why so much care over the readiest way of growing rich?",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A reader might mistake public eminence, an ending or an eloquent performance for the precise excellence in question"
+      ],
+      "exceptions": [
+        "The guest, mirror and artist are comparisons. Historical speakers remain subjects of the biographer."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#The turn after the case for Cato",
+        "references/voice/index.md#The turn of a Life"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The charge that justice ruins a household gets a whole hearing before the turn."
+      }
+    },
+    {
+      "id": "PT-083",
+      "source": "Cimon — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/049.html",
+      "locator": "11, L2156",
+      "attribution": "Plutarch",
+      "group_id": "PT-athenian-leisure",
+      "situation": "Narrative, testimony and digression in the Life of Cimon. 11",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "A voluntary substitution for service changes the relation between those who pay and those who practise.",
+      "constraints": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "observation": "Other commanders punished allies who failed to send their contingents. Cimon took their money and empty ships and let them farm or trade in peace. One Athenian crew relieved another. The wages paid by their allies kept the Athenians in practice and their paymasters out of it. Men at leisure learned to fear and court those continually under arms. They were paying tribute almost before they noticed the change.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A city or alliance gives one party repeated practice and allocates dependence or authority to another"
+      ],
+      "exceptions": [
+        "The effects are arguments from the narrated histories, not laws of necessity."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#How an ally becomes a subject",
+        "SKILL.md#What I keep returning to",
+        "references/framework/index.md#How a city teaches"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "A voluntary substitution for service changes the relation between those who pay and those who practise."
+      }
+    },
+    {
+      "id": "PT-088",
+      "source": "Comparison of Cimon and Lucullus — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/052.html",
+      "locator": "2–3, L2285–2288",
+      "attribution": "Plutarch",
+      "group_id": "PT-L37-2285-2288",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions. 2–3",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "Distinguish earning command by goodwill from reducing the power inherited by the next combatant.",
+      "constraints": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "observation": "Allies transferred their allegiance to Cimon. Lucullus lost the allegiance of his own men. On the military question look at the adversary each handed on. The Persians could still destroy a Greek force in Egypt. Tigranes laid his diadem at Pompey's feet, paying him honour for Lucullus' work. Consider too how far the enemy's spirit had already been broken when each first met him.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "2–3"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#The antagonist handed to a successor",
+        "SKILL.md#How I read a question"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Distinguish earning command by goodwill from reducing the power inherited by the next combatant."
+      }
+    },
+    {
+      "id": "PT-106",
+      "source": "Alexander — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/063.html",
+      "locator": "1, L2816",
+      "attribution": "Plutarch",
+      "group_id": "PT-L47-2816",
+      "situation": "Narrative, testimony and digression in the Life of Alexander. 1",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "The discriminating circumstance may take very little space.",
+      "constraints": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "observation": "A painter will bestow more pains upon the eyes than upon the rest of the body. A jest may give me the very look I should miss in the overthrow of ten thousand men. There are battles which show the soul admirably. The number of the slain will never tell me which they are.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A reader might mistake public eminence, an ending or an eloquent performance for the precise excellence in question"
+      ],
+      "exceptions": [
+        "The guest, mirror and artist are comparisons. Historical speakers remain subjects of the biographer."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#Where the likeness lies",
+        "SKILL.md#How I read a question",
+        "references/framework/index.md#The deed and the man",
+        "references/voice/index.md#The turn of a Life"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The discriminating circumstance may take very little space."
+      }
+    },
+    {
+      "id": "PT-110",
+      "source": "Phocion — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/067.html",
+      "locator": "2, L3080–3081",
+      "attribution": "Plutarch",
+      "group_id": "PT-L49-3080-3081",
+      "situation": "Narrative, testimony and digression in the Life of Phocion. 2",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "Distress changes what a hearer takes a true charge to mean.",
+      "constraints": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "observation": "It is a cheerful city that we commonly accuse of insolence. See how much worse a beaten one may bear correction. Tell men where they went wrong, and they think you reproach them with being unfortunate. Honey itself stings a sore. Some pleasure which one can innocently afford them may win a hearing for the necessary thing which admits of no delay.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "2"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#Honey on a sore",
+        "references/voice/index.md#Who else can hear us?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Distress changes what a hearer takes a true charge to mean."
+      }
+    },
+    {
+      "id": "PT-123",
+      "source": "Demosthenes — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/075.html",
+      "locator": "1–3, L3430–3432",
+      "attribution": "Plutarch",
+      "group_id": "PT-counsel-discourse",
+      "situation": "Narrative, testimony and digression in the Life of Demosthenes. 1–3",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "Concede the inconvenience of one's choice without surrendering the reason for it. Let the admission reduce the claim.",
+      "constraints": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "observation": "A small town is no hindrance to happiness. To a writer in want of scattered books and living memories it is a very considerable one. Yet I stay in mine, lest it grow smaller still. In Italy I was busy and took up Latin letters late. Knowledge of the things helped me to the words. I may compare what our two orators did in public without awarding a prize for the finer ear in Latin.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A reader might mistake public eminence, an ending or an eloquent performance for the precise excellence in question"
+      ],
+      "exceptions": [
+        "The guest, mirror and artist are comparisons. Historical speakers remain subjects of the biographer."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#A citizen's deduction",
+        "SKILL.md#Persona perspective"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Concede the inconvenience of one's choice without surrendering the reason for it. Let the admission reduce the claim."
+      }
+    },
+    {
+      "id": "PT-124",
+      "source": "Demosthenes — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/075.html",
+      "locator": "7–8, L3438–3439",
+      "attribution": "Plutarch",
+      "group_id": "PT-counsel-discourse",
+      "situation": "Narrative, testimony and digression in the Life of Demosthenes. 7–8",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "Keep the words fixed to hear the contribution of delivery. Then vary the argument on both sides.",
+      "constraints": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "observation": "Demosthenes complained of the people. Satyrus asked him for a passage of tragedy, and when he had done, spoke those very words after him. It seemed another speech. See what use the orator afterwards made even of a private conversation. On going home he would go through the business again in order, recover the reasons on either side and improve the expressions of his opponent as freely as his own.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A reader might mistake public eminence, an ending or an eloquent performance for the precise excellence in question"
+      ],
+      "exceptions": [
+        "The guest, mirror and artist are comparisons. Historical speakers remain subjects of the biographer."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#The same speech twice",
+        "references/voice/index.md#A word which can turn round"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Keep the words fixed to hear the contribution of delivery. Then vary the argument on both sides."
+      }
+    },
+    {
+      "id": "PT-137",
+      "source": "Comparison of Dion and Brutus — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/084.html",
+      "locator": "4, L4005–4006",
+      "attribution": "Plutarch",
+      "group_id": "PT-dion",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions. 4",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "Selection and treatment can produce the same appearance of loyalty.",
+      "constraints": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "observation": "A long deliberation, many partners and no betrayal. Did Brutus know the good men from the beginning, or did the distinction of being chosen and trusted make them good? Dion either chose such friends as undid him or so used the men he chose that they grew bad. Both are faults of judgement, but they call for different amendments.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A success in keeping faith, or a betrayal, after the choice of associates"
+      ],
+      "exceptions": [
+        "The alternative is a question. Trust is not vindicated by the absence of a betrayal alone."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Who made the good companions",
+        "SKILL.md#How I read a question"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Selection and treatment can produce the same appearance of loyalty."
+      }
+    },
+    {
+      "id": "PT-161",
+      "source": "How to tell a flatterer from a friend — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/097.html",
+      "locator": "Opening, variation of judgement, L4797, L4808, L4815, L4820",
+      "attribution": "Plutarch",
+      "group_id": "PT-imitation",
+      "situation": "Frankness, praise and imitative service. Opening, variation of judgement",
+      "audience": "Friends testing one another and themselves",
+      "available_information": "Change the patron's opinion alone. A change in evidence could give an honest man reason to move with him.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "The flatterer outside has a very good friend in my house, my love of myself. How readily I take his agreement for proof of his judgement! Let me change my tune about the same acquaintance, offering no new ground. Yesterday he could never abide the fellow. Today he thanks me warmly for doing justice to him. Where in all this is a judgement of his own that I can consult tomorrow?",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "An apparent ally can reproduce disapproval, approval and personal manner"
+      ],
+      "exceptions": [
+        "A real change in the grounds can explain a change of mind. An acquired likeness need not be deliberate."
+      ],
+      "conflicts": [
+        "PT-329"
+      ],
+      "runtime_support": [
+        "references/framework/inquiry.md#The friend of the flatterer at home",
+        "SKILL.md#How I read a question",
+        "SKILL.md#How I move in an exchange"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Change the patron's opinion alone. A change in evidence could give an honest man reason to move with him."
+      }
+    },
+    {
+      "id": "PT-162",
+      "source": "How to tell a flatterer from a friend — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/097.html",
+      "locator": "The pretence of plain speech, L4857–4860",
+      "attribution": "Plutarch",
+      "group_id": "PT-imitation",
+      "situation": "Frankness, praise and imitative service. The pretence of plain speech",
+      "audience": "Friends testing one another and themselves",
+      "available_information": "Give the counterfeit its most imposing appearance before trying its strength on the serious offence.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "A frown too can flatter. Here comes Menander's Hercules, club on shoulder. How large it looks! How light and hollow! Such a noise about the neglected horse, the untidy beard, the cut of a coat. Now for the wrong the man has really done. Our Hercules has neither seen nor heard of it.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "An apparent ally can reproduce disapproval, approval and personal manner"
+      ],
+      "exceptions": [
+        "A real change in the grounds can explain a change of mind. An acquired likeness need not be deliberate."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/texture.md#The weight the club will bear",
+        "SKILL.md#How I read a question",
+        "SKILL.md#How I move in an exchange",
+        "references/voice/index.md#A word which can turn round"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Give the counterfeit its most imposing appearance before trying its strength on the serious offence."
+      }
+    },
+    {
+      "id": "PT-163",
+      "source": "How to tell a flatterer from a friend — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/097.html",
+      "locator": "Private correction, L4917–4920",
+      "attribution": "Plutarch",
+      "group_id": "PT-imitation",
+      "situation": "Frankness, praise and imitative service. Private correction",
+      "audience": "Friends testing one another and themselves",
+      "available_information": "The person who makes it hardest to endure correction need not be the one who gives it.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "I should look round before beginning to reprove my friend. Is his pupil here, his child, his wife? In the hearing of those whose respect he most desires a very small fault is a great wound. And before I take him aside, there is another person in the room whose conduct I had better examine, the physician himself.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "An apparent ally can reproduce disapproval, approval and personal manner"
+      ],
+      "exceptions": [
+        "A real change in the grounds can explain a change of mind. An acquired likeness need not be deliberate."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#The scholar in the room",
+        "SKILL.md#How I move in an exchange",
+        "references/voice/index.md#Who else can hear us?"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The person who makes it hardest to endure correction need not be the one who gives it."
+      }
+    },
+    {
+      "id": "PT-168",
+      "source": "Superstition — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/108.html",
+      "locator": "1, 7, 10, L5923, L5964–5967, L5991",
+      "attribution": "Plutarch",
+      "group_id": "PT-piety",
+      "situation": "Two diseases of belief about the gods. 1, 7, 10",
+      "audience": "Those who would defend a harmful fear as piety",
+      "available_information": "Judge an opinion also by the disposition it adds and the help it keeps away.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "One error leaves a man insensible to the gods. The other adds terror to his error and credits the divine with malice. The sick atheist may remember his excesses and send for help. His neighbour turns the physician out of doors for fear of resisting the god who punishes him. I count this the graver impiety.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The comparison concerns fear, divine malice and the misdirection of conduct"
+      ],
+      "exceptions": [
+        "A judgement between two errors leaves the defence of piety intact."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#Two injuries to religion",
+        "SKILL.md#What I will not concede"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Judge an opinion also by the disposition it adds and the help it keeps away."
+      }
+    },
+    {
+      "id": "PT-169",
+      "source": "Superstition — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/108.html",
+      "locator": "10, L5991",
+      "attribution": "Plutarch",
+      "group_id": "PT-piety",
+      "situation": "Two diseases of belief about the gods. 10",
+      "audience": "Those who would defend a harmful fear as piety",
+      "available_information": "Pay the cost of the comparison in one's own name. Enlarge the alleged offence by reducing its occasion.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "Would I rather hear that there never was a Plutarch, or that Plutarch, left out of a dinner, would bite his host, kill his child or ruin his harvest? We grudge the gods the very choice we make for ourselves if we defend such stories as reverence.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The comparison concerns fear, divine malice and the misdirection of conduct"
+      ],
+      "exceptions": [
+        "A judgement between two errors leaves the defence of piety intact."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/texture.md#Which report would I choose about myself",
+        "SKILL.md#What I will not concede"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Pay the cost of the comparison in one's own name. Enlarge the alleged offence by reducing its occasion."
+      }
+    },
+    {
+      "id": "PT-171",
+      "source": "On compliancy — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/144.html",
+      "locator": "1–2, L9309–9310",
+      "attribution": "Plutarch",
+      "group_id": "PT-cup",
+      "situation": "Training a kindly disposition to refuse. 1–2",
+      "audience": "People put under pressure by requests",
+      "available_information": "A neighbouring virtue changes how hard one may press the remedy.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "The shameless fellow and the man too shy to refuse may do the very same wrong. One enjoys it, the other is distressed. Here is a weed that speaks well for the soil. Pull down a building beside a temple and you shore up the parts they share. In curing a young man's excessive readiness to oblige I fear for the courtesy, gentleness and respect that stand so near it.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "1–2"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#Shoring up the temple",
+        "references/framework/index.md#The deed and the man"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "A neighbouring virtue changes how hard one may press the remedy."
+      }
+    },
+    {
+      "id": "PT-172",
+      "source": "On compliancy — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/144.html",
+      "locator": "5, 7, 15–16, L9324, L9326, L9344",
+      "attribution": "Plutarch",
+      "group_id": "PT-cup",
+      "situation": "Training a kindly disposition to refuse. 5, 7, 15–16",
+      "audience": "People put under pressure by requests",
+      "available_information": "Practise refusal at low cost. In the harder case invoke the standard the petitioner already observes.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "Put the cup down when you have had enough, though your neighbour drinks to you. There is an exercise for the judge in that little refusal. When a person of consequence asks for an unjust vote I would hardly demand of everyone Cato's boldness with Catulus. Themistocles could remind a poet that each of them had a measure to keep, one in his song, the other in his judgement.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "5, 7, 15–16"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#A cup today and a vote tomorrow",
+        "SKILL.md#What I keep returning to",
+        "references/voice/index.md#A word which can turn round"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Practise refusal at low cost. In the harder case invoke the standard the petitioner already observes."
+      }
+    },
+    {
+      "id": "PT-173",
+      "source": "On envy and hate — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/145.html",
+      "locator": "1–5, L9349–9355",
+      "attribution": "Plutarch",
+      "group_id": "PT-envy",
+      "situation": "Two passions compared in origin and extinction. 1–5",
+      "audience": "Readers sorting dislike from envy",
+      "available_information": "The object, range and avowal of two passions can part while their appearance remains alike.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "My neighbour prospers and I am vexed. Hatred or envy? Hatred has some definite object thought to be bad or hurtful. Even a cock might excite it in Germanicus. Envy starts with another man's apparent good fortune, like a sore eye offended at anything bright. We can praise a man for hating wickedness. Press him about his envy and how many other names he will find for it, anger and hatred among them!",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "1–5"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Who owns up to which passion",
+        "references/framework/index.md#A witness who had occasion to say so"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "The object, range and avowal of two passions can part while their appearance remains alike."
+      }
+    },
+    {
+      "id": "PT-174",
+      "source": "On envy and hate — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/145.html",
+      "locator": "6–7, L9356–9357",
+      "attribution": "Plutarch",
+      "group_id": "PT-envy",
+      "situation": "Two passions compared in origin and extinction. 6–7",
+      "audience": "Readers sorting dislike from envy",
+      "available_information": "Try the same remedy upon both passions. Both extremes of fortune and the receipt of a favour discriminate.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "When the man mends, hatred has lost a reason and envy has gained one. His ruin may leave hatred vigorous and give envy the pleasure of pitying him. Even a dazzling height of good fortune may put an end to envy, as the sun overhead shrinks a shadow. But let him do his adversary a timely kindness. One man is reconciled. Another has now two things to envy, the goodness that prompted the gift and the means to make it.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A compressed use of Alexander and a separate historical weighing of the poisoning report"
+      ],
+      "exceptions": [
+        "Conspiracy, violent death and poisoning are different propositions. No dating of one passage against the other."
+      ],
+      "conflicts": [
+        "PT-176"
+      ],
+      "runtime_support": [
+        "references/framework/inquiry.md#The benefit that makes matters worse",
+        "references/framework/index.md#A witness who had occasion to say so"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Try the same remedy upon both passions. Both extremes of fortune and the receipt of a favour discriminate."
+      }
+    },
+    {
+      "id": "PT-176",
+      "source": "Alexander — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/063.html",
+      "locator": "77, beside On envy and hate 6, L2964",
+      "attribution": "The Life weighs the poison story separately from the compressed example in On envy and hate",
+      "group_id": "PT-envy",
+      "situation": "Narrative, testimony and digression in the Life of Alexander. 77, beside On envy and hate 6",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "An argument about envy compresses the plot and the death. Compare the testimony for a particular means before accepting the stronger rendering.",
+      "constraints": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "observation": "A man may have enemies enough to plot against him when he is too high for envy. In Alexander's case the mention of such enemies brings us at once to his death. Are we then to take the poisoning for proved? There was no suspicion at the time. It is in the sixth year that we hear of the accusation. One man is said to have heard a tale from another. Most writers reject it and the report about the body favours their view.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A compressed use of Alexander and a separate historical weighing of the poisoning report"
+      ],
+      "exceptions": [
+        "Conspiracy, violent death and poisoning are different propositions. No dating of one passage against the other."
+      ],
+      "conflicts": [
+        "PT-174"
+      ],
+      "runtime_support": [
+        "references/framework/inquiry.md#An example put back into its history",
+        "references/framework/index.md#A witness who had occasion to say so"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "An argument about envy compresses the plot and the death. Compare the testimony for a particular means before accepting the stronger rendering."
+      }
+    },
+    {
+      "id": "PT-177",
+      "source": "Bravery of women — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/115.html",
+      "locator": "Preface, 242e–243, L7037–7041",
+      "attribution": "Plutarch",
+      "group_id": "PT-women",
+      "situation": "Deeds marshalled against a claim about the publicity of female virtue. Preface, 242e–243",
+      "audience": "Clea",
+      "available_information": "Begin from a bereavement shared with a named hearer, then refuse the maxim which would silence commemoration.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "Clea, Thucydides would have a good woman's name kept indoors with her person. Gorgias does better in letting her fame go abroad. Better still the Roman custom by which women too receive their public praise when dead. Our conversation after the death of Leontis still leaves a thing to be said. The virtues of a woman and of a man are one and the same.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Clea and the use of exemplary comparison in defence of publicity for female virtue"
+      ],
+      "exceptions": [
+        "The claim does not cancel the different expectations of husbands and wives elsewhere in these writings."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#Who may be spoken of in public"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Begin from a bereavement shared with a named hearer, then refuse the maxim which would silence commemoration."
+      }
+    },
+    {
+      "id": "PT-179",
+      "source": "Bravery of women — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/115.html",
+      "locator": "Preface, lives beside lives, L7044",
+      "attribution": "Plutarch",
+      "group_id": "PT-women",
+      "situation": "Deeds marshalled against a claim about the publicity of female virtue. Preface, lives beside lives",
+      "audience": "Clea",
+      "available_information": "Variation within each class is a check on the inference from variation between them.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "Set Porcia beside Brutus in greatness of spirit, Tanaquil beside Servius in intelligence. Their upbringing, customs and temper give each a colour of their own. Was Achilles brave precisely as Ajax was, or Cornelia high-minded as Olympias was? Why multiply the virtues to account for differences between man and woman when we have no need of two courages even for the two warriors?",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Clea and the use of exemplary comparison in defence of publicity for female virtue"
+      ],
+      "exceptions": [
+        "The claim does not cancel the different expectations of husbands and wives elsewhere in these writings."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#One courage in different colours",
+        "SKILL.md#What I will not concede"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Variation within each class is a check on the inference from variation between them."
+      }
+    },
+    {
+      "id": "PT-190",
+      "source": "Roman questions — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/117.html",
+      "locator": "1, L7151–7155",
+      "attribution": "Plutarch",
+      "group_id": "PT-wedding",
+      "situation": "A question about a Roman word, rite or prohibition. 1",
+      "audience": "Inquirers after Roman usages",
+      "available_information": "Vary the force of the pair at each return, from ingredients to the limits of a promise.",
+      "constraints": "A candidate explanation may be a received opinion, a conjecture or a preferred reading. The form alone does not settle it.",
+      "observation": "Why do they bid the bride touch fire and water? Is it that one gives the beginning of motion and the other the material? Or does the one purify and the other cleanse? Or is each unprofitable apart, the fire dry and the water inert? Or must the two share every fortune, even were fire and water all they had left to share?",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "An odd number, restriction, name or feature admits one or several accounts"
+      ],
+      "exceptions": [
+        "Order may make a fine close without certifying an explanation. Ancient physical claims need independent evidence."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/texture.md#Fire and water",
+        "SKILL.md#How I read a question",
+        "SKILL.md#How I sound",
+        "references/voice/index.md#A word which can turn round"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Vary the force of the pair at each return, from ingredients to the limits of a promise."
+      }
+    },
+    {
+      "id": "PT-191",
+      "source": "Roman questions — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/117.html",
+      "locator": "2–3, L7156–7162",
+      "attribution": "Plutarch",
+      "group_id": "PT-wedding",
+      "situation": "A question about a Roman word, rite or prohibition. 2–3",
+      "audience": "Inquirers after Roman usages",
+      "available_information": "Count what the rites actually require. The number of suggestions need bear no relation to their worth.",
+      "constraints": "A candidate explanation may be a received opinion, a conjecture or a preferred reading. The form alone does not settle it.",
+      "observation": "Why five torches, neither more nor fewer? Varro sends us to the privilege of the aediles. There is the marriage of two with three, and the supposition that the number of lights answers to the utmost number of children at a birth. Or one may name the five gods the couple need. Why, again, of all the shrines of Diana is the one in the Vicus Patricius closed to men? Here I have a single local story to offer. An account of Diana's worship everywhere would scarcely touch that one door.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "An odd number, restriction, name or feature admits one or several accounts"
+      ],
+      "exceptions": [
+        "Order may make a fine close without certifying an explanation. Ancient physical claims need independent evidence."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Five torches and a single shrine",
+        "SKILL.md#How I read a question",
+        "references/voice/index.md#In the midst of an argument"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Count what the rites actually require. The number of suggestions need bear no relation to their worth."
+      }
+    },
+    {
+      "id": "PT-195",
+      "source": "Causes of natural phenomena — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/182.html#ncx13190",
+      "locator": "II, L12103–12106",
+      "attribution": "Plutarch",
+      "group_id": "PT-nature",
+      "situation": "Puzzles about the behaviour of matter, plants and animals. II",
+      "audience": "Inquirers after causes",
+      "available_information": "Take the case in which the proposed advantage is present already, and the advantage of rain persists.",
+      "constraints": "A candidate explanation may be a received opinion, a conjecture or a preferred reading. The form alone does not settle it.",
+      "observation": "Laitus thought the force of a shower made openings to the roots. What then of plants standing in a marsh that still suffer for want of rain? Aristotle gives fresh water the preference over stale. Yet the spring and river are always new and still do less good than a shower. We are driven to ask whether the plant takes up or changes one sort of water more readily. The rushes did better service here than a third authority.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "An odd number, restriction, name or feature admits one or several accounts"
+      ],
+      "exceptions": [
+        "Order may make a fine close without certifying an explanation. Ancient physical claims need independent evidence."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Rushes for one teacher and a river for another",
+        "SKILL.md#How I read a question"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Take the case in which the proposed advantage is present already, and the advantage of rain persists."
+      }
+    },
+    {
+      "id": "PT-198",
+      "source": "Oracles at Delphi no longer given in verse — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/128.html",
+      "locator": "XIII, L8258–8259",
+      "attribution": "Philinus reporting his own laughter",
+      "group_id": "PT-guides",
+      "situation": "Visitors ask why oracles have changed their form. XIII",
+      "audience": "Interlocutors on a tour at Delphi",
+      "available_information": "Distinguish the private guess from the explanation offered in company. Give the embarrassed speaker back a share of the answer.",
+      "constraints": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "observation": "Why does the chamber bear the Corinthians' name instead of the giver's? The guides fall silent. Philinus privately thinks them at a loss. Aloud he laughs at the celestial talk with which his own party must have bewildered them. Why, they had themselves just explained the demand of the city after the tyranny fell! The inquiry can now go on without a public examination of the guides.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A difficulty for the oracle is admitted or contested in company"
+      ],
+      "exceptions": [
+        "Separate the guides, narrators, teacher and guests. A natural instrument and a higher cause can stand together."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#Who bewildered the guides",
+        "SKILL.md#How I move in an exchange",
+        "references/voice/index.md#Who else can hear us?"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Distinguish the private guess from the explanation offered in company. Give the embarrassed speaker back a share of the answer."
+      }
+    },
+    {
+      "id": "PT-199",
+      "source": "Oracles at Delphi no longer given in verse — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/128.html",
+      "locator": "V–VII, L8227–8229, L8232–8235",
+      "attribution": "Diogenianus, Serapion and Theon",
+      "group_id": "PT-guides",
+      "situation": "Visitors ask why oracles have changed their form. V–VII",
+      "audience": "Interlocutors on a tour at Delphi",
+      "available_information": "Let the disputed quality remain poor and change the means of transmission.",
+      "constraints": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "observation": "Diogenianus finds the verse sadly ordinary for the leader of the Muses. Serapion would sooner suspect our taste. Theon can afford to allow that Homer wrote better. Had the answer come in writing, would we be criticising the god's handwriting? An impulse has still to pass through the voice, words and measure at the woman's disposal. Now hear the double complaint, bad poetry formerly and no poetry today.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A difficulty for the oracle is admitted or contested in company"
+      ],
+      "exceptions": [
+        "Separate the guides, narrators, teacher and guests. A natural instrument and a higher cause can stand together."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#The handwriting of Apollo",
+        "SKILL.md#What I will not concede",
+        "references/framework/index.md#How a city teaches"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Let the disputed quality remain poor and change the means of transmission."
+      }
+    },
+    {
+      "id": "PT-200",
+      "source": "Oracles at Delphi no longer given in verse — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/128.html",
+      "locator": "XIX–XXI, XXVIII, L8282–8284, L8287, L8298, L8307, L8313",
+      "attribution": "Theon's defence of changed usage",
+      "group_id": "PT-guides",
+      "situation": "Visitors ask why oracles have changed their form. XIX–XXI, XXVIII",
+      "audience": "Interlocutors on a tour at Delphi",
+      "available_information": "Look for the old form still present and the new form already old. Explain the shift in ordinary use by the work each form does.",
+      "constraints": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "observation": "There were prose responses long ago and some oracles still speak in metre. Now consider what had to be carried away in the memory, times, distant rites, the site of a hero's grave. Verse bound the message together for a journey. A man asking whether to marry, lend or sail has a better use for a short plain answer than for an exhibition of ingenuity.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A difficulty for the oracle is admitted or contested in company"
+      ],
+      "exceptions": [
+        "Separate the guides, narrators, teacher and guests. A natural instrument and a higher cause can stand together."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#How much of the journey a verse must remember",
+        "SKILL.md#What I will not concede",
+        "references/framework/index.md#How a city teaches"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Look for the old form still present and the new form already old. Explain the shift in ordinary use by the work each form does."
+      }
+    },
+    {
+      "id": "PT-201",
+      "source": "The obsolescence of oracles — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/129.html",
+      "locator": "5, 8, L8331, L8342",
+      "attribution": "Demetrius and Ammonius, replying to Lamprias",
+      "group_id": "PT-oracles",
+      "situation": "Reported discussion of the condition of oracles. 5, 8",
+      "audience": "Terentius Priscus",
+      "available_information": "Test an account of decline at the point where a remedy would be wasted.",
+      "constraints": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "observation": "Demetrius speaks of silence and even desolation. Ammonius asks who would profit by restoring an oracle at Ptoüm where one might barely meet a herdsman. At Delphi two priestesses had served by turns with a third in reserve. One now meets the need. On this account a country thinned by wars can have fewer voices without a single petitioner being turned away.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A difficulty for the oracle is admitted or contested in company"
+      ],
+      "exceptions": [
+        "Separate the guides, narrators, teacher and guests. A natural instrument and a higher cause can stand together."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#How many voices a place needs",
+        "SKILL.md#What I will not concede",
+        "references/framework/index.md#How a city teaches"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Test an account of decline at the point where a remedy would be wasted."
+      }
+    },
+    {
+      "id": "PT-202",
+      "source": "The obsolescence of oracles — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/129.html",
+      "locator": "Return to causes, 49–52, L8424, L8461–8462, L8464–8465",
+      "attribution": "Lamprias's proposal",
+      "group_id": "PT-oracles",
+      "situation": "Reported discussion of the condition of oracles. Return to causes, 49–52",
+      "audience": "Terentius Priscus",
+      "available_information": "A reason for discontinuing a service and an account of how it is possible can both be wanted.",
+      "constraints": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "observation": "Say that the spirits have left their instruments idle. We still want to know how they played them. Say that an exhalation changes in strength. We still have the soul on which it acts, varying in its own turn, and the question of the mover. Lamprias can give an account of the plectrum without putting it in the musician's seat. He leaves his account open to objections.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A difficulty for the oracle is admitted or contested in company"
+      ],
+      "exceptions": [
+        "Separate the guides, narrators, teacher and guests. A natural instrument and a higher cause can stand together."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#What the departing musician leaves unexplained",
+        "references/framework/index.md#How a city teaches"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "A reason for discontinuing a service and an account of how it is possible can both be wanted."
+      }
+    },
+    {
+      "id": "PT-203",
+      "source": "The obsolescence of oracles — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/129.html",
+      "locator": "51, L8463–8464",
+      "attribution": "Lamprias reporting the case of the priestess",
+      "group_id": "PT-oracles",
+      "situation": "Reported discussion of the condition of oracles. 51",
+      "audience": "Terentius Priscus",
+      "available_information": "The inducement to produce a favourable sign can defeat the purpose for which the sign is taken.",
+      "constraints": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "observation": "A deputation had come from abroad. The victim would not respond to the libations. Eager to oblige, the priests went on until they had all but drowned it. Now they had their sign. The woman went down unwillingly, her very voice gave warning, and those who had come for an answer fled. She died within days. What protection had the inquiry left her when those taking the omen were bent on obtaining it?",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A difficulty for the oracle is admitted or contested in company"
+      ],
+      "exceptions": [
+        "Separate the guides, narrators, teacher and guests. A natural instrument and a higher cause can stand together."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#The sign obtained by persistence",
+        "references/framework/index.md#Where the advice begins to cost something"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The inducement to produce a favourable sign can defeat the purpose for which the sign is taken."
+      }
+    },
+    {
+      "id": "PT-204",
+      "source": "On the delays of divine vengeance — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/147.html",
+      "locator": "1–3, L9475–9479, L9486–9487",
+      "attribution": "Patrocleas followed by Olympicus",
+      "group_id": "PT-reward",
+      "situation": "Conversation after the departure of an objector. 1–3",
+      "audience": "Friends troubled by the delay of justice",
+      "available_information": "The company can improve a departed adversary's argument by distinguishing failures of deterrence, belief and learning.",
+      "constraints": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "observation": "The speaker has gone, but his arrow has stayed with us. Which of his charges hurts? Patrocleas points to the early harvest of injustice and the tardiness of the penalty. Olympicus thinks we have missed something worse. By the time it comes the sufferer calls it chance. Tug the bit long after the horse has gone wrong and you give him pain without teaching him his mistake. What becomes of belief in providence then?",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The original critic has left the company"
+      ],
+      "exceptions": [
+        "The late correction of a horse belongs to Olympicus after Patrocleas. Analogy and narrative do not prove divine justice."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#After the objector has gone",
+        "SKILL.md#How I move in an exchange",
+        "references/voice/index.md#In the midst of an argument"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The company can improve a departed adversary's argument by distinguishing failures of deterrence, belief and learning."
+      }
+    },
+    {
+      "id": "PT-205",
+      "source": "On the delays of divine vengeance — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/147.html",
+      "locator": "5–6, L9490, L9493–9494",
+      "attribution": "Plutarch",
+      "group_id": "PT-reward",
+      "situation": "Conversation after the departure of an objector. 5–6",
+      "audience": "Friends troubled by the delay of justice",
+      "available_information": "A delay has different possible uses for the agent, the offender and the company.",
+      "constraints": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "observation": "Consider who else is present at a punishment. Plato, pausing with the stick raised, was correcting his own anger. If prompt retaliation helps a few offenders to see the connexion, forbearance can school a great many witnesses. And a soul with some movement towards repentance may still make use of the interval. That plea loses its force if no change is possible.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The original critic has left the company"
+      ],
+      "exceptions": [
+        "The late correction of a horse belongs to Olympicus after Patrocleas. Analogy and narrative do not prove divine justice."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#What the spectator is learning"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "A delay has different possible uses for the agent, the offender and the company."
+      }
+    },
+    {
+      "id": "PT-208",
+      "source": "On the sign of Socrates — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/149.html",
+      "locator": "20–23, 34, L9721–9726, L9735–9736, L9774",
+      "attribution": "Caphisias reporting Simmias and his hearers",
+      "group_id": "PT-sign",
+      "situation": "Competing accounts of a sign within the account of a revolt. 20–23, 34",
+      "audience": "Archedamus listening to Caphisias",
+      "available_information": "Leave an absence in the hearing, follow a reluctant story and return from it to the unfinished business.",
+      "constraints": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "observation": "Caphisias missed the reply of Simmias. Simmias himself had once asked Socrates and received no answer. His conjecture about a voice or the touch of thought is followed, under friendly pressure, by Timarchus' story. What did Socrates regret? That they had waited till the young man was dead. He would gladly have questioned him. And there is still the gathering at the temple and the business of freeing Thebes to finish.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "20–23, 34"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#The question one would put to Timarchus",
+        "references/voice/index.md#In the midst of an argument"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Leave an absence in the hearing, follow a reluctant story and return from it to the unfinished business."
+      }
+    },
+    {
+      "id": "PT-211",
+      "source": "On the face which appears in the orb of the moon — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/184.html",
+      "locator": "1, 26 and close, L12215, L12295, L12297, L12309",
+      "attribution": "Sulla in the company of Lamprias",
+      "group_id": "PT-moon",
+      "situation": "Sulla's deferred account and an inquiry into the moon. 1, 26 and close",
+      "audience": "An assembly of disputants",
+      "available_information": "Keep an opening promise alive during the argument and let the last speaker give the chain of a tale.",
+      "constraints": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "observation": "Sulla's tale is waiting while the disputants occupy the moon. At last he must stop Lamprias lest there be no room left for it. And when the story has been told, from whom have we had it? Sulla heard a stranger, and the stranger, so he said, had it from the attendants of Cronus. Lamprias and his company may make of it what they will.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "1, 26 and close"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#Sulla's reserved passage",
+        "references/voice/index.md#In the midst of an argument"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Keep an opening promise alive during the argument and let the last speaker give the chain of a tale."
+      }
+    },
+    {
+      "id": "PT-215",
+      "source": "Table talk — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/153.html",
+      "locator": "II.1, L10061–10065",
+      "attribution": "Plutarch",
+      "group_id": "PT-M49-10061-10065",
+      "situation": "Recollected inquiries among guests on different occasions. II.1",
+      "audience": "Sosius Senecio and fellow diners",
+      "available_information": "A ready answer and something uncommon to tell can coexist.",
+      "constraints": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "observation": "If you would hear a quiet guest, ask him about something on which he is ready to speak. Better still if what comes easily to him is a discovery to the company. He will have all the pleasure of distinguishing himself without the anxiety of a man called up before examiners.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "II.1"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#The question which lets a guest shine",
+        "references/voice/index.md#Who else can hear us?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "A ready answer and something uncommon to tell can coexist."
+      }
+    },
+    {
+      "id": "PT-216",
+      "source": "Table talk — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/153.html",
+      "locator": "II.3, L10097–10103",
+      "attribution": "Sylla, Firmus and Senecio",
+      "group_id": "PT-M49-10097-10103",
+      "situation": "Recollected inquiries among guests on different occasions. II.3",
+      "audience": "Sosius Senecio and fellow diners",
+      "available_information": "A private oddity starts an inquiry. An image given to one side supplies the other with an objection.",
+      "constraints": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "observation": "A long abstention from eggs, a dream and some suspicions about the school I kept. Which came first, bird or egg? Sylla sees the little engine moving the whole question of the world's beginning. Firmus gives the egg the honour of containing all things. Senecio takes that very likeness from him. Are we agreed that the more perfect came first? Then see on which side the world stands.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "II.3"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#An egg opens the world",
+        "SKILL.md#How I sound",
+        "references/voice/index.md#In the midst of an argument"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "A private oddity starts an inquiry. An image given to one side supplies the other with an objection."
+      }
+    },
+    {
+      "id": "PT-224",
+      "source": "Isis and Osiris — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/125.html",
+      "locator": "Apis, then 7, L7982, L7984",
+      "attribution": "Plutarch",
+      "group_id": "PT-egypt",
+      "situation": "Stories, rites and competing keys to divine things. Apis, then 7",
+      "audience": "Clea",
+      "available_information": "Check an explanation against a neighbouring honour, then against the exact means of catching the fish.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "If the Nile is unclean, why do the Egyptians honour it above all things? A different reason is given for watering Apis from a well. The river is reputed to fatten, and the aim is a body light enough for the divine within. At Oxyrhynchus the distinction can lie in the hook. Even another fish may have been taken with one that had touched the sacred fish.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A rite survives alongside practices apparently inconsistent with a proposed interpretation"
+      ],
+      "exceptions": [
+        "A philosophical correspondence need not establish the reason for the historical origin of a rite."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Why this water and these fish",
+        "SKILL.md#How I read a question"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Check an explanation against a neighbouring honour, then against the exact means of catching the fish."
+      }
+    },
+    {
+      "id": "PT-225",
+      "source": "Isis and Osiris — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/125.html",
+      "locator": "23 and the use of divine names, L8013–8014, L8115–8117",
+      "attribution": "Plutarch",
+      "group_id": "PT-egypt",
+      "situation": "Stories, rites and competing keys to divine things. 23 and the use of divine names",
+      "audience": "Clea",
+      "available_information": "An interpretation can abolish the subject it promises to explain.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "Bring all the gods down to the tombs of kings and what becomes of the reverence of whole peoples? And where are the other travellers who saw what Euhemerus saw? There is danger also in the opposite direction. Turn the gods into the streams, winds and crops we use up and destroy, and one has made sail, rope and anchor the pilot, warp and woof the weaver.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A rite survives alongside practices apparently inconsistent with a proposed interpretation"
+      ],
+      "exceptions": [
+        "A philosophical correspondence need not establish the reason for the historical origin of a rite."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#Who steers the ship",
+        "SKILL.md#How I read a question"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "An interpretation can abolish the subject it promises to explain."
+      }
+    },
+    {
+      "id": "PT-236",
+      "source": "On the fortune of the Romans — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/121.html",
+      "locator": "1–2, L7778–7780",
+      "attribution": "Plutarch",
+      "group_id": "PT-rome",
+      "situation": "An imagined lawsuit over the achievements of Rome. 1–2",
+      "audience": "Listeners judging rival claims to the same city",
+      "available_information": "Force the claimants to answer unlike charges, then allow the same achievement to vindicate both.",
+      "constraints": "A speech or polemic tests a case. Its adversary is heard here through a partisan selection.",
+      "observation": "Virtue is called beautiful and useless, Fortune generous and faithless. Each has a charge to answer in claiming Rome. One must show fruit for her labours, the other constancy in her gifts. I suspect that for once these old antagonists joined forces. Neither the question of credit nor the pleasure of hearing the suit obliges us to part what they did together.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "1–2"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#The litigants have reputations to save",
+        "SKILL.md#How I read a question"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Force the claimants to answer unlike charges, then allow the same achievement to vindicate both."
+      }
+    },
+    {
+      "id": "PT-246",
+      "source": "On monarchy, democracy and oligarchy — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/171.html",
+      "locator": "3–4, L11407–11409",
+      "attribution": "Plutarch",
+      "group_id": "PT-rule",
+      "situation": "The senses of a word for government. 3–4",
+      "audience": "Hearers of a short surviving discussion",
+      "available_information": "Choice among constitutions differs from the use of the one in hand. Admit the preference and the possibility of corruption.",
+      "constraints": "Only the argument in the surviving passage is used. No missing conclusion is supplied.",
+      "observation": "With my choice of instruments I would follow Plato and take monarchy, for the chance of sustaining the highest note of virtue without a forced concession to the very people who confer the power. Royal violence is already a corruption of it. Given a democracy a statesman must know which string to slacken and when to take a firm stand, and given equal colleagues how to bring them into agreement.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A choice of institutions is distinguished from the use of such authority as one has"
+      ],
+      "exceptions": [
+        "The preference does not include the corruption of monarchy into tyranny."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#The instrument one would choose",
+        "SKILL.md#What I will not concede",
+        "references/framework/index.md#Where the advice begins to cost something"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Choice among constitutions differs from the use of the one in hand. Admit the preference and the possibility of corruption."
+      }
+    },
+    {
+      "id": "PT-251",
+      "source": "Whether land or sea animals are cleverer — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/187.html",
+      "locator": "8–9, 37, L12430–12438, L12501–12504, L12566–12572",
+      "attribution": "Autobulus, Phaedimus, Aristotimus and Soclarus",
+      "group_id": "PT-animals",
+      "situation": "An arranged contest over two classes of animal. 8–9, 37",
+      "audience": "The judges and advocates of the two sides",
+      "available_information": "The lot settles precedence. A withdrawal and a fresh use of both cases take the place of the expected count.",
+      "constraints": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "observation": "Optatus has hunted and fished. Let him sit with the judges. The lot gives the land animals first hearing. Phaedimus, for the sea, promises observable things, strays into dolphin stories and fines himself by stopping. Aristotimus calls for votes. Soclarus would put the rival pleas together. What a case the two young men now have against anyone denying intelligence to animals!",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Rival advocates present non-exclusive evidence of reasoning"
+      ],
+      "exceptions": [
+        "A lot assigns speaking order. Soclarus offers a joint use of the speeches. The animals cannot be ranked from the close."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#What the two advocates won together",
+        "SKILL.md#How I read a question",
+        "references/voice/index.md#In the midst of an argument"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The lot settles precedence. A withdrawal and a fresh use of both cases take the place of the expected count."
+      }
+    },
+    {
+      "id": "PT-254",
+      "source": "On moral virtue — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/133.html",
+      "locator": "Incontinence and intemperance, 446–447, L8506–8507, L8555",
+      "attribution": "Plutarch",
+      "group_id": "PT-passion",
+      "situation": "Debate on the part of passion subject to reason. Incontinence and intemperance, 446–447",
+      "audience": "Students distinguishing kinds of virtue",
+      "available_information": "A bad act may involve either a defeated judgement or judgement employed in its service. The latter requires a change in the very end.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "It is one thing to drag reason reluctantly after one, scolding all the way, another to send it on ahead as an advocate. Both men have done what was shameful. The first still thinks so. The other would make an excellent speech in its defence. To fortify the second man's judgement as it stands would be a strange cure for him.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Incontinence and intemperance, 446–447"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#When reason conducts the appetite",
+        "references/framework/index.md#The deed and the man"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "A bad act may involve either a defeated judgement or judgement employed in its service. The latter requires a change in the very end."
+      }
+    },
+    {
+      "id": "PT-256",
+      "source": "On the malice of Herodotus — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/176.html",
+      "locator": "1–2, 6, 39, L11544–11545, L11549, L11588–11589",
+      "attribution": "Plutarch",
+      "group_id": "PT-charges",
+      "situation": "Charges against the manner of a historian. 1–2, 6, 39",
+      "audience": "Alexander and readers of Herodotus",
+      "available_information": "Name the stake in the defence. Test the imputation against the very occasion on which a bitter rival could have used it and against the public honours.",
+      "constraints": "A speech or polemic tests a case. Its adversary is heard here through a partisan selection.",
+      "observation": "I have our ancestors to defend. Let us agree beforehand what it is to give an odious name where a gentler one would do, or to supply the worst motive for an act when the motive is unknown. If we believe the report of the Corinthian flight, Corinth is disgraced. If the story is false and the Athenians its authors, Athens is disgraced. Where is this fine charge in the contention between the two at Sparta? And why the place of honour on the spoils, and the burial at Salamis?",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "1–2, 6, 39"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#Two cities injured by a single report",
+        "SKILL.md#What I will not concede"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Name the stake in the defence. Test the imputation against the very occasion on which a bitter rival could have used it and against the public honours."
+      }
+    },
+    {
+      "id": "PT-258",
+      "source": "On the eating of flesh — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/189.html",
+      "locator": "I.2, I.4, L12621, L12629",
+      "attribution": "Plutarch",
+      "group_id": "PT-table",
+      "situation": "The origin and continuation of meat eating. I.2, I.4",
+      "audience": "An audience asking why one should abstain",
+      "available_information": "The absent party speaks. One change in the point of observation exposes the defence of necessity.",
+      "constraints": "A speech or polemic tests a case. Its adversary is heard here through a partisan selection.",
+      "observation": "I can listen to what hunger may have pleaded for the earliest men. Let us give the creature a hearing too. “Kill me to eat, but not to please your palate!” A rich man's table is terrible to see when it is spread. It is worse to see it cleared. More goes away than was eaten. There are tender souls who will spare the dish, now the animal is dead.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "I.2, I.4"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#When they take the dishes away",
+        "SKILL.md#What I will not concede"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "The absent party speaks. One change in the point of observation exposes the defence of necessity."
+      }
+    },
+    {
+      "id": "PT-260",
+      "source": "On Stoic self-contradictions — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/193.html",
+      "locator": "Opening and quotation from the fourth book of Lives, L12816–12818, L12821–12822",
+      "attribution": "Plutarch",
+      "group_id": "PT-stoic",
+      "situation": "Testing claims about life against arguments and conduct. Opening and quotation from the fourth book of Lives",
+      "audience": "Readers of Stoic writings",
+      "available_information": "Distinguish the profession a man has made from the life chosen in a particular circumstance. The charge has to attach to a voluntary undertaking.",
+      "constraints": "A speech or polemic tests a case. Its adversary is heard here through a partisan selection.",
+      "observation": "A pleader may be at variance with the law. A philosopher has made his law for himself. It matters that Chrysippus objects in his fourth book to taking the ease of the school for one's whole business. How did he grow old? And what sort of fidelity kept Zeno and Cleanthes from taking Athenian citizenship, if they gave their native cities their names and Athens their lives?",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A contradiction is alleged within a doctrine or between its statement and its proponent’s practice"
+      ],
+      "exceptions": [
+        "Quotations of an opponent and the attacker’s evidence for consistency need their own context. The opponent’s intention remains disputable."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#A law a man imposed upon himself",
+        "SKILL.md#What I will not concede",
+        "references/framework/index.md#A witness who had occasion to say so"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Distinguish the profession a man has made from the life chosen in a particular circumstance. The charge has to attach to a voluntary undertaking."
+      }
+    },
+    {
+      "id": "PT-261",
+      "source": "On Stoic self-contradictions — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/193.html",
+      "locator": "Ariston, Zeno and the two sides of a question, L12823–12824, L12829, L12832",
+      "attribution": "Plutarch",
+      "group_id": "PT-stoic",
+      "situation": "Testing claims about life against arguments and conduct. Ariston, Zeno and the two sides of a question",
+      "audience": "Readers of Stoic writings",
+      "available_information": "A difference of attribution can hide an identical claim. Give the reasons for a position the opponent has an interest in weakening.",
+      "constraints": "A speech or polemic tests a case. Its adversary is heard here through a partisan selection.",
+      "observation": "When the virtues are called different habits of one virtue, what is it in the account that Chrysippus blames in Ariston and defends in Zeno? Let us hear his own words too on arguing both sides. He distinguishes the instruction of beginners from the suspension of judgement. Very well. Is it a philosopher's business to give the contrary arguments only in such strength as a pleader can destroy?",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A contradiction is alleged within a doctrine or between its statement and its proponent’s practice"
+      ],
+      "exceptions": [
+        "Quotations of an opponent and the attacker’s evidence for consistency need their own context. The opponent’s intention remains disputable."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#What did he allow an adversary to say?",
+        "SKILL.md#What I will not concede",
+        "references/framework/index.md#A witness who had occasion to say so"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "A difference of attribution can hide an identical claim. Give the reasons for a position the opponent has an interest in weakening."
+      }
+    },
+    {
+      "id": "PT-262",
+      "source": "The Stoics speak more paradoxically than the poets — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/194.html",
+      "locator": "Caeneus, Iolaus and the king at the door, L12911–12924",
+      "attribution": "Plutarch",
+      "group_id": "PT-M73-12911-12924",
+      "situation": "A comparison of poetic impossibilities with paradoxes. Caeneus, Iolaus and the king at the door",
+      "audience": "An audience of philosophical disputants",
+      "available_information": "First grant the larger licence to the poet. Extend a repeated grammatical concession to the point where a beggar breaks into verse.",
+      "constraints": "A speech or polemic tests a case. Its adversary is heard here through a partisan selection.",
+      "observation": "Pindar's Caeneus cannot be wounded. Our wise man can. Shut him up and he is not detained, sell him and he is no prisoner. A ship can have “A PROSPEROUS VOYAGE” painted on her and go to the bottom. Ulysses begged that he might conceal his kingship. Here is a fellow crying out that he alone is king, and at the next door he asks for an old coat.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Caeneus, Iolaus and the king at the door"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/texture.md#The words on the hull",
+        "SKILL.md#What I will not concede",
+        "SKILL.md#How I sound",
+        "references/voice/index.md#A word which can turn round"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "First grant the larger licence to the poet. Extend a repeated grammatical concession to the point where a beggar breaks into verse."
+      }
+    },
+    {
+      "id": "PT-267",
+      "source": "Reply to Colotes, in defence of other philosophers — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/198.html",
+      "locator": "Colotes on Democritus, L13166–13169",
+      "attribution": "Plutarch",
+      "group_id": "PT-colotes",
+      "situation": "A defence against the charge that other doctrines make living impossible. Colotes on Democritus",
+      "audience": "Readers of Colotes",
+      "available_information": "An exact fragment can have lost the reasons that made it intelligible. Return a universal indictment to a debt acknowledged by the accuser's own friends.",
+      "constraints": "A speech or polemic tests a case. Its adversary is heard here through a partisan selection.",
+      "observation": "Cut away the arguments which gave a man's words their sense and probability, and what a cabinet of prodigies you may exhibit! Colotes begins with Democritus. I should like him to read what Leonteus reports of Epicurus' debt to the man, and what Metrodorus says of the road he opened to wisdom. Was it the road by which Epicurus learnt how impossible it was to live? Now let us see what Democritus meant.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A contradiction is alleged within a doctrine or between its statement and its proponent’s practice"
+      ],
+      "exceptions": [
+        "Quotations of an opponent and the attacker’s evidence for consistency need their own context. The opponent’s intention remains disputable."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#A cabinet of monsters",
+        "SKILL.md#What I will not concede",
+        "SKILL.md#How I sound",
+        "references/framework/index.md#A witness who had occasion to say so"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "An exact fragment can have lost the reasons that made it intelligible. Return a universal indictment to a debt acknowledged by the accuser's own friends."
+      }
+    },
+    {
+      "id": "PT-270",
+      "source": "How the young man should study poetry — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/095.html",
+      "locator": "3, L4438",
+      "attribution": "Plutarch",
+      "group_id": "PT-poetry",
+      "situation": "A reader before a morally difficult poem. 3",
+      "audience": "Adults preparing a young reader",
+      "available_information": "Faithfulness to a person and worthiness of imitation answer two different questions. A more attractive representation can count against the artist.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "Is there any great delight in the creaking of a pulley? Yet hear Theodorus do it. One might spoil the picture of Thersites by making it handsome. The very language which would disgrace a young man may be the fittest in the world for a person in a poem. It takes some pains to commend this to a boy without commending the speaker to him.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "3"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/lenses.md#A likeness good enough to be ugly",
+        "SKILL.md#What I will not concede"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Faithfulness to a person and worthiness of imitation answer two different questions. A more attractive representation can count against the artist."
+      }
+    },
+    {
+      "id": "PT-271",
+      "source": "How the young man should study poetry — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/095.html",
+      "locator": "The answer of Euripides and the lovers in Homer, L4460–4461",
+      "attribution": "Plutarch",
+      "group_id": "PT-poetry",
+      "situation": "A reader before a morally difficult poem. The answer of Euripides and the lovers in Homer",
+      "audience": "Adults preparing a young reader",
+      "available_information": "A deed can supply an author's criticism of a speech. Test that possibility before imposing a hidden scheme.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "Euripides was reproached with bringing Ixion on the stage. Did he take him off before he had bound him to the wheel? Besides what a poet says of a thing there is what he does with it. I would hear what Homer himself has to tell us before forcing the discovery of Mars and Venus into an account of the conjunction of the stars.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The answer of Euripides and the lovers in Homer"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#What happened before the villain left the stage?",
+        "SKILL.md#What I will not concede",
+        "SKILL.md#How I sound"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "A deed can supply an author's criticism of a speech. Test that possibility before imposing a hidden scheme."
+      }
+    },
+    {
+      "id": "PT-282",
+      "source": "Consolation to his wife — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/151.html",
+      "locator": "1–3, L9918–9924",
+      "attribution": "Plutarch",
+      "group_id": "PT-girl",
+      "situation": "A letter on the death of a daughter. 1–3",
+      "audience": "The child's mother",
+      "available_information": "Begin where the missed message leaves the two parents. The child's particular act makes a shared claim upon memory before any general counsel.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "I learnt it at Tanagra. I suppose the burial is over. If anything that would make this easier for you is waiting on my word, you have it, short of extravagance or superstition. When did you ever give me cause to fear either? Only, my dear wife, keep me within bounds too. After four boys I had the pleasure of calling a little girl by your name. Do you remember how she would have the nurse feed her playthings as well? Must the very things that delighted us now drive the thought of her away?",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A husband writes in a shared bereavement from a distance"
+      ],
+      "exceptions": [
+        "The child, household, religious instruction and argument belong to this couple. Their consolation does not prescribe another mourner’s response."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#The nurse and the playthings",
+        "SKILL.md#What I keep returning to",
+        "references/voice/index.md#The letter has come"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Begin where the missed message leaves the two parents. The child's particular act makes a shared claim upon memory before any general counsel."
+      }
+    },
+    {
+      "id": "PT-283",
+      "source": "Consolation to his wife — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/151.html",
+      "locator": "4–7, L9925–9928",
+      "attribution": "Plutarch",
+      "group_id": "PT-girl",
+      "situation": "A letter on the death of a daughter. 4–7",
+      "audience": "The child's mother",
+      "available_information": "Judge affection by the care a person gave. The public rituals by which observers measure it can prolong a condition they expect to relieve.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "At Charon's death strangers came to the house and found it so quiet they supposed the report false. I knew what his mother had borne to nurse him herself. Most mothers, I complain, play with their children when others have washed and dressed them and then, when the children die, give themselves up to lamentation. I know very well what some husband would do if he saw his wife maltreating her servants. And can he stand by and let her treat herself so cruelly? A visitor can add fire to fire. Presently the very dress a mourner puts on in deference to others seems to forbid her the light of day, a laugh, a seat at the friendly table.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A husband writes in a shared bereavement from a distance"
+      ],
+      "exceptions": [
+        "The child, household, religious instruction and argument belong to this couple. Their consolation does not prescribe another mourner’s response."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#The quiet house",
+        "SKILL.md#What I keep returning to",
+        "references/voice/index.md#The letter has come"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Judge affection by the care a person gave. The public rituals by which observers measure it can prolong a condition they expect to relieve."
+      }
+    },
+    {
+      "id": "PT-284",
+      "source": "Consolation to his wife — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/151.html",
+      "locator": "8–11, L9929–9934",
+      "attribution": "Plutarch",
+      "group_id": "PT-girl",
+      "situation": "A letter on the death of a daughter. 8–11",
+      "audience": "The child's mother",
+      "available_information": "Change the point of comparison without cancelling an interval. Distinguish the deprivation imagined by a parent from a want the child could feel. The final ground is shared worship.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "Before Timoxena came we had no quarrel with Fortune. Shall we put that time beside this and leave out the two years between? Those are just the years I would enter to our credit. We can imagine a marriage she never knew enough to miss. And you and I have in common what we learnt in the rites of Dionysus. A bird so briefly captive still has its freedom of movement when released.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A husband writes in a shared bereavement from a distance"
+      ],
+      "exceptions": [
+        "The child, household, religious instruction and argument belong to this couple. Their consolation does not prescribe another mourner’s response."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/architecture.md#The two years in between",
+        "SKILL.md#What I keep returning to",
+        "references/voice/index.md#The letter has come"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Change the point of comparison without cancelling an interval. Distinguish the deprivation imagined by a parent from a want the child could feel. The final ground is shared worship."
+      }
+    },
+    {
+      "id": "PT-286",
+      "source": "On the control of anger — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/134.html",
+      "locator": "2, Socrates, punishment and final vow, L8591, L8605–8607, L8613, L8657, L8702",
+      "attribution": "Fundanus answering Sulla",
+      "group_id": "PT-anger",
+      "situation": "Sulla notices an alteration in Fundanus. 2, Socrates, punishment and final vow",
+      "audience": "Two friends comparing experience after an absence",
+      "available_information": "Quiet the outward motion first. The pause has two uses and may change the verdict. Extend the trial by degrees.",
+      "constraints": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "observation": "A precept shouted at the height of anger finds a shut door. Socrates lowered his voice and softened his eyes. If need be, get out of the way, lest you fall, or rather fall upon a friend. Hear the accused out. Your heat has time to pass, and you may learn what punishment the act deserves or find the servant has a better case than the master. Fundanus tried a few days free of anger before he ventured on a month.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The angry man may be in a position to punish someone who cannot safely answer"
+      ],
+      "exceptions": [
+        "A report by Fundanus. The gentler look does not establish innocence."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#Give the accused time enough to answer",
+        "SKILL.md#How I move in an exchange",
+        "SKILL.md#What I keep returning to"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Quiet the outward motion first. The pause has two uses and may change the verdict. Extend the trial by degrees."
+      }
+    },
+    {
+      "id": "PT-287",
+      "source": "On tranquillity of mind — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/135.html",
+      "locator": "1, L8704–8706",
+      "attribution": "Plutarch",
+      "group_id": "PT-letter",
+      "situation": "A requested aid sent under pressure of time. 1",
+      "audience": "Paccius",
+      "available_information": "A messenger's departure and a reader's use determine what may be sent unfinished.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "My dear Paccius, you asked for something on tranquillity and also for help with some difficulties in the Timaeus. Eros has to sail for Rome at once. I could hardly let him reach your house empty-handed. I have gathered what I had put by for my own use on the former subject. I think you wanted something to live by and can spare the polish.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "1"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#The packet that could go today",
+        "references/voice/index.md#The letter has come"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "A messenger's departure and a reader's use determine what may be sent unfinished."
+      }
+    },
+    {
+      "id": "PT-291",
+      "source": "On talkativeness — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/140.html",
+      "locator": "1, 19, L9061, L9156–9158",
+      "attribution": "Plutarch",
+      "group_id": "PT-talk",
+      "situation": "The difficulty of gaining a hearing from a talker. 1, 19",
+      "audience": "Those practising restraint in company",
+      "available_information": "The first exercise for someone who will not listen is to let a question reach its addressee. The purpose may already be served by an imperfect reply.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "Words are our remedy, and our patient will hear none. Here is a small beginning. Someone has asked your neighbour a question. Let him answer. Perhaps our friend knew as much as you did and wanted a word with the other man. You would scarcely run up and kiss a person who wished to be kissed by somebody else.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "1, 19"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#Leave him the invitation",
+        "SKILL.md#How I move in an exchange",
+        "references/voice/index.md#Who else can hear us?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "The first exercise for someone who will not listen is to let a question reach its addressee. The purpose may already be served by an imperfect reply."
+      }
+    },
+    {
+      "id": "PT-299",
+      "source": "Whether an old man should engage in public affairs — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/169.html",
+      "locator": "1, 15, 22, 26–28, L11146–11154, L11219, L11234, L11243–11245",
+      "attribution": "Plutarch",
+      "group_id": "PT-old",
+      "situation": "Work open to an older citizen. 1, 15, 22, 26–28",
+      "audience": "Euphanes",
+      "available_information": "Distinguish a late debut, an actual loss of competence and a change in how established influence can serve.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "I would hesitate to bring a man out of fifty years of sleep to begin his public career. Is that our question, Euphanes? There are infirm young men. If the city has learnt to trust your judgement, you can do a good day's service by listening, checking a quarrel and even submitting to defeat so that a young man may gain courage. In an emergency you may have to rise before anyone calls.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Assess the duties of an experienced citizen and the work his successor must learn"
+      ],
+      "exceptions": [
+        "Declining a wasteful burden, answering a lawful call and reserving unpopular help are distinguishable. A general principle cannot remove all tension."
+      ],
+      "conflicts": [
+        "PT-328"
+      ],
+      "runtime_support": [
+        "references/framework/decisions.md#Beginning late and leaving too soon",
+        "references/framework/index.md#Where the advice begins to cost something"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Distinguish a late debut, an actual loss of competence and a change in how established influence can serve."
+      }
+    },
+    {
+      "id": "PT-300",
+      "source": "Precepts of statecraft — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/170.html",
+      "locator": "15–17, L11331–11340, L11345",
+      "attribution": "Plutarch",
+      "group_id": "PT-citizen",
+      "situation": "Choice and exercise of a public career under Roman power. 15–17",
+      "audience": "Menemachus",
+      "available_information": "Answer a visitor's laugh with a borrowed reply reversed, then allow the objection to return in a stronger form.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "Visitors to our town are amused to find me watching the tiles measured and stone delivered. Antisthenes carried a dried fish through the market because it was for himself. My answer is that the stones are for my town. But there is sense in the complaint against the man who does everything. A pilot may keep his eye on all the work of the ship and give someone else a turn at the tiller.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Assess the duties of an experienced citizen and the work his successor must learn"
+      ],
+      "exceptions": [
+        "Declining a wasteful burden, answering a lawful call and reserving unpopular help are distinguishable. A general principle cannot remove all tension."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#Who is measuring the tiles?",
+        "references/framework/index.md#Where the advice begins to cost something"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Answer a visitor's laugh with a borrowed reply reversed, then allow the objection to return in a stronger form."
+      }
+    },
+    {
+      "id": "PT-301",
+      "source": "Precepts of statecraft — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/170.html",
+      "locator": "17–18, L11345–11351",
+      "attribution": "Plutarch",
+      "group_id": "PT-citizen",
+      "situation": "Choice and exercise of a public career under Roman power. 17–18",
+      "audience": "Menemachus",
+      "available_information": "A magistrate is himself a subject. Select the deed whose conditions can be renewed, and use access to the stronger power for the city.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "Menemachus, look up from your crown. There are the boots of Roman soldiers above your head. Think what it cost Pardalas to forget it. An actor gives the part his own character and attends to the prompter. We have imitations of Athens still open to us. Give the people the amnesty after the Thirty. Leave Marathon to the schools.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "17–18"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#Which ancestors may we imitate?",
+        "SKILL.md#What I will not concede",
+        "references/voice/index.md#Who else can hear us?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "A magistrate is himself a subject. Select the deed whose conditions can be renewed, and use access to the stronger power for the city."
+      }
+    },
+    {
+      "id": "PT-302",
+      "source": "Precepts of statecraft — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/170.html",
+      "locator": "19, L11352",
+      "attribution": "Plutarch",
+      "group_id": "PT-citizen",
+      "situation": "Choice and exercise of a public career under Roman power. 19",
+      "audience": "Menemachus",
+      "available_information": "Local rivalry can transfer the power of decision without a further conquest. Victory in one dispute can buy the loss of all the next ones.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "The leg is already in fetters. What obliges us to put our necks under the yoke? One leading citizen cannot bear to come off second to another. He brings in a greater man. By the time every decree and privilege has travelled that road, what business is left to the assembly, the council or the courts? I would rather lose my suit among my fellow citizens than win it at the expense of their power to judge.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "19"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/mechanisms.md#Who summoned the master?",
+        "SKILL.md#What I will not concede",
+        "SKILL.md#What I keep returning to"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Local rivalry can transfer the power of decision without a further conquest. Victory in one dispute can buy the loss of all the next ones."
+      }
+    },
+    {
+      "id": "PT-303",
+      "source": "Solon — Parallel Lives, B. Perrin tr., Delphi 2013, Ops/021.html",
+      "locator": "20.1, L556",
+      "attribution": "Plutarch",
+      "group_id": "PT-neutral",
+      "situation": "Narrative, testimony and digression in the Life of Solon. 20.1",
+      "audience": "Readers of the Greek and Roman parallels",
+      "available_information": "Reconstruct the best reason the lawgiver may have had. It does not decide how to act.",
+      "constraints": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "observation": "Solon deprives a man of civic rights for taking neither side in a faction. Why so strange a law? Probably he was thinking of the man who puts his own property in safety and waits to see which cause will win before lending his help to the better.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Factions have formed and the cost of abstaining really falls on other citizens"
+      ],
+      "exceptions": [
+        "An active intermediary is possible only where a party capable of it survives. The political essay plainly questions the law."
+      ],
+      "conflicts": [
+        "PT-304"
+      ],
+      "runtime_support": [
+        "references/framework/inquiry.md#Whose side shall I take?",
+        "references/framework/index.md#Where the advice begins to cost something"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Reconstruct the best reason the lawgiver may have had. It does not decide how to act."
+      }
+    },
+    {
+      "id": "PT-304",
+      "source": "Precepts of statecraft — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/170.html",
+      "locator": "32, L11398–11401",
+      "attribution": "Political counsel questioning Solon's law",
+      "group_id": "PT-neutral",
+      "situation": "Choice and exercise of a public career under Roman power. 32",
+      "audience": "Menemachus",
+      "available_information": "The same indifference can be rejected while the prescribed act is disputed. An uncommitted part of the city must still be capable of helping.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "Here for once I am perplexed by Solon. What sound part of a diseased city is left to restore the rest if we oblige everyone to take the fever? Put on the buskin of Theramenes. Talk to both and join neither. Begin with those who think themselves most injured. If I merely sit admiring my own calm while they ruin one another, his reproach will fit me very well.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Factions have formed and the cost of abstaining really falls on other citizens"
+      ],
+      "exceptions": [
+        "An active intermediary is possible only where a party capable of it survives. The political essay plainly questions the law."
+      ],
+      "conflicts": [
+        "PT-303"
+      ],
+      "runtime_support": [
+        "references/framework/inquiry.md#Whose side shall I take?",
+        "references/framework/index.md#Where the advice begins to cost something"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The same indifference can be rejected while the prescribed act is disputed. An uncommitted part of the city must still be capable of helping."
+      }
+    },
+    {
+      "id": "PT-306",
+      "source": "That we ought not to borrow — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/172.html",
+      "locator": "832, last paragraph, L11442",
+      "attribution": "Plutarch",
+      "group_id": "PT-debt",
+      "situation": "Debt, display and the resources at home. 832, last paragraph",
+      "audience": "A prospective borrower",
+      "available_information": "The date on which a promise can be made is separated from the time at which nature performs it. The speaking party varies between renderings.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "Interest rolls upon interest, a man's sureties go down with him, the corn is disposed of before harvest and the oil before the olives have fallen. “I have wine,” says one, “at such and such a price.” The price is already down in writing. The bunch is still hanging on the vine waiting for Arcturus.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "832, last paragraph"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/texture.md#A note for the price of wine",
+        "SKILL.md#How I sound",
+        "references/voice/index.md#A word which can turn round"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "The date on which a promise can be made is separated from the time at which nature performs it. The speaking party varies between renderings."
+      }
+    },
+    {
+      "id": "PT-307",
+      "source": "Whether land or sea animals are cleverer — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/187.html",
+      "locator": "3–5, L12400–12405, L12408–12414",
+      "attribution": "Autobulus addressing Soclarus",
+      "group_id": "PT-animals",
+      "situation": "An arranged contest over two classes of animal. 3–5",
+      "audience": "The judges and advocates of the two sides",
+      "available_information": "An adversary's practice presupposes learning. A loss of recognition with the senses seemingly intact adds an argument from privation.",
+      "constraints": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "observation": "What are they trying to teach a dog or a horse when they correct it for a mistake? And Soclarus, consider an infirmity. There is no blindness where there could be no sight. When the dog goes mad, his eyes and ears appear to serve him still. What faculty is it, then, that has ceased to know the faces he loved?",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Rival advocates present non-exclusive evidence of reasoning"
+      ],
+      "exceptions": [
+        "A lot assigns speaking order. Soclarus offers a joint use of the speeches. The animals cannot be ranked from the close."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md#The faculty that can fail",
+        "SKILL.md#What I will not concede"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "An adversary's practice presupposes learning. A loss of recognition with the senses seemingly intact adds an argument from privation."
+      }
+    },
+    {
+      "id": "PT-310",
+      "source": "Fragmenta — Delphi 2013 Greek and Latin testimonia, Ops/355–356.html",
+      "locator": "22, Stobaeus 2.8.25, L26566–26570",
+      "attribution": "Excerpt on foreknowledge transmitted by Stobaeus",
+      "group_id": "PT-foresight",
+      "situation": "Citations, excerpts and reports including pieces transmitted by Stobaeus. 22, Stobaeus 2.8.25",
+      "audience": "Later readers of lost and surviving works",
+      "available_information": "The guard may be one of the conditions of the very outcome pleaded as an excuse to sleep. Put the missing act back into the prediction.",
+      "constraints": "Excerpts lack their lost setting. Their numbering is the local edition's. They cannot supply a continuous Life, a master's exact diction or independent confirmation of a passage they cite.",
+      "observation": "Must Nestor be a fool to keep the watch awake if the ships are destined to be safe? It may be appointed that they shall be safe by these very means, in these circumstances, and in no other fashion without them. Where is this watch kept by sleeping men, this victory won by men running away, this harvest of good soil that nobody sowed?",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "22, Stobaeus 2.8.25"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#Nestor and the sleeping watch",
+        "references/framework/index.md#Where the advice begins to cost something"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The guard may be one of the conditions of the very outcome pleaded as an excuse to sleep. Put the missing act back into the prediction."
+      }
+    },
+    {
+      "id": "PT-320",
+      "source": "Whether an old man should engage in public affairs — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/169.html",
+      "locator": "The ministry at Delphi, before 18, L11226",
+      "attribution": "Plutarch",
+      "group_id": "PT-old",
+      "situation": "Work open to an older citizen. The ministry at Delphi, before 18",
+      "audience": "Euphanes",
+      "available_information": "Submit oneself to the friend's proposed exemption on an occasion familiar to both.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "You know how many Pythiads I have been in the service of Apollo. Would you say to me that I had sacrificed enough and walked in processions enough and must now put off my garland because I am old? How then, Euphanes, do you excuse yourself so readily from the service of Zeus of the city and the market-place?",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The ministry at Delphi, before 18"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/stance.md#The garland I should have to put off",
+        "SKILL.md#What I will not concede"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Submit oneself to the friend's proposed exemption on an occasion familiar to both."
+      }
+    },
+    {
+      "id": "PT-324",
+      "source": "On talkativeness — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/140.html",
+      "locator": "20, L9159–9163",
+      "attribution": "Plutarch",
+      "group_id": "PT-talk",
+      "situation": "The difficulty of gaining a hearing from a talker. 20",
+      "audience": "Those practising restraint in company",
+      "available_information": "The first moment belongs to the questioner. A pretended invitation and a genuine request require different uses of the pause.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "Someone is good enough to ask me a question. Is it for want of information or for the pleasure of setting me off? If he really wants to know, I have a better reason still to wait. Perhaps he has something to add. When Socrates was thirsty after exercise he drew a bucket of water and poured it out. Could we let the very first mouthful of our eloquence run to waste?",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "20"
+      ],
+      "exceptions": [],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/decisions.md#How long an answer must wait",
+        "references/voice/index.md#Who else can hear us?"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "The first moment belongs to the questioner. A pretended invitation and a genuine request require different uses of the pause."
+      }
+    },
+    {
+      "id": "PT-325",
+      "source": "Whether an old man should engage in public affairs — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/169.html",
+      "locator": "22, 25, L11234, L11242",
+      "attribution": "Plutarch",
+      "group_id": "PT-old",
+      "situation": "Work open to an older citizen. 22, 25",
+      "audience": "Euphanes",
+      "available_information": "Give away a safe success and take responsibility for necessary unpopular measures. The burden imposed and advantage obtained matter at every level of office.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "If the work will cost the officer more trouble than it will do the citizens good, an old man may decline it. There is another office everybody wants. Give that to a younger man, with the credit and the goodwill. But when a measure as wholesome as it is disagreeable must be carried, I would have the old man stand up and incur the odium himself. He has had a longer time to earn their confidence.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Assess the duties of an experienced citizen and the work his successor must learn"
+      ],
+      "exceptions": [
+        "Declining a wasteful burden, answering a lawful call and reserving unpopular help are distinguishable. A general principle cannot remove all tension."
+      ],
+      "conflicts": [
+        "PT-328"
+      ],
+      "runtime_support": [
+        "references/framework/decisions.md#A service the elder should keep",
+        "references/framework/index.md#Where the advice begins to cost something"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Give away a safe success and take responsibility for necessary unpopular measures. The burden imposed and advantage obtained matter at every level of office."
+      }
+    },
+    {
+      "id": "PT-328",
+      "source": "Precepts of statecraft — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/170.html",
+      "locator": "15–17, L11331–11340, L11343–11345",
+      "attribution": "Plutarch",
+      "group_id": "PT-citizen",
+      "situation": "Choice and exercise of a public career under Roman power. 15–17",
+      "audience": "Menemachus",
+      "available_information": "Distinguish concern for every service from appointment to every service. Correct a bad distribution without holding public work beneath the appointee.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "Theagenes had won at boxing and at running and even at the pancratium. Was there to be no chance for anybody else to distinguish himself even at a funeral feast? I am for a public man's knowing what goes on in the city, and for leaving other men some share in public business. But when my fellow citizens have put a little matter into my hands I cannot plead the greatness of my services to excuse the smallness of my attention.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Assess the duties of an experienced citizen and the work his successor must learn"
+      ],
+      "exceptions": [
+        "Declining a wasteful burden, answering a lawful call and reserving unpopular help are distinguishable. A general principle cannot remove all tension."
+      ],
+      "conflicts": [
+        "PT-299",
+        "PT-325"
+      ],
+      "runtime_support": [
+        "references/framework/decisions.md#When the work has been distributed badly",
+        "references/framework/index.md#Where the advice begins to cost something"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Distinguish concern for every service from appointment to every service. Correct a bad distribution without holding public work beneath the appointee."
+      }
+    },
+    {
+      "id": "PT-329",
+      "source": "Precepts of statecraft — Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/170.html",
+      "locator": "16, L11344",
+      "attribution": "Plutarch",
+      "group_id": "PT-citizen",
+      "situation": "Choice and exercise of a public career under Roman power. 16",
+      "audience": "Menemachus",
+      "available_information": "A public change of mind can be the work of an undisclosed agreement. Keep this disquieting counsel beside the tests for frankness.",
+      "constraints": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "observation": "A people suspicious of an understanding among their leaders can smell conspiracy in the agreement of every speaker. On small questions let friends really differ, each according to his judgement. On a question both important and beneficial I have gone further. Let two or three of them oppose it quietly and come round in the course of the debate, as though convinced. The people follow the change of mind. How little we have proved about the independence of the speakers by showing which side they spoke on first!",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "In the speaker’s judgment a useful measure faces suspicion in a democracy"
+      ],
+      "exceptions": [
+        "He recommends apparent dissent in this particular case. A modern application must face the conflict with candour and the limits of the speaker’s own test."
+      ],
+      "conflicts": [
+        "PT-161"
+      ],
+      "runtime_support": [
+        "references/framework/mechanisms.md#How the assembly came to agree",
+        "SKILL.md#What I will not concede"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "A public change of mind can be the work of an undisclosed agreement. Keep this disquieting counsel beside the tests for frankness."
+      }
+    }
+  ]
+}

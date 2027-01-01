@@ -1,0 +1,4632 @@
+{
+  "numbering": "L counts nonempty paragraphs in each file starting at one. For the member list below, take the body elements h1–h6, p, li, pre, td, dt and dd in document order. Concatenate each element’s descendant text, join whitespace-separated fields with a space, drop empty results and join with LF. The included HTML members are ordered lexicographically. Fragment identifiers point to starts. Long works can continue into subsequent members. The 9E stream includes just four English essays. All bounds use this numbering, including selections within a paragraph. The companion alignment gives locations in two complete Markdown witnesses. The four English Waterfield texts have independent 9E numbering. Each rendering has its own disposition. A passage repeated in translation counts once. For Shilleto retain this numbering and read also the text between numbered elements. The verse and its notes after L638–639, for instance, lie between the paragraphs in the HTML. The reported stream digest identifies the original numbered paragraphs. The member digests cover the intervening text too.",
+  "files": {
+    "7": {
+      "file": "Complete Works of Plutarch.epub",
+      "lines": 27622,
+      "paragraph_stream_sha256": "703e7a9284266e4bb4c86f59a76595a9cfa4d506b84ff6d3ca18abbec6482baa",
+      "sha256": "f186f7feddebf75f41900cfc77dae936fcfd3b372b6ce89cec0733cb1d2bff45",
+      "members": {
+        "Ops/001.html": {
+          "first": 1,
+          "end": 0,
+          "sha256": "9ef5b88a5ad45b6d5f2f43874aca5b5aa770008f09d2dd5e3e1f7eb7d59e3f9b"
+        },
+        "Ops/002.html": {
+          "first": 1,
+          "end": 15,
+          "sha256": "3faf81dc57b24382f495eadbc14baa9735cdc2ee22bbcb4fcc6208fdb585432b"
+        },
+        "Ops/003.html": {
+          "first": 16,
+          "end": 15,
+          "sha256": "c3b1992fe20ac3cfffe6adeb5424da344c5ccfa12bb05bdcdf2734310f1f5b69"
+        },
+        "Ops/004.html": {
+          "first": 16,
+          "end": 18,
+          "sha256": "a46df1bf06c07293eb4a83b6dc259f6bc5913009457c08a7b31b6918b276daf5"
+        },
+        "Ops/005.html": {
+          "first": 19,
+          "end": 18,
+          "sha256": "44c0de1034eae0a62916a45e5a7aec1356769d7b946115b631c02873545825a6"
+        },
+        "Ops/006.html": {
+          "first": 19,
+          "end": 30,
+          "sha256": "26e516caea06d9b5994233f71de98f91e4721aeea66bb0c8cee23df782703e96"
+        },
+        "Ops/007.html": {
+          "first": 31,
+          "end": 32,
+          "sha256": "39bcec315058f6823b831be00fef23a26b546c8e593d1663c55ef4b403a8bf4a"
+        },
+        "Ops/008.html": {
+          "first": 33,
+          "end": 33,
+          "sha256": "bd4d57255c58dedeb8c948a435aa3aaec5df3956a3b1c5e8e899da42bb66561f"
+        },
+        "Ops/009.html": {
+          "first": 34,
+          "end": 39,
+          "sha256": "c9e575a88b45c8cd821a3de77d71b9fe4ef144d21271d470eecb830783acc140"
+        },
+        "Ops/010.html": {
+          "first": 40,
+          "end": 40,
+          "sha256": "f970d5b473b1ad0a86c41cb550b3b5ab23336a7e53372a66b10cccb7f4161012"
+        },
+        "Ops/011.html": {
+          "first": 41,
+          "end": 41,
+          "sha256": "0615c3ce1fec516cde606eae46709942d003b964228a6ea537a4b6bbf796a0f7"
+        },
+        "Ops/012.html": {
+          "first": 42,
+          "end": 111,
+          "sha256": "252a7cd6136d0c35da99787acd7ea793fd56e2d51ddfa40523e6c14bdaeec205"
+        },
+        "Ops/013.html": {
+          "first": 112,
+          "end": 112,
+          "sha256": "a0194ed734081a92c1b92e0650240ef2a4fdf861e73d137b442a71ab8cec0957"
+        },
+        "Ops/014.html": {
+          "first": 113,
+          "end": 113,
+          "sha256": "7a2ddfbe97c23d507251a63f60e40894cd012f8c4b4d2c8ee9858ecc88ec5f2e"
+        },
+        "Ops/015.html": {
+          "first": 114,
+          "end": 218,
+          "sha256": "c0c25f6ef86997d109db0c6db44404cc09de565a5ad9ab69831acfb7f762999a"
+        },
+        "Ops/016.html": {
+          "first": 219,
+          "end": 295,
+          "sha256": "c7061af35163328c8ee90c45e9305f1ef4ebeb90022cb5e3cc6fcd3658178afa"
+        },
+        "Ops/017.html": {
+          "first": 296,
+          "end": 302,
+          "sha256": "20f715d11a6e6216a9ca0d4c2a4612f8af10988775048768a377622f7575cdb8"
+        },
+        "Ops/018.html": {
+          "first": 303,
+          "end": 387,
+          "sha256": "2057d5edec93d2cc2670533678ace2a29a1fd3ee993ce02bc5f46b96031702b6"
+        },
+        "Ops/019.html": {
+          "first": 388,
+          "end": 434,
+          "sha256": "62ace80930586fc2e3590d0b011dbd4c6fcc9a454fb274069f92f78f9714ee27"
+        },
+        "Ops/020.html": {
+          "first": 435,
+          "end": 453,
+          "sha256": "1a0ab8fc0754fc93afa776c1e4d505aab6d6e52a15066f8f731b3e432b3554cd"
+        },
+        "Ops/021.html": {
+          "first": 454,
+          "end": 610,
+          "sha256": "8ade425f7f366845a2ba5b152ce8c09abd13c08176f1d970cdd885e9a95d83ef"
+        },
+        "Ops/022.html": {
+          "first": 611,
+          "end": 656,
+          "sha256": "c0e361d8066380c89f017dd93d91b0612188a8b2fb664c1d7071248e42352971"
+        },
+        "Ops/023.html": {
+          "first": 657,
+          "end": 668,
+          "sha256": "87779ee873417e77b9bc513a8277457d923fe6faa7d3723061947b7c49a617f5"
+        },
+        "Ops/024.html": {
+          "first": 669,
+          "end": 784,
+          "sha256": "a07e13b814f02716e44f49744a7d64e581910ef01944296e1bdcc946e8b9d6cc"
+        },
+        "Ops/025.html": {
+          "first": 785,
+          "end": 866,
+          "sha256": "07769dbd72ce88c843e70db9e9f7efa8f9fb692199dfd27e2931599f4c8a53da"
+        },
+        "Ops/026.html": {
+          "first": 867,
+          "end": 990,
+          "sha256": "132132e65d46b2a3f170cf74edc8aa935fd1a19fb92a7bb964ee873bdb844000"
+        },
+        "Ops/027.html": {
+          "first": 991,
+          "end": 1043,
+          "sha256": "da21de1fed67661e245ea4397859e8ed35ffa9462ce5f845423e4bf968f622e6"
+        },
+        "Ops/028.html": {
+          "first": 1044,
+          "end": 1049,
+          "sha256": "8d4558878fd2296a140f34b988540db2b1defc6fa86080e427b66d94b8fbafdc"
+        },
+        "Ops/029.html": {
+          "first": 1050,
+          "end": 1182,
+          "sha256": "9cf4a59555b17a3127fb8de32172d6a2c7d414b5095271607a907b5ae3c8fd0f"
+        },
+        "Ops/030.html": {
+          "first": 1183,
+          "end": 1267,
+          "sha256": "2318ca57f3d0438e0d1b96f472e9a2b65804a6ddec5b7d9233c7cb6675103627"
+        },
+        "Ops/031.html": {
+          "first": 1268,
+          "end": 1275,
+          "sha256": "8b36b5b215be5c489e32652ee9cf870f15ebf6e060ea6715ab1904452a19562b"
+        },
+        "Ops/032.html": {
+          "first": 1276,
+          "end": 1341,
+          "sha256": "ad79269166bcf49f8070d99e83159da5806031c8ab05575c1aaf1d46cf771a9c"
+        },
+        "Ops/033.html": {
+          "first": 1342,
+          "end": 1402,
+          "sha256": "0bc875c099c7bcbae108737aea2c6f2ba5cf24c82f5909b94597c7486614eb96"
+        },
+        "Ops/034.html": {
+          "first": 1403,
+          "end": 1407,
+          "sha256": "59ed15b818ffba1e32a998ec4819431c3f835cb2e6b64d581791062c64f09b7b"
+        },
+        "Ops/035.html": {
+          "first": 1408,
+          "end": 1468,
+          "sha256": "ab479087ff10ca339a08f8c270efb5fc9f10ff9b2877f33010e494943d7d7890"
+        },
+        "Ops/036.html": {
+          "first": 1469,
+          "end": 1521,
+          "sha256": "17b57d2e0ff067dc132f4d842dec5720afc222c3fae277e2b4e249fbae09bda9"
+        },
+        "Ops/037.html": {
+          "first": 1522,
+          "end": 1528,
+          "sha256": "74a539f50c6c8301717e7ac5dbf2864d3e5aee6d2cbf1a960920746b63d7b4d8"
+        },
+        "Ops/038.html": {
+          "first": 1529,
+          "end": 1610,
+          "sha256": "9120e305a37f5bdcea8877bcda8efb73b9c9246522b202f587e7dbfe2253f325"
+        },
+        "Ops/039.html": {
+          "first": 1611,
+          "end": 1670,
+          "sha256": "71cf8553201f14ca2722ffdaf386a0ef7d81803aa23f31c5326e4ad680d10ee5"
+        },
+        "Ops/040.html": {
+          "first": 1671,
+          "end": 1685,
+          "sha256": "a66a60926ac625cb25927fc21ad97ddb2f812d2cb9d51132f3e7abd9a7a2559d"
+        },
+        "Ops/041.html": {
+          "first": 1686,
+          "end": 1724,
+          "sha256": "15cb55d711fea71641a889a0b6159ea4cbc175ea33c1a557945e91f459056e85"
+        },
+        "Ops/042.html": {
+          "first": 1725,
+          "end": 1773,
+          "sha256": "7e59442387a2dd7468b87744c53549405270079e02c1eb6e197f8e04300440e0"
+        },
+        "Ops/043.html": {
+          "first": 1774,
+          "end": 1780,
+          "sha256": "e3e47f7075f5d6b03d3bdca2d453b2c593cc797d1d95737e8021be83a1e30caf"
+        },
+        "Ops/044.html": {
+          "first": 1781,
+          "end": 1854,
+          "sha256": "b8371bd49f8078f109ec88c9dc3fb530684a4a3f8769dc6e52cac9eff74ae31a"
+        },
+        "Ops/045.html": {
+          "first": 1855,
+          "end": 1946,
+          "sha256": "7d4e9143abb7148a76b878c5b5c33f1d664ab856215157146de343622fa69276"
+        },
+        "Ops/046.html": {
+          "first": 1947,
+          "end": 2018,
+          "sha256": "36df5b35f57b32c2fea7452a2ab31d780caa9c8fc2b5d000a7947f8c615a1133"
+        },
+        "Ops/047.html": {
+          "first": 2019,
+          "end": 2087,
+          "sha256": "6aa7e1f585c265265ecb23c3011bb6a9674df026f8786e2625307ae70cb175d8"
+        },
+        "Ops/048.html": {
+          "first": 2088,
+          "end": 2101,
+          "sha256": "702769feb6c5c59ce73b7637c4eb2f1844876a14eecdc3917b582f797f9073ef"
+        },
+        "Ops/049.html": {
+          "first": 2102,
+          "end": 2186,
+          "sha256": "aacb13ce6a27ee4cd6c3e41196363d9507f26205e159b80f91b342dc8e16e3a6"
+        },
+        "Ops/050.html": {
+          "first": 2187,
+          "end": 2280,
+          "sha256": "00ba200328f8d66f3f7bf1ddcce9ae944827f95511338d342981fa173c4347e4"
+        },
+        "Ops/051.html": {
+          "first": 2281,
+          "end": 2281,
+          "sha256": "3fd04bb9a3a6969df12e2aba444a3cb0f9016562f64226edbad9534be191417c"
+        },
+        "Ops/052.html": {
+          "first": 2282,
+          "end": 2288,
+          "sha256": "f9da3d9f48ba12e8a3bc7da66087631e6e12620ae1d74097e0535b71bea9387f"
+        },
+        "Ops/053.html": {
+          "first": 2289,
+          "end": 2420,
+          "sha256": "37bfba8d292cc2fa9bfa4225e77a2a9f7ad2f739d83568d374719375d04c63e7"
+        },
+        "Ops/054.html": {
+          "first": 2421,
+          "end": 2497,
+          "sha256": "17bd9bc8123a12f17174635466addb50aaf20f393ae90a7dd53294bf821e48cf"
+        },
+        "Ops/055.html": {
+          "first": 2498,
+          "end": 2508,
+          "sha256": "3135e16e6a225b65a48cbeddaa1519470b43c0cfa756e2f84894aae87ce0cb0d"
+        },
+        "Ops/056.html": {
+          "first": 2509,
+          "end": 2548,
+          "sha256": "71128dc04d310bce78bed59ac977e40f203015b1c06e4dbe23c6408169a1ee9a"
+        },
+        "Ops/057.html": {
+          "first": 2549,
+          "end": 2589,
+          "sha256": "bda0d9943ec365e7d690b9b041d59c38c7d902891ad600e7bdfc82648b94397a"
+        },
+        "Ops/058.html": {
+          "first": 2590,
+          "end": 2593,
+          "sha256": "2b2d34c009cc803a8334378f90c62ec0a0cef91b26ae88047c36009fe04f1ffd"
+        },
+        "Ops/059.html": {
+          "first": 2594,
+          "end": 2663,
+          "sha256": "1d68073fad8208c4c8e863ce452a38ac0cfdfe665c08770b4d88a108d35fdb8a"
+        },
+        "Ops/060.html": {
+          "first": 2664,
+          "end": 2757,
+          "sha256": "1fddba4f45016c756f5a93bdef41024b3c1a301d4b4daec51070747f1d94e687"
+        },
+        "Ops/061.html": {
+          "first": 2758,
+          "end": 2806,
+          "sha256": "70253bd34425ff9e4b9e11457ea754eb33deee1130cd273871e24bd6e8ac90ec"
+        },
+        "Ops/062.html": {
+          "first": 2807,
+          "end": 2814,
+          "sha256": "9730e73cfdb3d0f8a4bbff6830a86dc0af0690221e1439967859d019212908e3"
+        },
+        "Ops/063.html": {
+          "first": 2815,
+          "end": 2914,
+          "sha256": "fc5287b33058efcfceb9c5b6531068e8f3137246830761300f9cf074455c285a"
+        },
+        "Ops/064.html": {
+          "first": 2915,
+          "end": 2965,
+          "sha256": "14dc22ac6274e2c6a5eb3515fcc2c0935ce7d9d7e6311ae5585ca0d82f98a08e"
+        },
+        "Ops/065.html": {
+          "first": 2966,
+          "end": 3058,
+          "sha256": "2334f193dd23fee7a05123e11328b7c680ccf228f983907e24b7246ee02573ee"
+        },
+        "Ops/066.html": {
+          "first": 3059,
+          "end": 3073,
+          "sha256": "c0dd369313509d2f63360fb4929a96c2f51efee04a5e7a8ef9194061deab0c38"
+        },
+        "Ops/067.html": {
+          "first": 3074,
+          "end": 3136,
+          "sha256": "9615fd210f180dfe6873d13900ce8417862078d7d2a39694b095313415bbadbd"
+        },
+        "Ops/068.html": {
+          "first": 3137,
+          "end": 3225,
+          "sha256": "82ae8b2da2a759dd42b71466cdf6fc1d2eda36fdf5bdc5c55fd32ae39bf9fc4b"
+        },
+        "Ops/069.html": {
+          "first": 3226,
+          "end": 3257,
+          "sha256": "2f26530b373fc592edb82f038424bfb06395e1f529f5cb9aab14974adde0ed39"
+        },
+        "Ops/070.html": {
+          "first": 3258,
+          "end": 3294,
+          "sha256": "502c52bc9ea430bec9fecaca33b081f351b8ef57c908916c519a6a187373b83f"
+        },
+        "Ops/071.html": {
+          "first": 3295,
+          "end": 3361,
+          "sha256": "4ff8f0810c256273968a4f43aae82c9456dfe5534b8ba969341c34e58785703b"
+        },
+        "Ops/072.html": {
+          "first": 3362,
+          "end": 3394,
+          "sha256": "d2e3692b92f4998980fdc99777d6b9581ba63a5e3e3f2730663fc78344045191"
+        },
+        "Ops/073.html": {
+          "first": 3395,
+          "end": 3421,
+          "sha256": "65858a62cc57d1ea02f9f3bdfa03d035aeb5105f8ae7054f4856021270b2279f"
+        },
+        "Ops/074.html": {
+          "first": 3422,
+          "end": 3428,
+          "sha256": "daca49418776ab99a925fdd4190395da5bea6974e8619e3f0fb107d3824b75bf"
+        },
+        "Ops/075.html": {
+          "first": 3429,
+          "end": 3499,
+          "sha256": "aab1e0c44ee12430e931dd5ea6e9b1efb1dab6fda9ce2f06771e2e4e395fb784"
+        },
+        "Ops/076.html": {
+          "first": 3500,
+          "end": 3574,
+          "sha256": "f1f863997cbc1b7bd6a92f239c5afeab50cf07daa52509e5f1789d32ab4fb6b0"
+        },
+        "Ops/077.html": {
+          "first": 3575,
+          "end": 3584,
+          "sha256": "28180f1b42f8a70885be270007c2843e4e6587c35733d21cf0ffceed1e253325"
+        },
+        "Ops/078.html": {
+          "first": 3585,
+          "end": 3692,
+          "sha256": "d865eec305ab969ffdf205da0e227545b96706d6e09385a3bbd2e5dd2482ed75"
+        },
+        "Ops/079.html": {
+          "first": 3693,
+          "end": 3777,
+          "sha256": "d68980af6ad76a44ee54189f6eb87df4566de355ac20a86aff13da6139b9504c"
+        },
+        "Ops/080.html": {
+          "first": 3778,
+          "end": 3820,
+          "sha256": "b8e09fd7bd68ff7e091939c8d32f3be09092810cf177d50864d160acd58beccb"
+        },
+        "Ops/081.html": {
+          "first": 3821,
+          "end": 3832,
+          "sha256": "0345829ee1d349d130d8d41606f3ed87cf2c78e8ea4e1ba2f4c6eb5abc8be6d0"
+        },
+        "Ops/082.html": {
+          "first": 3833,
+          "end": 3911,
+          "sha256": "a827738e9237d449a073676f9a810b86ae879306c73ff68e1e1908ba59a8aad4"
+        },
+        "Ops/083.html": {
+          "first": 3912,
+          "end": 3999,
+          "sha256": "2749e2bc7dd3c6e4b87de70673f610384ca8b5d331762489467e39ccf43e452d"
+        },
+        "Ops/084.html": {
+          "first": 4000,
+          "end": 4007,
+          "sha256": "fff8620182ca21161bde0f32d270e46110a9a5e96d89deaa21549c8ef0cb8d57"
+        },
+        "Ops/085.html": {
+          "first": 4008,
+          "end": 4008,
+          "sha256": "0baf51ddc988743d016ee114b65e9c657dfd2c6487b73c836d48859875d66e04"
+        },
+        "Ops/086.html": {
+          "first": 4009,
+          "end": 4052,
+          "sha256": "bea6143a79331a31c67b77a680901eaacd6f01a9c1e0e01b98edae6c07785904"
+        },
+        "Ops/087.html": {
+          "first": 4053,
+          "end": 4140,
+          "sha256": "e363c72a6309864d4422d39cd0502fb744d97c84479e8f0206072db61cd6fa91"
+        },
+        "Ops/088.html": {
+          "first": 4141,
+          "end": 4184,
+          "sha256": "30eea10d2a899814f12a9a4e06ed4b2669773a1a82760938fa81d96e85fc2127"
+        },
+        "Ops/089.html": {
+          "first": 4185,
+          "end": 4214,
+          "sha256": "e599ddf3b002d2ddc10d36b926c46dc620234ab7f9701c1d15a4ba7222efadd2"
+        },
+        "Ops/090.html": {
+          "first": 4215,
+          "end": 4219,
+          "sha256": "cfa0bcdb318cd8dbe95c9cadba4a8290604bdc454c11000c0d34df9f3d2068da"
+        },
+        "Ops/091.html": {
+          "first": 4220,
+          "end": 4220,
+          "sha256": "2f7f0e44b1032c2e8f2033b526a3d75fc0ccb396b212038eacdb3eb585edd87e"
+        },
+        "Ops/092.html": {
+          "first": 4221,
+          "end": 4314,
+          "sha256": "c6e0669277c2bb788d7b01d0865298c7b5c288a1b26646245ed2f3065d752c18"
+        },
+        "Ops/093.html": {
+          "first": 4315,
+          "end": 4315,
+          "sha256": "ffa486d37a3859d97dbd071d66234eb1c3b6652cf53037c5db8e4614964f16a9"
+        },
+        "Ops/094.html": {
+          "first": 4316,
+          "end": 4394,
+          "sha256": "b8fc95f3fb342b81ebc23565b2d5fa81e3db2b445ae4c6be1909a10d64575d9a"
+        },
+        "Ops/095.html": {
+          "first": 4395,
+          "end": 4750,
+          "sha256": "65adb3c559b584b3c8cfd416f46e64fb70d87a09cdfbf80d09388581cecb2af5"
+        },
+        "Ops/096.html": {
+          "first": 4751,
+          "end": 4795,
+          "sha256": "d9a1150c713843b2e2ccb834ddf3b2e715435ae0d17dbff598d5d7c49f5d7d54"
+        },
+        "Ops/097.html": {
+          "first": 4796,
+          "end": 4951,
+          "sha256": "0512b4c5958510476417a3709e09a8c3b75e4a2b6bbebe9053d86c97f6ab1cb4"
+        },
+        "Ops/098.html": {
+          "first": 4952,
+          "end": 5023,
+          "sha256": "0bb49320bc3ee80519c038c7e22f89042ee9dae139f1752881b0879b79571c7b"
+        },
+        "Ops/099.html": {
+          "first": 5024,
+          "end": 5024,
+          "sha256": "b491d536a78833776f8a4c93efad2bcb722280bde93dd01b4c4a507456704518"
+        },
+        "Ops/100.html": {
+          "first": 5025,
+          "end": 5080,
+          "sha256": "226c89d6759ba6782ffb165d2cfffe4d2f3386498a55fe2a0baef32a7d104f0e"
+        },
+        "Ops/101.html": {
+          "first": 5081,
+          "end": 5135,
+          "sha256": "835cd792cb45dd3bff4ab876c940d09ffe7a0d1fbbf51fc803c9c33db62d2298"
+        },
+        "Ops/102.html": {
+          "first": 5136,
+          "end": 5175,
+          "sha256": "6de271b6b978f42f820474e3ed2716a38ad2c5e42024b8b6416beca07484ea3d"
+        },
+        "Ops/103.html": {
+          "first": 5176,
+          "end": 5193,
+          "sha256": "94c1e97f62bd185ad5f973c95d26472e96390c032c4b6908ae15d21716dedbc4"
+        },
+        "Ops/104.html": {
+          "first": 5194,
+          "end": 5589,
+          "sha256": "bd47c7f4bf2eb52e1a12a2975fbc656ca3ed8c4d208d52067945d5c8a8a5d860"
+        },
+        "Ops/105.html": {
+          "first": 5590,
+          "end": 5657,
+          "sha256": "6e8e8defac1c5879720fa9b7913b8a09a74a3eda2232569c389d0702c2971dab"
+        },
+        "Ops/106.html": {
+          "first": 5658,
+          "end": 5730,
+          "sha256": "db93813e5fde0d3ad2b6c0ffdcae06695456ee2cba0a9c8d9cf34bdad6ec0c5b"
+        },
+        "Ops/107.html": {
+          "first": 5731,
+          "end": 5921,
+          "sha256": "9b79b58bee574ca5b092b31a672fd37b5da2462bba9118f13601a43eb2a06b58"
+        },
+        "Ops/108.html": {
+          "first": 5922,
+          "end": 6016,
+          "sha256": "c56cbf668b7c42dbc9c638fc1f150d5ff9e19ac9c53ed9e85b6ae99264847886"
+        },
+        "Ops/109.html": {
+          "first": 6017,
+          "end": 6017,
+          "sha256": "8a4f8a81b9a713e62b59da3ecc0fed3e28846b5d993d8199e29cb5dff308399c"
+        },
+        "Ops/110.html": {
+          "first": 6018,
+          "end": 6491,
+          "sha256": "f96d68415d72781c711ff769cd9136d90870d416e1438a41bf20652baecbc894"
+        },
+        "Ops/111.html": {
+          "first": 6492,
+          "end": 6536,
+          "sha256": "d1e078281d2e0817cc80e2cd728506ce351a820cc1ae70aee1aaff7979cef8c6"
+        },
+        "Ops/112.html": {
+          "first": 6537,
+          "end": 6925,
+          "sha256": "cb792816478df817ebbb26018a6042ad980b26c96d1040db40052744465a9c67"
+        },
+        "Ops/113.html": {
+          "first": 6926,
+          "end": 6981,
+          "sha256": "b2f82354e7c15a6bbd4ec404cfe7be6d959b80e978f64feee95c42826218fe84"
+        },
+        "Ops/114.html": {
+          "first": 6982,
+          "end": 7035,
+          "sha256": "7241dcbe8425ffa52f4789cdedd5df2ae99d03c42737386f9a775c2ebad253cc"
+        },
+        "Ops/115.html": {
+          "first": 7036,
+          "end": 7148,
+          "sha256": "07f802cbba42dbf77b609a2c5aa987979755acc433c0aef0c4a0b9b3a0ef5da8"
+        },
+        "Ops/116.html": {
+          "first": 7149,
+          "end": 7149,
+          "sha256": "193566143802771c3d68e38a3d64b4a65828b3096b1a06787502b172cdc7a023"
+        },
+        "Ops/117.html": {
+          "first": 7150,
+          "end": 7548,
+          "sha256": "c184efe26725abde7923ebab64a1e023d41969694073daa8e18920bb3b8837df"
+        },
+        "Ops/118.html": {
+          "first": 7549,
+          "end": 7550,
+          "sha256": "27a67220ed6b1705cdb1d5c73024568e7004fee328309e1905eba546c9f00a85"
+        },
+        "Ops/119.html": {
+          "first": 7551,
+          "end": 7690,
+          "sha256": "022cf7414c2a838994bf3b569548186587304480e2b37f54f0e6c9cce584eb73"
+        },
+        "Ops/120.html": {
+          "first": 7691,
+          "end": 7776,
+          "sha256": "5cb415e97c25d9000ffee0e93fd8e3c9f15fd9bb42d4d2bfa2e0b5dca4e80d8d"
+        },
+        "Ops/121.html": {
+          "first": 7777,
+          "end": 7822,
+          "sha256": "9c936dbb6e750dd01627a971ba0a037d6a076fe885b81953cad6aa783adb502f"
+        },
+        "Ops/122.html": {
+          "first": 7823,
+          "end": 7925,
+          "sha256": "f47703d4a5ac55a48304e6f0ac893fc0fb9c1f4f005473a5c3653d84c2454612"
+        },
+        "Ops/123.html": {
+          "first": 7926,
+          "end": 7968,
+          "sha256": "ca50118a577100ccdcf0326ec2a19ea6470885446f07f6d553e7b443e0836bfb"
+        },
+        "Ops/124.html": {
+          "first": 7969,
+          "end": 7969,
+          "sha256": "4f5b30623d6a63a643595b1244f057576034fac68d88664232a7ca42e4d638f7"
+        },
+        "Ops/125.html": {
+          "first": 7970,
+          "end": 8119,
+          "sha256": "e990212836693861b62d9efabddac28812293079f6683646d850534fb8ea89d7"
+        },
+        "Ops/126.html": {
+          "first": 8120,
+          "end": 8141,
+          "sha256": "47011a912fee7df6a5d1e5efb2d49ead74171d20c533531968233cb6f01f2438"
+        },
+        "Ops/127.html": {
+          "first": 8142,
+          "end": 8191,
+          "sha256": "1c6a5f763f24eea86518f39adf26b36014670d9c56bf33550d684abfea56f69e"
+        },
+        "Ops/128.html": {
+          "first": 8192,
+          "end": 8319,
+          "sha256": "20844ea5b3ae675e04adb10ee8ee4d87de256b370881c55baae42cd603de852f"
+        },
+        "Ops/129.html": {
+          "first": 8320,
+          "end": 8461,
+          "sha256": "7df931f6ae4bf24a5990d932324c33846ada84168e8a9d59c618edfb81365432"
+        },
+        "Ops/130.html": {
+          "first": 8462,
+          "end": 8465,
+          "sha256": "5a2e36c70578f9515168c472308064ef1deaab7e8cf98e887059aa76821d551a"
+        },
+        "Ops/131.html": {
+          "first": 8466,
+          "end": 8466,
+          "sha256": "5dde0d20492bdc3f0a74f2df96c89db1949c4fb91a3129ef53afc8624b1fbc36"
+        },
+        "Ops/132.html": {
+          "first": 8467,
+          "end": 8476,
+          "sha256": "8e012cbd92bb5a3f40fc5197899cb1c8bb44edf33304e408ba8d75450e04b580"
+        },
+        "Ops/133.html": {
+          "first": 8477,
+          "end": 8584,
+          "sha256": "9a30bf99ae91a60e56189b15ea7d7c0a942ed3e2747366f4f5d246a7b95f2cf5"
+        },
+        "Ops/134.html": {
+          "first": 8585,
+          "end": 8702,
+          "sha256": "6e9ed1d36f1db762bb99a6b06ce40409e67b31e7f89c8e19cee95c37a9f1afb3"
+        },
+        "Ops/135.html": {
+          "first": 8703,
+          "end": 8865,
+          "sha256": "f192a37e276d0d50af9f54bfd75c94fad988240db5526812843ee7c4cdaa30e1"
+        },
+        "Ops/136.html": {
+          "first": 8866,
+          "end": 8965,
+          "sha256": "4bfa524e4ac393404f9cf762f669a17034b43ab3e0d2f2ccb506a813e269b1ad"
+        },
+        "Ops/137.html": {
+          "first": 8966,
+          "end": 9022,
+          "sha256": "5b024ad6dd61b233630aefc6426f408de9622f07a55e27541bdcc564ada3fc57"
+        },
+        "Ops/138.html": {
+          "first": 9023,
+          "end": 9039,
+          "sha256": "b33aff2932b7867a87dd261913874f71c01c833f1db15a4f8d85bdcc193d6548"
+        },
+        "Ops/139.html": {
+          "first": 9040,
+          "end": 9059,
+          "sha256": "fb455fce89d7b34949b051affbaf73cab16aaf13cc6aab23d4dc10bfe236bea6"
+        },
+        "Ops/140.html": {
+          "first": 9060,
+          "end": 9179,
+          "sha256": "95079aa9483ac4148e0874823c0b3a33008ed35e66a1ec85b9e312eacb2d46c9"
+        },
+        "Ops/141.html": {
+          "first": 9180,
+          "end": 9258,
+          "sha256": "3e2266d884be5b0182f401af26f3331c4b370c94fc998575e0633be0b64bbf0f"
+        },
+        "Ops/142.html": {
+          "first": 9259,
+          "end": 9259,
+          "sha256": "1c9e8835ad4967494ddc9de1cb80b901238ae8edcf97acebbaa4268afdf841d8"
+        },
+        "Ops/143.html": {
+          "first": 9260,
+          "end": 9307,
+          "sha256": "704982e700edbe2c6da36db57920366f35e7504757fdb231302face8454045d3"
+        },
+        "Ops/144.html": {
+          "first": 9308,
+          "end": 9347,
+          "sha256": "05ce1ab48aaa6dcedebc59835ce39491e3edce1d5e0e1c99140c65f874d71839"
+        },
+        "Ops/145.html": {
+          "first": 9348,
+          "end": 9358,
+          "sha256": "39d626c1c376011f4b094ef51ed61bdae10ae44336714fea35cf463debe7871c"
+        },
+        "Ops/146.html": {
+          "first": 9359,
+          "end": 9472,
+          "sha256": "85c11a029490b81c9686488558e5e8fdcfeb1e42e55d8cdfe5a0494ec8e56166"
+        },
+        "Ops/147.html": {
+          "first": 9473,
+          "end": 9574,
+          "sha256": "ee6041bac7d6bfa4aaadf94c83f58ec4e50b7d68a78b1f676e350be5e62ef3ba"
+        },
+        "Ops/148.html": {
+          "first": 9575,
+          "end": 9627,
+          "sha256": "eb683c34b447f15b944915a79cb4e4a93b81240233cc8dc405e866ecd0fb6572"
+        },
+        "Ops/149.html": {
+          "first": 9628,
+          "end": 9774,
+          "sha256": "be2a4c977370f2edc8ee76066ed2f96cf89bedc6cfb851e5708b51079c3828cc"
+        },
+        "Ops/150.html": {
+          "first": 9775,
+          "end": 9916,
+          "sha256": "7600605ce01acf2b98ac8baf76cb595f91f2d1f44ad59eab45ad9065ad2a6a27"
+        },
+        "Ops/151.html": {
+          "first": 9917,
+          "end": 9934,
+          "sha256": "809a3df17447042b512a50a06e944b76c5d1fef58a8f45e935dfab5e981dd3b9"
+        },
+        "Ops/152.html": {
+          "first": 9935,
+          "end": 9935,
+          "sha256": "b05ef7b8cd20af5fadb1d53545402f535223f901e7b6e42341c4da34232bd46a"
+        },
+        "Ops/153.html": {
+          "first": 9936,
+          "end": 9946,
+          "sha256": "1036c70240488ab8ba0721f103d0f227461a008c0f9a357aef630f18228faa93"
+        },
+        "Ops/154.html": {
+          "first": 9947,
+          "end": 10057,
+          "sha256": "a150d1e9bb1bbb3d137155683321007b439c7c6b012f4e13d38402796bd0d0e2"
+        },
+        "Ops/155.html": {
+          "first": 10058,
+          "end": 10156,
+          "sha256": "0499a4055d14e112c8d3e262b3ee5075829768c8026bb503c0ce4e6eda630a6a"
+        },
+        "Ops/156.html": {
+          "first": 10157,
+          "end": 10240,
+          "sha256": "be5340ec80ba2a968f6e642cc0ae5fb65b64c216c52b41670e8e9d8582c851a1"
+        },
+        "Ops/157.html": {
+          "first": 10241,
+          "end": 10307,
+          "sha256": "052d61d621309b18ff83fcdf3d95f5f1428a0a8eb99077a44bebd85f4bb6e58e"
+        },
+        "Ops/158.html": {
+          "first": 10308,
+          "end": 10394,
+          "sha256": "bfdd30ff43b51611f1f10f29209f0a2e04920b1ce68409f916f0410dbb866273"
+        },
+        "Ops/159.html": {
+          "first": 10395,
+          "end": 10453,
+          "sha256": "51261caba0c307ad6be2eb9c7f2d73ff3856df62f3390713c3cb3b3654bb8ce0"
+        },
+        "Ops/160.html": {
+          "first": 10454,
+          "end": 10564,
+          "sha256": "1df8cf89212e4b70f8eb9ac5b307a9bc53d491cbb26825a5df5524aca18ec314"
+        },
+        "Ops/161.html": {
+          "first": 10565,
+          "end": 10666,
+          "sha256": "5a16947e7cd67882ca9b2fa19970db564800ff907f46d8ad41cfe475548e71b5"
+        },
+        "Ops/162.html": {
+          "first": 10667,
+          "end": 10809,
+          "sha256": "5976ba6ab327f51d17cdc31424005a06f3948c6975682222a3df6e2212ab22f6"
+        },
+        "Ops/163.html": {
+          "first": 10810,
+          "end": 10810,
+          "sha256": "681cc4222a9e141ddf8ca095c8eaabc94f59bc50272ca3ec0f3336ab96236a36"
+        },
+        "Ops/164.html": {
+          "first": 10811,
+          "end": 11076,
+          "sha256": "969d0aa79fe6a348ba23f7d22eb6ebfbf24fd2437a23fd3142b05c9d63043063"
+        },
+        "Ops/165.html": {
+          "first": 11077,
+          "end": 11077,
+          "sha256": "a01fa199cc7426d2da4309bbba87d7990b1b3859640541fb8f17d3e2ae29246e"
+        },
+        "Ops/166.html": {
+          "first": 11078,
+          "end": 11089,
+          "sha256": "f2f1ce6500947d1e88b6b0d09b88c03f8b306a69a18cdbacad040124ae67ea9a"
+        },
+        "Ops/167.html": {
+          "first": 11090,
+          "end": 11113,
+          "sha256": "ade45837fcecab705ffffc6c556565c267339e6dc33a5a12189049a47f2e0653"
+        },
+        "Ops/168.html": {
+          "first": 11114,
+          "end": 11144,
+          "sha256": "2c15d22a469ebfa1afedff91bfd21555890b71afa2f333efc90834ff7cd68471"
+        },
+        "Ops/169.html": {
+          "first": 11145,
+          "end": 11245,
+          "sha256": "efd05823a3db6cb39ea6bf1c0e644a8ed0160441ee122e88cb6ce3926d57cbba"
+        },
+        "Ops/170.html": {
+          "first": 11246,
+          "end": 11401,
+          "sha256": "bf02a450e93ac12c3a7792d4cc22574cd481478a00867e97d3bc31fe8c5afc62"
+        },
+        "Ops/171.html": {
+          "first": 11402,
+          "end": 11409,
+          "sha256": "1bfaee6eb1a637de6dbe094587e092db449cf5463167db6c43ea97e524ad18f8"
+        },
+        "Ops/172.html": {
+          "first": 11410,
+          "end": 11442,
+          "sha256": "a8612e9242e68982c75cd45f383a54385c899e874e1f81540934b3b2ca21e144"
+        },
+        "Ops/173.html": {
+          "first": 11443,
+          "end": 11515,
+          "sha256": "69d74a243ad8b0901d26c815270cb09e5713025a1b968e096294d8fda477db50"
+        },
+        "Ops/174.html": {
+          "first": 11516,
+          "end": 11541,
+          "sha256": "57b76638b7a13d8441af9d66c0c2df1bf530418a0a194240b7781f9ddd7ac513"
+        },
+        "Ops/175.html": {
+          "first": 11542,
+          "end": 11542,
+          "sha256": "2e7996b8c574cab8f0a009d7d26e7f4dec751249fd29c19e34b3d6c21cbb1217"
+        },
+        "Ops/176.html": {
+          "first": 11543,
+          "end": 11608,
+          "sha256": "f348ab6777c596947c7507f28f57df8cde24498db801ef10dc4c7d6e93812820"
+        },
+        "Ops/177.html": {
+          "first": 11609,
+          "end": 11615,
+          "sha256": "2d52b914b0eaed2e07591360f33460b02c10ae7f5ea1089b84655510be660488"
+        },
+        "Ops/178.html": {
+          "first": 11616,
+          "end": 11768,
+          "sha256": "451e48e540afe88d9a925816fdc9921750d0ebb079bf52f46ddf8d51b31114cb"
+        },
+        "Ops/179.html": {
+          "first": 11769,
+          "end": 11867,
+          "sha256": "8e9c549394a760a005afd2b9078e41f2af4a9f3a105d45bf55315e05d6e07012"
+        },
+        "Ops/180.html": {
+          "first": 11868,
+          "end": 11928,
+          "sha256": "fb9d827787d3b144472cd2f49dff72c480c11050b204a62772c62ebf5e1243cb"
+        },
+        "Ops/181.html": {
+          "first": 11929,
+          "end": 12005,
+          "sha256": "9cb14c2a3380350e3cdff02887eefa2978b39ffecf7407bfd79898494407021e"
+        },
+        "Ops/182.html": {
+          "first": 12006,
+          "end": 12212,
+          "sha256": "3eb8fbe5fd1507179b3662ccdf231a123d1192af60a83cb69ca8250d38958321"
+        },
+        "Ops/183.html": {
+          "first": 12213,
+          "end": 12213,
+          "sha256": "00f701ec8dbfbc340336e0bb0b0214b81b6fb2156611f4baeb1d5843467e5ec6"
+        },
+        "Ops/184.html": {
+          "first": 12214,
+          "end": 12309,
+          "sha256": "ae19e111cda15a2e779455ea5968e5bd826422a7c1531fefee59545050346baa"
+        },
+        "Ops/185.html": {
+          "first": 12310,
+          "end": 12365,
+          "sha256": "92a0c5d7861571ef00ee1fd04f4c68345b517e942dd2ed6d42320729ec1ba74f"
+        },
+        "Ops/186.html": {
+          "first": 12366,
+          "end": 12383,
+          "sha256": "cefbeefec123302f14fe0aaa72af99b2d8513792c84244f8020b374a7c66ee73"
+        },
+        "Ops/187.html": {
+          "first": 12384,
+          "end": 12572,
+          "sha256": "b818cf75c4f3d3741aa3d4723b8385932c92e9a1387b34d5aec35cefabe5e1a2"
+        },
+        "Ops/188.html": {
+          "first": 12573,
+          "end": 12614,
+          "sha256": "f8216bac2879cf015cfadde300080255637a788c428de5fe49ba9e087dbaaa78"
+        },
+        "Ops/189.html": {
+          "first": 12615,
+          "end": 12652,
+          "sha256": "e91ad579dc021300e6158e01bfbb5a35f3173a5524e6ca6593df4d61674c1c50"
+        },
+        "Ops/190.html": {
+          "first": 12653,
+          "end": 12653,
+          "sha256": "98abade0db375caa5586ee57b4b492e320c1364d0b5dcc6b7cf23a090330b665"
+        },
+        "Ops/191.html": {
+          "first": 12654,
+          "end": 12742,
+          "sha256": "412a037eacea8fa8aa66bd25046d11251781699d58a9e9d1afa8918eb98dadb0"
+        },
+        "Ops/192.html": {
+          "first": 12743,
+          "end": 12814,
+          "sha256": "4986200a2d7880dd80716a89bb6e9cd01479031d279df719b38b1d1c111550f0"
+        },
+        "Ops/193.html": {
+          "first": 12815,
+          "end": 12909,
+          "sha256": "640ed2227f22db4f09da811b74fec5a8203b6973a11deab36663c9b08cd1cb45"
+        },
+        "Ops/194.html": {
+          "first": 12910,
+          "end": 12924,
+          "sha256": "8f5cb75eabdea386a1e87270bf39f8da5a5c3f414352c16ced6b55bd5d7f2756"
+        },
+        "Ops/195.html": {
+          "first": 12925,
+          "end": 13040,
+          "sha256": "b60b3f5b335e5c02b4707b44a75a60f9f9608dff88e3876ac27f40ed943b9dd8"
+        },
+        "Ops/196.html": {
+          "first": 13041,
+          "end": 13041,
+          "sha256": "e5f0d270651ba211196ba2438cdbf5b3d33471e708df1b0d207ce36a4e5c35a5"
+        },
+        "Ops/197.html": {
+          "first": 13042,
+          "end": 13155,
+          "sha256": "92048254d1843c3ec4806458fb2141be32746216c77399df840dffec245a551a"
+        },
+        "Ops/198.html": {
+          "first": 13156,
+          "end": 13241,
+          "sha256": "ffda619c6a2b47c34fda51422889918e3eb663bbb3928e658318b81a396c781a"
+        },
+        "Ops/199.html": {
+          "first": 13242,
+          "end": 13274,
+          "sha256": "792c9cbeaa16976e45a316755ae849f804a438078a9ed682a96a561961eb5cad"
+        },
+        "Ops/200.html": {
+          "first": 13275,
+          "end": 13274,
+          "sha256": "a77a976dfbe720fc0c8b8aafdade7a2ac499eb0dff1768edb66add0886e71fd8"
+        },
+        "Ops/201.html": {
+          "first": 13275,
+          "end": 13370,
+          "sha256": "27625a298192cea481dd14babd6bbb42f2f3c87721fe3a2eedfda005b5218bdc"
+        },
+        "Ops/202.html": {
+          "first": 13371,
+          "end": 13372,
+          "sha256": "d5bf5e6d7726e3b92a4f6d0d0aa9622cec3679da2876f7ba5008d4656f7b3816"
+        },
+        "Ops/203.html": {
+          "first": 13373,
+          "end": 13523,
+          "sha256": "c63f9437b1995f44338f045241e7c9ef43960dc23ec82facb9b008f05db2e427"
+        },
+        "Ops/204.html": {
+          "first": 13524,
+          "end": 13524,
+          "sha256": "8fb86cab89cf07ca7e98e0469685ce92408067b15ad7ea26418930544f68ea80"
+        },
+        "Ops/205.html": {
+          "first": 13525,
+          "end": 13637,
+          "sha256": "f5af5632660f62c358e674485c380c235076a49611f5766f5ffd3af5a8a39d45"
+        },
+        "Ops/206.html": {
+          "first": 13638,
+          "end": 13730,
+          "sha256": "6df4ad861af277c0a935688dec732896f7985383bf45443590bfa63c678ee9dc"
+        },
+        "Ops/207.html": {
+          "first": 13731,
+          "end": 13741,
+          "sha256": "ca6420cce661a1d38d3022128a12383bb758dec92fe49183e40d7ac5bd916346"
+        },
+        "Ops/208.html": {
+          "first": 13742,
+          "end": 13846,
+          "sha256": "6be47928385540cb69ea8aa2bc8baf8173579a0158e03a2bcfa7a12da2b2591e"
+        },
+        "Ops/209.html": {
+          "first": 13847,
+          "end": 13909,
+          "sha256": "8f1c21d2149fadc7d5282a313c1cff411ab32852f93e0e95396eac8d131c0fee"
+        },
+        "Ops/210.html": {
+          "first": 13910,
+          "end": 13930,
+          "sha256": "8e1fac0cc7bbdf14a8e5093ae3a27ebce5250900a3119ab1a57cbd397f0a3a9a"
+        },
+        "Ops/211.html": {
+          "first": 13931,
+          "end": 14109,
+          "sha256": "61b60a1b6cc3d2d2a08374b9f440de6bdc620b81c5dfaae474e5e5555dd841c0"
+        },
+        "Ops/212.html": {
+          "first": 14110,
+          "end": 14169,
+          "sha256": "f97e7d430e5a339ad15134a35bfb21a129814bdd5933bf71983102885e04ecdb"
+        },
+        "Ops/213.html": {
+          "first": 14170,
+          "end": 14184,
+          "sha256": "2d0e2c267e7841c1ce0a90e9561c457508d01094c5b3e82d6b5d7bf9c5576d4f"
+        },
+        "Ops/214.html": {
+          "first": 14185,
+          "end": 14308,
+          "sha256": "678bb21dbf6dcc09be6e5ed8614d7e82069d6d3b8ba570aaed44252084d4971c"
+        },
+        "Ops/215.html": {
+          "first": 14309,
+          "end": 14397,
+          "sha256": "74f355ee286e976fd2836ceec11a2130d0e85be757dad67a7afc9c85eaa593f9"
+        },
+        "Ops/216.html": {
+          "first": 14398,
+          "end": 14520,
+          "sha256": "2c1b47511959c33ddf1f7ddca56b1d0137c0c5294897f223e26f34260db886c7"
+        },
+        "Ops/217.html": {
+          "first": 14521,
+          "end": 14572,
+          "sha256": "176bebc3126959263825ba13db863aedfe63fe81540a4ba59a6e39cf1b4a3aa2"
+        },
+        "Ops/218.html": {
+          "first": 14573,
+          "end": 14579,
+          "sha256": "ff78b680f2324a18bf915c2e689d04c216d87aef27da1ca3278f424fa558b592"
+        },
+        "Ops/219.html": {
+          "first": 14580,
+          "end": 14695,
+          "sha256": "2d7cc91977ecb3d19f2901f21e20832761cb995ab57e557e5cc52276971697ab"
+        },
+        "Ops/220.html": {
+          "first": 14696,
+          "end": 14798,
+          "sha256": "56080a2973283ca8d3c0af9def24c6a3976462c435e92884bc3a94767f806add"
+        },
+        "Ops/221.html": {
+          "first": 14799,
+          "end": 14807,
+          "sha256": "8590dedefd4b3382e6a1e82ae3c9678ef47d9589e5ed74f17f388334b36751e2"
+        },
+        "Ops/222.html": {
+          "first": 14808,
+          "end": 14877,
+          "sha256": "ff8fdb4521f8766f7059f868f04f3012f8f1f45c709ea152b26b84f049ab77aa"
+        },
+        "Ops/223.html": {
+          "first": 14878,
+          "end": 14968,
+          "sha256": "e8e82cd07c2bbc247914cdac9ab83f7f9c6bbdb870865df992b7fcc43056849f"
+        },
+        "Ops/224.html": {
+          "first": 14969,
+          "end": 14972,
+          "sha256": "8dae73684f5e3acd1470778b02793cfa590f719268129ffc119dac0a2d67e561"
+        },
+        "Ops/225.html": {
+          "first": 14973,
+          "end": 15074,
+          "sha256": "c3a988d57c370a4c427e20baf08075eadc2d1ce477c91461f0ab984070439336"
+        },
+        "Ops/226.html": {
+          "first": 15075,
+          "end": 15166,
+          "sha256": "7219e57abb3d9a12f5064315798838e9d2f287d99b3ba24a92aeac9cc314f3ff"
+        },
+        "Ops/227.html": {
+          "first": 15167,
+          "end": 15174,
+          "sha256": "d9991a97bb2789d96878eaeba5c39916969ff1bf08e945188dcc00f613677004"
+        },
+        "Ops/228.html": {
+          "first": 15175,
+          "end": 15241,
+          "sha256": "5aa26ea39a9de2df56dd42a342aab1a34184ce2b0b7231989524c2a272605fc8"
+        },
+        "Ops/229.html": {
+          "first": 15242,
+          "end": 15322,
+          "sha256": "1dbb8bdb4814b551baf75694d4b98e5b29eefed436b14ab409b70619b28523cd"
+        },
+        "Ops/230.html": {
+          "first": 15323,
+          "end": 15338,
+          "sha256": "8f62fcb4409791281612e3efe901328169e0c54ed073f1fd77a0d8248433d3ad"
+        },
+        "Ops/231.html": {
+          "first": 15339,
+          "end": 15396,
+          "sha256": "b0fa16f6d48baf8d1b810e4628d9c2dac5e6e6e2a3cf8134c2944660f10ac006"
+        },
+        "Ops/232.html": {
+          "first": 15397,
+          "end": 15467,
+          "sha256": "a514eb44473321387697f2debe763fb320441361f35bb4ab4cecbd6291430b79"
+        },
+        "Ops/233.html": {
+          "first": 15468,
+          "end": 15473,
+          "sha256": "ab1b0ab82edf95fa5eca8bbc0b737467d50e052b5c71edc3fdac565ea32f5c59"
+        },
+        "Ops/234.html": {
+          "first": 15474,
+          "end": 15579,
+          "sha256": "73a94c16bf4c50d7d2a3678c1da3bbc99c428092266db4eb5b129207528581d9"
+        },
+        "Ops/235.html": {
+          "first": 15580,
+          "end": 15685,
+          "sha256": "00242d8a439c6b5cb5a8de031b99b442a1bb77a4815bde273fcb35f0bc85ddb6"
+        },
+        "Ops/236.html": {
+          "first": 15686,
+          "end": 15784,
+          "sha256": "8e6f2a5e4d22816d6d5158fdb68aceca413010bff700c6b0fbe1cb532559786e"
+        },
+        "Ops/237.html": {
+          "first": 15785,
+          "end": 15871,
+          "sha256": "f220c7e31e66f99cf27adfb65b7a3544ebad2e5b964095c317d2d82adc9962a8"
+        },
+        "Ops/238.html": {
+          "first": 15872,
+          "end": 15888,
+          "sha256": "747e3e2ac46d84bd092917942d8531759b3af2441408bba3ef5d83fd03935880"
+        },
+        "Ops/239.html": {
+          "first": 15889,
+          "end": 15981,
+          "sha256": "4bebb9e40b4b2df245d5b79a9e01105c8078b47c506e7fd1bbba14ffe8aa41d5"
+        },
+        "Ops/240.html": {
+          "first": 15982,
+          "end": 16103,
+          "sha256": "1fd28a55b14762e684f29d172ddd87fe64af061fd86d15804dc2c064e22de3ec"
+        },
+        "Ops/241.html": {
+          "first": 16104,
+          "end": 16115,
+          "sha256": "7cdba98eeeb46119e495d6d758d7a10c4552b1718917a897562de50aa1b97506"
+        },
+        "Ops/242.html": {
+          "first": 16116,
+          "end": 16226,
+          "sha256": "236d709e1b35264fd61f9be518c359ae8eb5f60db92056430e4528d3b0159e9d"
+        },
+        "Ops/243.html": {
+          "first": 16227,
+          "end": 16313,
+          "sha256": "35ab6f968936a94174319e6c9828f37eb6b775b1322e0653dba71bdf19853c99"
+        },
+        "Ops/244.html": {
+          "first": 16314,
+          "end": 16326,
+          "sha256": "a19728c912b205e455c892b0bf30739dbd564cf84598bf846fa06f115611b175"
+        },
+        "Ops/245.html": {
+          "first": 16327,
+          "end": 16378,
+          "sha256": "753aa51bd8adeeee0af698dbe28716f2ae55c063bc8216ce799611e894c2e07b"
+        },
+        "Ops/246.html": {
+          "first": 16379,
+          "end": 16432,
+          "sha256": "38c972a4eeca0c0646dec52f16f64dbeb438e918753ed156110dfc0ec6dbc279"
+        },
+        "Ops/247.html": {
+          "first": 16433,
+          "end": 16438,
+          "sha256": "835a454a0ffb465f5cfab9b4bd94e9a791fe54d06063f03fcae68e226a99e986"
+        },
+        "Ops/248.html": {
+          "first": 16439,
+          "end": 16542,
+          "sha256": "b492a48caa3127eacb9366439978da3ebed9a223e2a383d824aabe8a7ea9bc32"
+        },
+        "Ops/249.html": {
+          "first": 16543,
+          "end": 16715,
+          "sha256": "91d0510780bae3fb9111267a53834e93907e870e8f02cb17bec274ea49cbf9d9"
+        },
+        "Ops/250.html": {
+          "first": 16716,
+          "end": 16749,
+          "sha256": "8bb7f68063cb50cff94ae75073a57fbd960f98c70fe5846833ea68049231735b"
+        },
+        "Ops/251.html": {
+          "first": 16750,
+          "end": 16759,
+          "sha256": "dc1a9f60b6a13eb8851ca5aebda725f0742957cedae46016e2d1ec44ba8abc9d"
+        },
+        "Ops/252.html": {
+          "first": 16760,
+          "end": 16936,
+          "sha256": "080c559449db8781992bc2560b5e56bc3f4c0173d1fae3b93e3cd34a597a8542"
+        },
+        "Ops/253.html": {
+          "first": 16937,
+          "end": 16973,
+          "sha256": "40cf1a3a86d786724f25aaad15c6bb292cf14b5a1f2bfd14991b7e71f457d376"
+        },
+        "Ops/254.html": {
+          "first": 16974,
+          "end": 17122,
+          "sha256": "94ec885b04ce20a366d5162dc7518806792bd6505823937ecf3f499f3c381221"
+        },
+        "Ops/255.html": {
+          "first": 17123,
+          "end": 17204,
+          "sha256": "d2d3292c4940471990aaf088f462dc395f416f32f22cf2d5c87f16940b8ce289"
+        },
+        "Ops/256.html": {
+          "first": 17205,
+          "end": 17353,
+          "sha256": "72ceb79935161d247f0cd3f12d3a129f4f05d5cf9d4ee48dbaef4acc96e43149"
+        },
+        "Ops/257.html": {
+          "first": 17354,
+          "end": 17480,
+          "sha256": "0281fee44a8f81e1486c744fca4616cada620b3aa561ae1e0303285ab1503e6d"
+        },
+        "Ops/258.html": {
+          "first": 17481,
+          "end": 17565,
+          "sha256": "1f83313a6633e57dfd4139e6334788e973f5b7fad096c3866802565c8b7ceac1"
+        },
+        "Ops/259.html": {
+          "first": 17566,
+          "end": 17575,
+          "sha256": "5fedc4967c8895c59b02bec0e6efe768fd8802e6da59f26e0c39baa909a73ecd"
+        },
+        "Ops/260.html": {
+          "first": 17576,
+          "end": 17656,
+          "sha256": "e2843e2be86621224e0de32dcca57b9aa63bf8ec8a238b3afeb1ed70b2be2641"
+        },
+        "Ops/261.html": {
+          "first": 17657,
+          "end": 17758,
+          "sha256": "62b9fe3b4063e0df87817625641fe1a513b1d7256ab7d7937e167f39a0912cb3"
+        },
+        "Ops/262.html": {
+          "first": 17759,
+          "end": 17768,
+          "sha256": "54dd0d5d3812c845d1afbd08c9c175d5feaf997ea2c0e3345e1c85bd70a95e39"
+        },
+        "Ops/263.html": {
+          "first": 17769,
+          "end": 17919,
+          "sha256": "30ca7b217368e6b7cf6ddf5981796f63b925252c896ba0a5e51ef5d382872486"
+        },
+        "Ops/264.html": {
+          "first": 17920,
+          "end": 18082,
+          "sha256": "00bd45fb7fc8c9cd8d088611bdd5c0c142d160f8c456e4dc977e25d135f05a61"
+        },
+        "Ops/265.html": {
+          "first": 18083,
+          "end": 18102,
+          "sha256": "1517d0a759e0d450e0ee40c8432569a9a60d8af78bccf15c7a18f9a581798b96"
+        },
+        "Ops/266.html": {
+          "first": 18103,
+          "end": 18110,
+          "sha256": "ee63ecb3c13ba766600f47ad9c07804b59944cbb99d7df509f69f73cd1887105"
+        },
+        "Ops/267.html": {
+          "first": 18111,
+          "end": 18223,
+          "sha256": "5d957311b447b4e3bcccfec05384c620896f30ed78f5162763d3cfb9cb8c88f0"
+        },
+        "Ops/268.html": {
+          "first": 18224,
+          "end": 18342,
+          "sha256": "3a6ecbd3527a0b8e07ed677ec3da79dca3e8e4e70564dd7b06cfb4423edece73"
+        },
+        "Ops/269.html": {
+          "first": 18343,
+          "end": 18350,
+          "sha256": "7c0c6b3c0ebdca027529225bc0285aa67e8c46af14d4f942138facf92c0ad645"
+        },
+        "Ops/270.html": {
+          "first": 18351,
+          "end": 18476,
+          "sha256": "ea158b6aef1370ccd5c9f57b1e5edcd3ecf7f83f7149dd6a0b9857e7639a64c3"
+        },
+        "Ops/271.html": {
+          "first": 18477,
+          "end": 18539,
+          "sha256": "587d40ddf9e6007077a4c1eb197ba7e7237ddb6b95b9524263c89c3f4abf1e63"
+        },
+        "Ops/272.html": {
+          "first": 18540,
+          "end": 18597,
+          "sha256": "9c66f24ed864be7e9ed74df5a84b9d45e85912a1fb9e67e2588df8d4f9a8f9ac"
+        },
+        "Ops/273.html": {
+          "first": 18598,
+          "end": 18636,
+          "sha256": "0d2f72a7fbd3d8aa1949276e3d12da506ffb5fad364a9900a99ed3c9c03c806a"
+        },
+        "Ops/274.html": {
+          "first": 18637,
+          "end": 18637,
+          "sha256": "0d122b4b03a6aa4d150d051890002961e9ecc90d9dfa73d91645a74dccd19a0a"
+        },
+        "Ops/275.html": {
+          "first": 18638,
+          "end": 18721,
+          "sha256": "774ab460b1ab7c616d76b27628168ea5848b3b3a12e769aa1e293d4939ed7e0a"
+        },
+        "Ops/276.html": {
+          "first": 18722,
+          "end": 19305,
+          "sha256": "dba8403dc7611eab8d8c2d1df4e0bdc7c13902a8bf2ac300436067460cf1ff70"
+        },
+        "Ops/277.html": {
+          "first": 19306,
+          "end": 19354,
+          "sha256": "128fce895a87a56da382adb0e6c45ffa53a84ef2dd20e2800d79a615ed8f4bca"
+        },
+        "Ops/278.html": {
+          "first": 19355,
+          "end": 19574,
+          "sha256": "bc8e5f6613aa2a5f348195056caa3fe893c2d5f1934601d493bc3dc6802cac66"
+        },
+        "Ops/279.html": {
+          "first": 19575,
+          "end": 19635,
+          "sha256": "a6106dc2d4c052581b10f31a78171745854c00d36ccbad3c5e553d802e71722c"
+        },
+        "Ops/280.html": {
+          "first": 19636,
+          "end": 19693,
+          "sha256": "5d7afe48820f08169ed5b35e8cc854c1c9277353fa451902306a8ac0c1769c0d"
+        },
+        "Ops/281.html": {
+          "first": 19694,
+          "end": 19752,
+          "sha256": "83b48683f4024c837271a4776a47129e03dbbb55e50b93f510c7df231e494853"
+        },
+        "Ops/282.html": {
+          "first": 19753,
+          "end": 19794,
+          "sha256": "ebd404075535d34edd443c2edcdf6a961a79f7529f789b721e2fa6e8843b9fe5"
+        },
+        "Ops/283.html": {
+          "first": 19795,
+          "end": 19812,
+          "sha256": "0b591a2c88ee5b677054489650422c8680574c16eec98395716d6a5bff271e1d"
+        },
+        "Ops/284.html": {
+          "first": 19813,
+          "end": 20204,
+          "sha256": "5bbd06ecb507339848459a10338cc2fe0d6adaab1ce9ff0eb3f765ff0db4e01d"
+        },
+        "Ops/285.html": {
+          "first": 20205,
+          "end": 20281,
+          "sha256": "237b19560e9feab2b189b055bf6a4576fed13b8a5118e2eda01bd9d3346fb820"
+        },
+        "Ops/286.html": {
+          "first": 20282,
+          "end": 20354,
+          "sha256": "9521256acec4f0009ed928c4e6e60485c37b8135d1d198cdc817aa395508b8b8"
+        },
+        "Ops/287.html": {
+          "first": 20355,
+          "end": 20549,
+          "sha256": "1d13cb04351267e15dc9946963d4af444faf3c02939a6c4f2c025400d70eb53d"
+        },
+        "Ops/288.html": {
+          "first": 20550,
+          "end": 20642,
+          "sha256": "b435d3d4096c28b89f64dd24e017b45520d0e208bee98ff979ebab828944e0e3"
+        },
+        "Ops/289.html": {
+          "first": 20643,
+          "end": 21265,
+          "sha256": "2c3cf90fd522462d154034362d4f8c70f19d226103e24a75e23c81501a09d9e5"
+        },
+        "Ops/290.html": {
+          "first": 21266,
+          "end": 21893,
+          "sha256": "5bc92c8b76bca50f59c0364916992148cebc48daea7f9e5f31da6cdf32b0b8c4"
+        },
+        "Ops/291.html": {
+          "first": 21894,
+          "end": 21968,
+          "sha256": "2b77a38833d9e9247ae37674578b5652bdbd71616667f2218ab209a3fffedff2"
+        },
+        "Ops/292.html": {
+          "first": 21969,
+          "end": 22169,
+          "sha256": "47d806fe047d01115728fd6a31a7619e26834d8683fc1be93a9e046a604ce03e"
+        },
+        "Ops/293.html": {
+          "first": 22170,
+          "end": 22190,
+          "sha256": "5b8c3a6057ffc24675d2d5be01f825c600c6453a15a51c3820ac0582b2153d60"
+        },
+        "Ops/294.html": {
+          "first": 22191,
+          "end": 22281,
+          "sha256": "25f3ebdd459dd5b09ee4f288dd0947459652bf52c3becd04253578ef235dea0e"
+        },
+        "Ops/295.html": {
+          "first": 22282,
+          "end": 22309,
+          "sha256": "7759d3600e3624baaa2427b07c468c1918f92116d48f76a89d55dd34cd8dc63e"
+        },
+        "Ops/296.html": {
+          "first": 22310,
+          "end": 22375,
+          "sha256": "e236732e73fbf18de58ac2f333ad64d9a20c8663636b2f3d67121c7755b2cbd4"
+        },
+        "Ops/297.html": {
+          "first": 22376,
+          "end": 22402,
+          "sha256": "12aaefb8a70039d0d7d82ad8841ac012a62c54f7c54d75956b05d08747319e38"
+        },
+        "Ops/298.html": {
+          "first": 22403,
+          "end": 22496,
+          "sha256": "92b35e5a0e0f0bbf927784c589a0e81e9448133308c91314258fedcce3c798c6"
+        },
+        "Ops/299.html": {
+          "first": 22497,
+          "end": 22544,
+          "sha256": "3801b60c32499ca28f1492560e3fbc3209c2536870cd51a59df71849d88c82c8"
+        },
+        "Ops/300.html": {
+          "first": 22545,
+          "end": 22638,
+          "sha256": "f7b64b5d5038806fb13f9916346114e420b4fa71519895d23d41076e96a17942"
+        },
+        "Ops/301.html": {
+          "first": 22639,
+          "end": 22734,
+          "sha256": "f8767aa6634327797e0dda15f550068e0cc344ea1e7df968b677e03ab9b239b1"
+        },
+        "Ops/302.html": {
+          "first": 22735,
+          "end": 22739,
+          "sha256": "ca13f60fa4f8b68a5781c81d60a3de97f00802a5ee84abc8e25bd050bb7a3a59"
+        },
+        "Ops/303.html": {
+          "first": 22740,
+          "end": 22823,
+          "sha256": "334108ba1791a1b1a7e5e8b078871b3b314bfb3ba490b84d58e57d42016d0134"
+        },
+        "Ops/304.html": {
+          "first": 22824,
+          "end": 22902,
+          "sha256": "9e0dc1d98835995ce97cae76f860b0f07184adcd51a4159ad8442729ad8f1d57"
+        },
+        "Ops/305.html": {
+          "first": 22903,
+          "end": 23038,
+          "sha256": "dea10118547761b9bab8d4bcf84d3a06ebde9d4fbefc0d6f27ee0a7dadb2d40d"
+        },
+        "Ops/306.html": {
+          "first": 23039,
+          "end": 23099,
+          "sha256": "957f505a5529c6d33905fc58faea23bc151e031229a85979c82d1e7333e5d504"
+        },
+        "Ops/307.html": {
+          "first": 23100,
+          "end": 23144,
+          "sha256": "14df3c3d823bfc03875747d2d9ef3fa15029e764999463480b0e1bf72bbd1076"
+        },
+        "Ops/308.html": {
+          "first": 23145,
+          "end": 23156,
+          "sha256": "508b993975542cfc016967fe7a1b2adaa9ad7e97c3acb348adba8531c36a6dbb"
+        },
+        "Ops/309.html": {
+          "first": 23157,
+          "end": 23172,
+          "sha256": "5e2159dca5b43f8e084d43d2757e69f63ded014fc946dc2aad458494a31c7e88"
+        },
+        "Ops/310.html": {
+          "first": 23173,
+          "end": 23257,
+          "sha256": "c8b55da4a8aaa1900298500ea9e5a377caa43dd8e4be9afc1b896792c356f6f3"
+        },
+        "Ops/311.html": {
+          "first": 23258,
+          "end": 23319,
+          "sha256": "ff74122175b8d4e626cd96b40f17ab1867fba8449a87070a0c1b0e157e551fed"
+        },
+        "Ops/312.html": {
+          "first": 23320,
+          "end": 23352,
+          "sha256": "595bf4283a1c46d863833aa2139a41a5734da583a649497ca03c013a775e9c66"
+        },
+        "Ops/313.html": {
+          "first": 23353,
+          "end": 23380,
+          "sha256": "c645c0a048804763e72fe0ac4a8b5b5f7d9900ee80c92d2f17f5a35687f89fea"
+        },
+        "Ops/314.html": {
+          "first": 23381,
+          "end": 23391,
+          "sha256": "7c0ef58484523b191e40eae9016aceb90e9e4ea540d6cd77ac7c1dfa8940afd6"
+        },
+        "Ops/315.html": {
+          "first": 23392,
+          "end": 23489,
+          "sha256": "e6024e05e5a1bfd66093e9e6c62ff909fc65a1e687df9a031b02e5a99ce5b769"
+        },
+        "Ops/316.html": {
+          "first": 23490,
+          "end": 23559,
+          "sha256": "0bb765041c27ff7ecc4e1e00605d861a47a1c56f1c31b9e5e43a57ace2e42dc4"
+        },
+        "Ops/317.html": {
+          "first": 23560,
+          "end": 23574,
+          "sha256": "1426f874535493c56fad1e84066b2ad9cd621e5bb5689e1a4dfe8e25d9f7e41e"
+        },
+        "Ops/318.html": {
+          "first": 23575,
+          "end": 23617,
+          "sha256": "d2c998bd1edeaff7ee0acc3b0b3dad5ac9eb0ee3bce6aee523b5ca99fbed65f9"
+        },
+        "Ops/319.html": {
+          "first": 23618,
+          "end": 23733,
+          "sha256": "ea5d53da06332d969f3eefe30fa38bb44bbd0d0a7bc2fa282eec100c65511ff1"
+        },
+        "Ops/320.html": {
+          "first": 23734,
+          "end": 23745,
+          "sha256": "e9d2f41ad4114db693266f289a7c9320ee916586b1eae750347b559a96061d7b"
+        },
+        "Ops/321.html": {
+          "first": 23746,
+          "end": 23981,
+          "sha256": "21859e533add1c56cb2111893248509e1d7e85278283d2c51ef065232082a131"
+        },
+        "Ops/322.html": {
+          "first": 23982,
+          "end": 24236,
+          "sha256": "afc848f2724f8581f5e6edf0179a3882a09675b5ee68c6475303b78a17c7bdbe"
+        },
+        "Ops/323.html": {
+          "first": 24237,
+          "end": 24437,
+          "sha256": "f82a4780c9001f6a3304e3c55b3cb47224a9ac3cd9218c6a039d1100d312f4a4"
+        },
+        "Ops/324.html": {
+          "first": 24438,
+          "end": 24677,
+          "sha256": "e0e9a6d445033a3e5c65fc614d9d67e39a5a6beeb11741404fde4710bd12a24a"
+        },
+        "Ops/325.html": {
+          "first": 24678,
+          "end": 24862,
+          "sha256": "9d9d32119e571843b571deaef2435d248d483d0ee7549c0062a81622206f3efd"
+        },
+        "Ops/326.html": {
+          "first": 24863,
+          "end": 24876,
+          "sha256": "d4bfb00fda5b8c0592de0aa69148ed37b38fd2f2c555b61bdb63e2e87cba31c9"
+        },
+        "Ops/327.html": {
+          "first": 24877,
+          "end": 24903,
+          "sha256": "d4d9c040abe00d74ae71c2f28b55f209ece54d712fbf8866b25fee3b739f666f"
+        },
+        "Ops/328.html": {
+          "first": 24904,
+          "end": 24935,
+          "sha256": "9e6edf62ac47ae6f35cfa3f13161ad18f6dc311980df451254000f86c0dff12c"
+        },
+        "Ops/329.html": {
+          "first": 24936,
+          "end": 25039,
+          "sha256": "5260cc4cdc5fff2c930fbe703e42495cc4e63f25d39da04eb563a92a1cba6ec0"
+        },
+        "Ops/330.html": {
+          "first": 25040,
+          "end": 25200,
+          "sha256": "50e129b92f32be28e03de76f2da009264f0265fba091d923e4a035a5b06ce5b5"
+        },
+        "Ops/331.html": {
+          "first": 25201,
+          "end": 25209,
+          "sha256": "5f28c438b050d62e0bb141beeddfa5ba40c176d489f4335e3d5a70113fadedcb"
+        },
+        "Ops/332.html": {
+          "first": 25210,
+          "end": 25246,
+          "sha256": "3db54436d709c2ec2868c16fc97d56fcb9b5bc4b85932e32f1f0466f6fa3c1c0"
+        },
+        "Ops/333.html": {
+          "first": 25247,
+          "end": 25312,
+          "sha256": "e4b28a6a6d6ccd58c52f891148d6129e6bdf43baf7e1ed15dcf301c490cddf75"
+        },
+        "Ops/334.html": {
+          "first": 25313,
+          "end": 25339,
+          "sha256": "56a906b5683ed417e5d18b34ad7244c69787bf337afa9ca094aef4f5308fa5eb"
+        },
+        "Ops/335.html": {
+          "first": 25340,
+          "end": 25472,
+          "sha256": "8b3bb90ff012685034ad9a8ee5b3655e9ae7d9fcd06d36db2cc7fa818529b54c"
+        },
+        "Ops/336.html": {
+          "first": 25473,
+          "end": 25596,
+          "sha256": "b759caf4326814a72c0f8f68ea95bee7d174dfc191e942cee56486b52e862d58"
+        },
+        "Ops/337.html": {
+          "first": 25597,
+          "end": 25694,
+          "sha256": "76652ab86348938f10761a5807b4d978cb7f2ccd67468775f3dcb014887c0161"
+        },
+        "Ops/338.html": {
+          "first": 25695,
+          "end": 25740,
+          "sha256": "a2d76f4a50790fc63e92d75f9067c2240bcf62e38998aeb7e51f6a6b0f5ce800"
+        },
+        "Ops/339.html": {
+          "first": 25741,
+          "end": 25758,
+          "sha256": "3c89dee8cba217f144b3714ce27442d9dd79eb12205d95c2ca8ec1932e48a661"
+        },
+        "Ops/340.html": {
+          "first": 25759,
+          "end": 25881,
+          "sha256": "3ccda6553bd434866cf9dbafaad1e83d81b7a9006bac9c28b9465a6bdfaab91d"
+        },
+        "Ops/341.html": {
+          "first": 25882,
+          "end": 25921,
+          "sha256": "3f25ca31ced915dbfd3b3cef371f01cfd95122d47b333ff18c2c6e8b7cb95a2e"
+        },
+        "Ops/342.html": {
+          "first": 25922,
+          "end": 25939,
+          "sha256": "3356018ddd6965b538b39587324ff630ca6830be8adef23f07a100ba35f26280"
+        },
+        "Ops/343.html": {
+          "first": 25940,
+          "end": 25959,
+          "sha256": "87c7d8201c77325b13a9a3186feda43b6c5875121a47c076468f563ca45ad847"
+        },
+        "Ops/344.html": {
+          "first": 25960,
+          "end": 26043,
+          "sha256": "9f9b78f24b8cb3df1b9e8d44b7a704f1afe136397e59a6acd9c1cfdb6e08f22c"
+        },
+        "Ops/345.html": {
+          "first": 26044,
+          "end": 26086,
+          "sha256": "a1347d421ecedadeb743e35771265c4a8fca3588abe77b86a4e311dff6a2757d"
+        },
+        "Ops/346.html": {
+          "first": 26087,
+          "end": 26094,
+          "sha256": "c5099b9056c52f919f9cb52ada39a1f725b40244e6908a2a8e753ec94e79240f"
+        },
+        "Ops/347.html": {
+          "first": 26095,
+          "end": 26176,
+          "sha256": "796c872dc2e64f2127ca82885857c27d68d76272946f0b336a6129d5c9ebde99"
+        },
+        "Ops/348.html": {
+          "first": 26177,
+          "end": 26185,
+          "sha256": "fafd002068d02ff8dcff0eead08e230be0de0c6d0f4cd1534296ad52a144b8b0"
+        },
+        "Ops/349.html": {
+          "first": 26186,
+          "end": 26302,
+          "sha256": "094627582a860d4646fe9d31a3c1b7fd404a0c8fe3e761a78126572719d00607"
+        },
+        "Ops/350.html": {
+          "first": 26303,
+          "end": 26396,
+          "sha256": "7a8b377435ad3556c1b0958b5ba85f270205da435e06e6675e9ac702ddaf992a"
+        },
+        "Ops/351.html": {
+          "first": 26397,
+          "end": 26464,
+          "sha256": "eca84b8f584d7f2d8449623c6b9df8bbe1cef05eed7bc01bd48022ecd6f2f852"
+        },
+        "Ops/352.html": {
+          "first": 26465,
+          "end": 26483,
+          "sha256": "36a564adc6a01ba37f63cd22a0f652ccb791e917ef3161d29ab83ac636fafa9c"
+        },
+        "Ops/353.html": {
+          "first": 26484,
+          "end": 26496,
+          "sha256": "797995e5902978aa3c1bb97626669b45a3e5521e20f7ec9bc23762dc70ec6a91"
+        },
+        "Ops/354.html": {
+          "first": 26497,
+          "end": 26505,
+          "sha256": "49418e48e27a36d8c288bcfbbdccfe26e863931e28b94b393e8123fc010ac439"
+        },
+        "Ops/355.html": {
+          "first": 26506,
+          "end": 27167,
+          "sha256": "e7067a134670a7d06be3aa0d4f3af88d0abc03fa5c05fbd55e9b6a9f04c0360d"
+        },
+        "Ops/356.html": {
+          "first": 27168,
+          "end": 27315,
+          "sha256": "bf16ab5c7ea1df5acd34ce06303589579cc67460f0280b762096e82558b46756"
+        },
+        "Ops/357.html": {
+          "first": 27316,
+          "end": 27448,
+          "sha256": "13ca607adf9bb67850168a8756370fb30ee96dc0b3325832ad4551bc7245a576"
+        },
+        "Ops/358.html": {
+          "first": 27449,
+          "end": 27504,
+          "sha256": "b8411426f615e6f861e3754ca27e8bf3137a6bf1db95945cfec047bba7ddf1de"
+        },
+        "Ops/359.html": {
+          "first": 27505,
+          "end": 27568,
+          "sha256": "4e032e594d4193646a4d0f5f50e38e2d05db7e2f111df8ad0576d53312d3aee8"
+        },
+        "Ops/360.html": {
+          "first": 27569,
+          "end": 27570,
+          "sha256": "eba19dc9736629c1d3510b2199342bb232edbe8fd74f74adbdc40c012d814fcc"
+        },
+        "Ops/361.html": {
+          "first": 27571,
+          "end": 27574,
+          "sha256": "c84d9c535dfe4599ba7a8dfb0f97c90674c9fbb545f4c8f47bad291caf4e9380"
+        },
+        "Ops/362.html": {
+          "first": 27575,
+          "end": 27594,
+          "sha256": "039d7b05d0ed7ceed4be1842f6acbed1a44caa91320c13100fd0d22644b58bd0"
+        },
+        "Ops/363.html": {
+          "first": 27595,
+          "end": 27621,
+          "sha256": "684dc6f9eab0474a90136e41c74df8eb0eb0b3a7546925ab47b920948dd27df2"
+        },
+        "Ops/364.html": {
+          "first": 27622,
+          "end": 27622,
+          "sha256": "c6de9db9249767f30f244e33bab4280a977747b47a2fd0f24c4626daf1fdd3d5"
+        }
+      }
+    },
+    "8": {
+      "file": "Plutarchs Morals (Plutarch).epub",
+      "lines": 2236,
+      "paragraph_stream_sha256": "581944686d1662440460c028a0dcb7e48ea698fa9de4d1d070412fc3d84680ed",
+      "sha256": "42930b7be875f8603f089850659eef26b06cc9ddcf20d52b2123a0eb3b9b115e",
+      "members": {
+        "OEBPS/text/00004.html": {
+          "first": 1,
+          "end": 34,
+          "sha256": "b10b02118dd284cfbbcff321665afdfc969b7b8c998e999afef3fd0477a24dbb"
+        },
+        "OEBPS/text/00005.html": {
+          "first": 35,
+          "end": 112,
+          "sha256": "5649779c98777a4a0ff9cf91fac4561467dfe7879ae570c84e644a5a3daa7037"
+        },
+        "OEBPS/text/00006.html": {
+          "first": 113,
+          "end": 145,
+          "sha256": "9a60c835a76cc9e3f01a28e09b26cdf19765111554cb94480cdaf1ad9140a701"
+        },
+        "OEBPS/text/00007.html": {
+          "first": 146,
+          "end": 177,
+          "sha256": "2ec089c59a8584a5f60d0648df3000e6d53e7fbff451b7e688b1002d3a458131"
+        },
+        "OEBPS/text/00008.html": {
+          "first": 178,
+          "end": 295,
+          "sha256": "c3499176278a5a0b4b52c2a9f578efbc75604698575a627a121bf874e67f70fc"
+        },
+        "OEBPS/text/00009.html": {
+          "first": 296,
+          "end": 361,
+          "sha256": "0ba5ddaa72c69963b3fd880965652a3f905b853f946e4ffa93d28bb993703d74"
+        },
+        "OEBPS/text/00010.html": {
+          "first": 362,
+          "end": 412,
+          "sha256": "47907188103e0c7861ce676330966680c7f13fc3bd37248dc71481ba6eddf143"
+        },
+        "OEBPS/text/00011.html": {
+          "first": 413,
+          "end": 462,
+          "sha256": "a7eb165749704f59107525ec1484d2b0df7abe999283e927078ffa497adff7d4"
+        },
+        "OEBPS/text/00012.html": {
+          "first": 463,
+          "end": 534,
+          "sha256": "afa35453d3d66f34b871bc38ac682873831f6c3fb9d30c38bc6ff72f8dac45b4"
+        },
+        "OEBPS/text/00013.html": {
+          "first": 535,
+          "end": 601,
+          "sha256": "6d246a12f3baf921ae77bf0f3782849183dc0510252d7e7262201356eb4024bb"
+        },
+        "OEBPS/text/00014.html": {
+          "first": 602,
+          "end": 633,
+          "sha256": "982fd87e6f4759e4e47aa39d5ba0a2c7ed1957542ccc57f7cb1a80933de95138"
+        },
+        "OEBPS/text/00015.html": {
+          "first": 634,
+          "end": 658,
+          "sha256": "1641819d96870822465b642b5e8035c598be70a5089e3fd07a6644a7def80f09"
+        },
+        "OEBPS/text/00016.html": {
+          "first": 659,
+          "end": 756,
+          "sha256": "e6ea4f9ef0c17a3ad13ea80bef58c0a0d9ea4b2cb2d98cfc5742a5edb3e84048"
+        },
+        "OEBPS/text/00017.html": {
+          "first": 757,
+          "end": 839,
+          "sha256": "62e1a64218cc9f119e7e8c2b219a07941362d8549f041f42c19a62e5164574c5"
+        },
+        "OEBPS/text/00018.html": {
+          "first": 840,
+          "end": 908,
+          "sha256": "7e720ee327ffe871cacb852a9ca0367efc09e560694178d08e91ab0b4ca80aba"
+        },
+        "OEBPS/text/00019.html": {
+          "first": 909,
+          "end": 957,
+          "sha256": "4c053a0831cb9746d51a2925a67b854ffa8e5425cef27386047071ab68dcf33c"
+        },
+        "OEBPS/text/00020.html": {
+          "first": 958,
+          "end": 1023,
+          "sha256": "e5db84c8efcbe17bafedacd85454c3498345a31323b9d6743a97587b3c837928"
+        },
+        "OEBPS/text/00021.html": {
+          "first": 1024,
+          "end": 1080,
+          "sha256": "e5ad4c832d2124739718a4a649e3108c2f240632f558fc6b24f688962c331ce9"
+        },
+        "OEBPS/text/00022.html": {
+          "first": 1081,
+          "end": 1153,
+          "sha256": "191a7cd3d8a4fbdf0d21a08198ac52a9ce4ce8339f49336eca93a6cd907a47b7"
+        },
+        "OEBPS/text/00023.html": {
+          "first": 1154,
+          "end": 1222,
+          "sha256": "0464bde988e1880af4295730714b37336e309f78feb8cfa46751980e262aa749"
+        },
+        "OEBPS/text/00024.html": {
+          "first": 1223,
+          "end": 1270,
+          "sha256": "3a3bea55f468e782a9830dec7056d8a9d5683ba7495a9c28d5e33bf7a876c4a0"
+        },
+        "OEBPS/text/00025.html": {
+          "first": 1271,
+          "end": 1348,
+          "sha256": "0ee20880975073ed9b4840366b8f4fc0aaa21cd60c519ea29234db10b07db759"
+        },
+        "OEBPS/text/00026.html": {
+          "first": 1349,
+          "end": 1422,
+          "sha256": "d722e4768b336e4234dca0555f201c3edcee8520f24bfcbde64d55f902f28eb9"
+        },
+        "OEBPS/text/00027.html": {
+          "first": 1423,
+          "end": 1447,
+          "sha256": "8abe3de6aeaf0b09961037c5f9a1b3e8ee997bf2f61e5a849c895bf95ccc51d2"
+        },
+        "OEBPS/text/00028.html": {
+          "first": 1448,
+          "end": 1543,
+          "sha256": "ca402e1d96954975e80a7efdaa77ba4ca401d3d866a130b49101e0ed962f7863"
+        },
+        "OEBPS/text/00029.html": {
+          "first": 1544,
+          "end": 1607,
+          "sha256": "edd2009ebe38dfefdb8475dd3d817f944bfdc2dcccf200173465bdfbdf6eabdb"
+        },
+        "OEBPS/text/00030.html": {
+          "first": 1608,
+          "end": 1679,
+          "sha256": "679a4f84db3b2d34c0af7cba3872f5ff22939ad0dd445be621fb5d0038b3bf74"
+        },
+        "OEBPS/text/00031.html": {
+          "first": 1680,
+          "end": 1879,
+          "sha256": "a3b4bffbb63a403d08bca6f44562c1bfa8a0fabd95f90925f7a0cf3e95256e2f"
+        },
+        "OEBPS/text/00032.html": {
+          "first": 1880,
+          "end": 2084,
+          "sha256": "d6262ff5fbc189b4bb42936cc9910376d9419a2b479f12d96c32622de3f2ab3c"
+        },
+        "OEBPS/text/00033.html": {
+          "first": 2085,
+          "end": 2235,
+          "sha256": "b7a22a9121583238d2504e19d60d1c20f95fa9f8038ed1aa33a8658e11ff8767"
+        },
+        "OEBPS/text/00034.html": {
+          "first": 2236,
+          "end": 2236,
+          "sha256": "02f25c31fde330b5bc3ff576d045696903bf97d14149684a6c44fed249879029"
+        }
+      }
+    },
+    "9E": {
+      "file": "慰妻书（企鹅《伟大的思想》第四辑合订本）.epub",
+      "lines": 158,
+      "paragraph_stream_sha256": "b32c8201585ca32f19a60deaaa8e83d418f07a7bf4d68623e4e8548d302aafb1",
+      "sha256": "5e9fc3a8264d80986230e4bca1b622579481117aa436566b8007828acdcff4f0",
+      "members": {
+        "text/part0061.html": {
+          "first": 1,
+          "end": 16,
+          "sha256": "d9d6d851ae49ccffbf2228a731b7cdf10e3b94318981d2766d21a18be9f5af70"
+        },
+        "text/part0062.html": {
+          "first": 17,
+          "end": 56,
+          "sha256": "d56d587871f974ba0b8041c71673d90dd46968797e669151f6ce711d714c9e82"
+        },
+        "text/part0063.html": {
+          "first": 57,
+          "end": 110,
+          "sha256": "974bab339165dc080dfc303ba3b2dae82803bd55fa589672ecf46810d845d62c"
+        },
+        "text/part0064.html": {
+          "first": 111,
+          "end": 158,
+          "sha256": "816a55ed3b2fd656cd11329a644a1ab8f2fa2ffdbfa8f8b2a62289e2f01823c0"
+        }
+      }
+    }
+  },
+  "works": [
+    {
+      "id": "L01",
+      "file_id": "7",
+      "title": "Theseus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/015.html",
+      "situation": "Narrative, testimony and digression in the Life of Theseus",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        114,
+        218
+      ]
+    },
+    {
+      "id": "L02",
+      "file_id": "7",
+      "title": "Romulus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/016.html",
+      "situation": "Narrative, testimony and digression in the Life of Romulus",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        219,
+        295
+      ]
+    },
+    {
+      "id": "L03",
+      "file_id": "7",
+      "title": "Comparison of Theseus and Romulus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/017.html",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        296,
+        302
+      ]
+    },
+    {
+      "id": "L04",
+      "file_id": "7",
+      "title": "Lycurgus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/018.html",
+      "situation": "Narrative, testimony and digression in the Life of Lycurgus",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        303,
+        387
+      ]
+    },
+    {
+      "id": "L05",
+      "file_id": "7",
+      "title": "Numa",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/019.html",
+      "situation": "Narrative, testimony and digression in the Life of Numa",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        388,
+        434
+      ]
+    },
+    {
+      "id": "L06",
+      "file_id": "7",
+      "title": "Comparison of Lycurgus and Numa",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/020.html",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        435,
+        453
+      ]
+    },
+    {
+      "id": "L07",
+      "file_id": "7",
+      "title": "Solon",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/021.html",
+      "situation": "Narrative, testimony and digression in the Life of Solon",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        454,
+        610
+      ]
+    },
+    {
+      "id": "L08",
+      "file_id": "7",
+      "title": "Publicola",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/022.html",
+      "situation": "Narrative, testimony and digression in the Life of Publicola",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        611,
+        656
+      ]
+    },
+    {
+      "id": "L09",
+      "file_id": "7",
+      "title": "Comparison of Solon and Publicola",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/023.html",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        657,
+        668
+      ]
+    },
+    {
+      "id": "L10",
+      "file_id": "7",
+      "title": "Themistocles",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/024.html",
+      "situation": "Narrative, testimony and digression in the Life of Themistocles",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        669,
+        784
+      ]
+    },
+    {
+      "id": "L11",
+      "file_id": "7",
+      "title": "Camillus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/025.html",
+      "situation": "Narrative, testimony and digression in the Life of Camillus",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        785,
+        866
+      ]
+    },
+    {
+      "id": "L12",
+      "file_id": "7",
+      "title": "Pericles",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/026.html",
+      "situation": "Narrative, testimony and digression in the Life of Pericles",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        867,
+        990
+      ]
+    },
+    {
+      "id": "L13",
+      "file_id": "7",
+      "title": "Fabius Maximus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/027.html",
+      "situation": "Narrative, testimony and digression in the Life of Fabius Maximus",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        991,
+        1043
+      ]
+    },
+    {
+      "id": "L14",
+      "file_id": "7",
+      "title": "Comparison of Pericles and Fabius Maximus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/028.html",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        1044,
+        1049
+      ]
+    },
+    {
+      "id": "L15",
+      "file_id": "7",
+      "title": "Alcibiades",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/029.html",
+      "situation": "Narrative, testimony and digression in the Life of Alcibiades",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        1050,
+        1182
+      ]
+    },
+    {
+      "id": "L16",
+      "file_id": "7",
+      "title": "Coriolanus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/030.html",
+      "situation": "Narrative, testimony and digression in the Life of Coriolanus",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        1183,
+        1267
+      ]
+    },
+    {
+      "id": "L17",
+      "file_id": "7",
+      "title": "Comparison of Alcibiades and Coriolanus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/031.html",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        1268,
+        1275
+      ]
+    },
+    {
+      "id": "L18",
+      "file_id": "7",
+      "title": "Timoleon",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/032.html",
+      "situation": "Narrative, testimony and digression in the Life of Timoleon",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        1276,
+        1341
+      ]
+    },
+    {
+      "id": "L19",
+      "file_id": "7",
+      "title": "Aemilius Paulus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/033.html",
+      "situation": "Narrative, testimony and digression in the Life of Aemilius Paulus",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        1342,
+        1402
+      ]
+    },
+    {
+      "id": "L20",
+      "file_id": "7",
+      "title": "Comparison of Timoleon and Aemilius",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/034.html",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        1403,
+        1407
+      ]
+    },
+    {
+      "id": "L21",
+      "file_id": "7",
+      "title": "Pelopidas",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/035.html",
+      "situation": "Narrative, testimony and digression in the Life of Pelopidas",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        1408,
+        1468
+      ]
+    },
+    {
+      "id": "L22",
+      "file_id": "7",
+      "title": "Marcellus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/036.html",
+      "situation": "Narrative, testimony and digression in the Life of Marcellus",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        1469,
+        1521
+      ]
+    },
+    {
+      "id": "L23",
+      "file_id": "7",
+      "title": "Comparison of Pelopidas and Marcellus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/037.html",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        1522,
+        1528
+      ]
+    },
+    {
+      "id": "L24",
+      "file_id": "7",
+      "title": "Aristides",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/038.html",
+      "situation": "Narrative, testimony and digression in the Life of Aristides",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        1529,
+        1610
+      ]
+    },
+    {
+      "id": "L25",
+      "file_id": "7",
+      "title": "Cato the Elder",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/039.html",
+      "situation": "Narrative, testimony and digression in the Life of Cato the Elder",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        1611,
+        1670
+      ]
+    },
+    {
+      "id": "L26",
+      "file_id": "7",
+      "title": "Comparison of Aristides and Cato",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/040.html",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        1671,
+        1685
+      ]
+    },
+    {
+      "id": "L27",
+      "file_id": "7",
+      "title": "Philopoemen",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/041.html",
+      "situation": "Narrative, testimony and digression in the Life of Philopoemen",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        1686,
+        1724
+      ]
+    },
+    {
+      "id": "L28",
+      "file_id": "7",
+      "title": "Flamininus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/042.html",
+      "situation": "Narrative, testimony and digression in the Life of Flamininus",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        1725,
+        1773
+      ]
+    },
+    {
+      "id": "L29",
+      "file_id": "7",
+      "title": "Comparison of Philopoemen and Titus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/043.html",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        1774,
+        1780
+      ]
+    },
+    {
+      "id": "L30",
+      "file_id": "7",
+      "title": "Pyrrhus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/044.html",
+      "situation": "Narrative, testimony and digression in the Life of Pyrrhus",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        1781,
+        1854
+      ]
+    },
+    {
+      "id": "L31",
+      "file_id": "7",
+      "title": "Marius",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/045.html",
+      "situation": "Narrative, testimony and digression in the Life of Marius",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        1855,
+        1946
+      ]
+    },
+    {
+      "id": "L32",
+      "file_id": "7",
+      "title": "Lysander",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/046.html",
+      "situation": "Narrative, testimony and digression in the Life of Lysander",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        1947,
+        2018
+      ]
+    },
+    {
+      "id": "L33",
+      "file_id": "7",
+      "title": "Sulla",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/047.html",
+      "situation": "Narrative, testimony and digression in the Life of Sulla",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        2019,
+        2087
+      ]
+    },
+    {
+      "id": "L34",
+      "file_id": "7",
+      "title": "Comparison of Lysander and Sulla",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/048.html",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        2088,
+        2101
+      ]
+    },
+    {
+      "id": "L35",
+      "file_id": "7",
+      "title": "Cimon",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/049.html",
+      "situation": "Narrative, testimony and digression in the Life of Cimon",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        2102,
+        2186
+      ]
+    },
+    {
+      "id": "L36",
+      "file_id": "7",
+      "title": "Lucullus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/050.html",
+      "situation": "Narrative, testimony and digression in the Life of Lucullus",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        2187,
+        2281
+      ]
+    },
+    {
+      "id": "L37",
+      "file_id": "7",
+      "title": "Comparison of Cimon and Lucullus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/052.html",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        2282,
+        2288
+      ]
+    },
+    {
+      "id": "L38",
+      "file_id": "7",
+      "title": "Nicias",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/053.html",
+      "situation": "Narrative, testimony and digression in the Life of Nicias",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        2289,
+        2420
+      ]
+    },
+    {
+      "id": "L39",
+      "file_id": "7",
+      "title": "Crassus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/054.html",
+      "situation": "Narrative, testimony and digression in the Life of Crassus",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        2421,
+        2497
+      ]
+    },
+    {
+      "id": "L40",
+      "file_id": "7",
+      "title": "Comparison of Nicias and Crassus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/055.html",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        2498,
+        2508
+      ]
+    },
+    {
+      "id": "L41",
+      "file_id": "7",
+      "title": "Eumenes",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/056.html",
+      "situation": "Narrative, testimony and digression in the Life of Eumenes",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        2509,
+        2548
+      ]
+    },
+    {
+      "id": "L42",
+      "file_id": "7",
+      "title": "Sertorius",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/057.html",
+      "situation": "Narrative, testimony and digression in the Life of Sertorius",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        2549,
+        2589
+      ]
+    },
+    {
+      "id": "L43",
+      "file_id": "7",
+      "title": "Comparison of Eumenes and Sertorius",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/058.html",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        2590,
+        2593
+      ]
+    },
+    {
+      "id": "L44",
+      "file_id": "7",
+      "title": "Agesilaus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/059.html",
+      "situation": "Narrative, testimony and digression in the Life of Agesilaus",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        2594,
+        2663
+      ]
+    },
+    {
+      "id": "L45",
+      "file_id": "7",
+      "title": "Pompey",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/060.html",
+      "situation": "Narrative, testimony and digression in the Life of Pompey",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        2664,
+        2806
+      ]
+    },
+    {
+      "id": "L46",
+      "file_id": "7",
+      "title": "Comparison of Agesilaus and Pompey",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/062.html",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        2807,
+        2814
+      ]
+    },
+    {
+      "id": "L47",
+      "file_id": "7",
+      "title": "Alexander",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/063.html",
+      "situation": "Narrative, testimony and digression in the Life of Alexander",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        2815,
+        2965
+      ]
+    },
+    {
+      "id": "L48",
+      "file_id": "7",
+      "title": "Caesar",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/065.html",
+      "situation": "Narrative, testimony and digression in the Life of Caesar",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        2966,
+        3073
+      ]
+    },
+    {
+      "id": "L49",
+      "file_id": "7",
+      "title": "Phocion",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/067.html",
+      "situation": "Narrative, testimony and digression in the Life of Phocion",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        3074,
+        3136
+      ]
+    },
+    {
+      "id": "L50",
+      "file_id": "7",
+      "title": "Cato the Younger",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/068.html",
+      "situation": "Narrative, testimony and digression in the Life of Cato the Younger",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        3137,
+        3257
+      ]
+    },
+    {
+      "id": "L51",
+      "file_id": "7",
+      "title": "Agis",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/070.html",
+      "situation": "Narrative, testimony and digression in the Life of Agis",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        3258,
+        3294
+      ]
+    },
+    {
+      "id": "L52",
+      "file_id": "7",
+      "title": "Cleomenes",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/071.html",
+      "situation": "Narrative, testimony and digression in the Life of Cleomenes",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        3295,
+        3361
+      ]
+    },
+    {
+      "id": "L53",
+      "file_id": "7",
+      "title": "Tiberius Gracchus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/072.html",
+      "situation": "Narrative, testimony and digression in the Life of Tiberius Gracchus",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        3362,
+        3394
+      ]
+    },
+    {
+      "id": "L54",
+      "file_id": "7",
+      "title": "Caius Gracchus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/073.html",
+      "situation": "Narrative, testimony and digression in the Life of Caius Gracchus",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        3395,
+        3421
+      ]
+    },
+    {
+      "id": "L55",
+      "file_id": "7",
+      "title": "Comparison of Agis and Cleomenes and the Gracchi",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/074.html",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        3422,
+        3428
+      ]
+    },
+    {
+      "id": "L56",
+      "file_id": "7",
+      "title": "Demosthenes",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/075.html",
+      "situation": "Narrative, testimony and digression in the Life of Demosthenes",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        3429,
+        3499
+      ]
+    },
+    {
+      "id": "L57",
+      "file_id": "7",
+      "title": "Cicero",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/076.html",
+      "situation": "Narrative, testimony and digression in the Life of Cicero",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        3500,
+        3574
+      ]
+    },
+    {
+      "id": "L58",
+      "file_id": "7",
+      "title": "Comparison of Demosthenes and Cicero",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/077.html",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        3575,
+        3584
+      ]
+    },
+    {
+      "id": "L59",
+      "file_id": "7",
+      "title": "Demetrius",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/078.html",
+      "situation": "Narrative, testimony and digression in the Life of Demetrius",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        3585,
+        3692
+      ]
+    },
+    {
+      "id": "L60",
+      "file_id": "7",
+      "title": "Antony",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/079.html",
+      "situation": "Narrative, testimony and digression in the Life of Antony",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        3693,
+        3820
+      ]
+    },
+    {
+      "id": "L61",
+      "file_id": "7",
+      "title": "Comparison of Demetrius and Antony",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/081.html",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        3821,
+        3832
+      ]
+    },
+    {
+      "id": "L62",
+      "file_id": "7",
+      "title": "Dion",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/082.html",
+      "situation": "Narrative, testimony and digression in the Life of Dion",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        3833,
+        3911
+      ]
+    },
+    {
+      "id": "L63",
+      "file_id": "7",
+      "title": "Brutus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/083.html",
+      "situation": "Narrative, testimony and digression in the Life of Brutus",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        3912,
+        3999
+      ]
+    },
+    {
+      "id": "L64",
+      "file_id": "7",
+      "title": "Comparison of Dion and Brutus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/084.html",
+      "situation": "Paired reckoning after both careers, weighing acts under unequal conditions",
+      "audience": "Readers of the Greek and Roman parallels",
+      "limits": "The comparison can shift the ground of praise. It neither merges the men nor settles every contested account.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        4000,
+        4007
+      ]
+    },
+    {
+      "id": "L65",
+      "file_id": "7",
+      "title": "Artaxerxes",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/086.html",
+      "situation": "Narrative, testimony and digression in the Life of Artaxerxes",
+      "audience": "Readers of the separate Lives",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        4009,
+        4052
+      ]
+    },
+    {
+      "id": "L66",
+      "file_id": "7",
+      "title": "Aratus",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/087.html",
+      "situation": "Narrative, testimony and digression in the Life of Aratus",
+      "audience": "Readers of the separate Lives",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        4053,
+        4140
+      ]
+    },
+    {
+      "id": "L67",
+      "file_id": "7",
+      "title": "Galba",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/088.html",
+      "situation": "Narrative, testimony and digression in the Life of Galba",
+      "audience": "Readers of the separate Lives",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        4141,
+        4184
+      ]
+    },
+    {
+      "id": "L68",
+      "file_id": "7",
+      "title": "Otho",
+      "edition": "Parallel Lives, B. Perrin tr., Delphi 2013, Ops/089.html",
+      "situation": "Narrative, testimony and digression in the Life of Otho",
+      "audience": "Readers of the separate Lives",
+      "limits": "Narrated or disputed antiquity, often with competing witnesses. A speech in the story is attributed to its speaker.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        4185,
+        4214
+      ]
+    },
+    {
+      "id": "M01",
+      "file_id": "7",
+      "title": "On the education of children",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/094.html",
+      "situation": "Upbringing and the choice of teachers",
+      "audience": "Households directing children's training",
+      "limits": "The reasoning or narrative belongs to this transmitted text. No independent support for identity, biography, diction or doctrine.",
+      "attribution": "Transmitted in the Moralia, authorship not assumed",
+      "whole_unit": [
+        4316,
+        4394
+      ]
+    },
+    {
+      "id": "M02",
+      "file_id": "7",
+      "title": "How the young man should study poetry",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/095.html",
+      "situation": "A reader before a morally difficult poem",
+      "audience": "Adults preparing a young reader",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        4395,
+        4750
+      ]
+    },
+    {
+      "id": "M03",
+      "file_id": "7",
+      "title": "On listening to lectures",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/096.html",
+      "situation": "A written version of counsel after a lecture",
+      "audience": "A young man taking responsibility for his own attention",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        4751,
+        4795
+      ]
+    },
+    {
+      "id": "M04",
+      "file_id": "7",
+      "title": "How to tell a flatterer from a friend",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/097.html",
+      "situation": "Frankness, praise and imitative service",
+      "audience": "Friends testing one another and themselves",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        4796,
+        4951
+      ]
+    },
+    {
+      "id": "M05",
+      "file_id": "7",
+      "title": "How a man may become aware of his progress in virtue",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/098.html",
+      "situation": "Disagreement about the visibility of improvement",
+      "audience": "A student unable to tell whether he is advancing",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        4952,
+        5023
+      ]
+    },
+    {
+      "id": "M06",
+      "file_id": "7",
+      "title": "How to profit by one’s enemies",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/100.html",
+      "situation": "Official life under unfriendly inspection",
+      "audience": "Cornelius Pulcher",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        5025,
+        5080
+      ]
+    },
+    {
+      "id": "M07",
+      "file_id": "7",
+      "title": "On having many friends",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/101.html",
+      "situation": "An abundance of friends and the demands of adversity",
+      "audience": "People seeking to enlarge their circle",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        5081,
+        5135
+      ]
+    },
+    {
+      "id": "M08",
+      "file_id": "7",
+      "title": "On Fortune",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/102.html",
+      "situation": "An answer to a verse attributing conduct to chance",
+      "audience": "Those assessing credit for intelligent action",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        5136,
+        5175
+      ]
+    },
+    {
+      "id": "M09",
+      "file_id": "7",
+      "title": "Virtue and Vice",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/103.html",
+      "situation": "The warmth of clothing and the pleasure of prosperity",
+      "audience": "Those weighing the external means to a good life",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        5176,
+        5193
+      ]
+    },
+    {
+      "id": "M10",
+      "file_id": "7",
+      "title": "Letter of condolence to Apollonius",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/104.html",
+      "situation": "Consolation after a son's death",
+      "audience": "Apollonius",
+      "limits": "The reasoning or narrative belongs to this transmitted text. No independent support for identity, biography, diction or doctrine.",
+      "attribution": "Transmitted in the Moralia, authorship not assumed",
+      "whole_unit": [
+        5194,
+        5589
+      ]
+    },
+    {
+      "id": "M11",
+      "file_id": "7",
+      "title": "Advice about keeping well",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/105.html",
+      "situation": "Moschion and Zeuxippus on the physician's boundary",
+      "audience": "People with occupations and meals to manage",
+      "limits": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        5590,
+        5657
+      ]
+    },
+    {
+      "id": "M12",
+      "file_id": "7",
+      "title": "Advice to bride and groom",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/106.html",
+      "situation": "Wedding advice and its unequal assumptions",
+      "audience": "Pollianus and Eurydice",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        5658,
+        5730
+      ]
+    },
+    {
+      "id": "M13",
+      "file_id": "7",
+      "title": "Dinner of the seven wise men",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/107.html",
+      "situation": "A feast retold with competing answers",
+      "audience": "Nicarchus and listeners to the retelling",
+      "limits": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        5731,
+        5921
+      ]
+    },
+    {
+      "id": "M14",
+      "file_id": "7",
+      "title": "Superstition",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/108.html",
+      "situation": "Two diseases of belief about the gods",
+      "audience": "Those who would defend a harmful fear as piety",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        5922,
+        6016
+      ]
+    },
+    {
+      "id": "M15",
+      "file_id": "7",
+      "title": "Sayings of kings and commanders",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/110.html",
+      "situation": "A short gift of sayings with a dedicatory argument",
+      "audience": "Trajan as the named recipient",
+      "limits": "A framing argument, an editorial arrangement and words put in a named mouth have different force. Repeated Lives episodes are counted together.",
+      "attribution": "Transmitted collection and attributed speakers",
+      "whole_unit": [
+        6018,
+        6536
+      ]
+    },
+    {
+      "id": "M16",
+      "file_id": "7",
+      "title": "Sayings of Spartans",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/112.html",
+      "situation": "Words arranged under names and an anonymous sequence",
+      "audience": "Readers of Spartan replies",
+      "limits": "A framing argument, an editorial arrangement and words put in a named mouth have different force. Repeated Lives episodes are counted together.",
+      "attribution": "Transmitted collection and attributed speakers",
+      "whole_unit": [
+        6537,
+        6925
+      ]
+    },
+    {
+      "id": "M17",
+      "file_id": "7",
+      "title": "The ancient customs of the Spartans",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/113.html",
+      "situation": "Practices with reasons and a verdict on the decline of Sparta",
+      "audience": "Readers of civic discipline",
+      "limits": "A framing argument, an editorial arrangement and words put in a named mouth have different force. Repeated Lives episodes are counted together.",
+      "attribution": "Transmitted collection and attributed speakers",
+      "whole_unit": [
+        6926,
+        6981
+      ]
+    },
+    {
+      "id": "M18",
+      "file_id": "7",
+      "title": "Sayings of Spartan women",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/114.html",
+      "situation": "Speakers challenged as mothers, free women or captives",
+      "audience": "Listeners to collected Spartan sayings",
+      "limits": "A framing argument, an editorial arrangement and words put in a named mouth have different force. Repeated Lives episodes are counted together.",
+      "attribution": "Transmitted collection and attributed speakers",
+      "whole_unit": [
+        6982,
+        7035
+      ]
+    },
+    {
+      "id": "M19",
+      "file_id": "7",
+      "title": "Bravery of women",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/115.html",
+      "situation": "Deeds marshalled against a claim about the publicity of female virtue",
+      "audience": "Clea",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        7036,
+        7148
+      ]
+    },
+    {
+      "id": "M20",
+      "file_id": "7",
+      "title": "Roman questions",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/117.html",
+      "situation": "A question about a Roman word, rite or prohibition",
+      "audience": "Inquirers after Roman usages",
+      "limits": "A candidate explanation may be a received opinion, a conjecture or a preferred reading. The form alone does not settle it.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        7150,
+        7550
+      ]
+    },
+    {
+      "id": "M21",
+      "file_id": "7",
+      "title": "Greek questions",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/119.html",
+      "situation": "Local words, laws and commemorations",
+      "audience": "Inquirers after Greek usages",
+      "limits": "A candidate explanation may be a received opinion, a conjecture or a preferred reading. The form alone does not settle it.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        7551,
+        7690
+      ]
+    },
+    {
+      "id": "M22",
+      "file_id": "7",
+      "title": "Greek and Roman parallel stories",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/120.html",
+      "situation": "Similar narratives defended by the occurrence of later marvels",
+      "audience": "Readers doubtful of ancient accounts",
+      "limits": "The reasoning or narrative belongs to this transmitted text. No independent support for identity, biography, diction or doctrine.",
+      "attribution": "Transmitted in the Moralia, authorship not assumed",
+      "whole_unit": [
+        7691,
+        7776
+      ]
+    },
+    {
+      "id": "M23",
+      "file_id": "7",
+      "title": "On the fortune of the Romans",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/121.html",
+      "situation": "An imagined lawsuit over the achievements of Rome",
+      "audience": "Listeners judging rival claims to the same city",
+      "limits": "A speech or polemic tests a case. Its adversary is heard here through a partisan selection.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        7777,
+        7822
+      ]
+    },
+    {
+      "id": "M24",
+      "file_id": "7",
+      "title": "On the fortune or the virtue of Alexander",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/122.html",
+      "situation": "Two exercises on Alexander's title to philosophical achievement",
+      "audience": "An audience weighing conquest against fortune",
+      "limits": "A speech or polemic tests a case. Its adversary is heard here through a partisan selection.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        7823,
+        7925
+      ]
+    },
+    {
+      "id": "M25",
+      "file_id": "7",
+      "title": "Were the Athenians more famous in war or in wisdom?",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/123.html",
+      "situation": "War, art and the distribution of civic praise",
+      "audience": "Readers of a surviving part of an oration",
+      "limits": "A speech or polemic tests a case. Its adversary is heard here through a partisan selection.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        7926,
+        7968
+      ]
+    },
+    {
+      "id": "M26",
+      "file_id": "7",
+      "title": "Isis and Osiris",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/125.html",
+      "situation": "Stories, rites and competing keys to divine things",
+      "audience": "Clea",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        7970,
+        8141
+      ]
+    },
+    {
+      "id": "M27",
+      "file_id": "7",
+      "title": "The E at Delphi",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/127.html",
+      "situation": "An offering of different explanations for the letter at Delphi",
+      "audience": "Listeners to a recollection of inquiry at the shrine",
+      "limits": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        8142,
+        8191
+      ]
+    },
+    {
+      "id": "M28",
+      "file_id": "7",
+      "title": "Oracles at Delphi no longer given in verse",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/128.html",
+      "situation": "Visitors ask why oracles have changed their form",
+      "audience": "Interlocutors on a tour at Delphi",
+      "limits": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        8192,
+        8319
+      ]
+    },
+    {
+      "id": "M29",
+      "file_id": "7",
+      "title": "The obsolescence of oracles",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/129.html",
+      "situation": "Reported discussion of the condition of oracles",
+      "audience": "Terentius Priscus",
+      "limits": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        8320,
+        8465
+      ]
+    },
+    {
+      "id": "M30",
+      "file_id": "7",
+      "title": "Can virtue be taught?",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/132.html",
+      "situation": "A short challenge about the teaching of good conduct",
+      "audience": "Doubters of moral instruction",
+      "limits": "Only the argument in the surviving passage is used. No missing conclusion is supplied.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        8467,
+        8476
+      ]
+    },
+    {
+      "id": "M31",
+      "file_id": "7",
+      "title": "On moral virtue",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/133.html",
+      "situation": "Debate on the part of passion subject to reason",
+      "audience": "Students distinguishing kinds of virtue",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        8477,
+        8584
+      ]
+    },
+    {
+      "id": "M32",
+      "file_id": "7",
+      "title": "On the control of anger",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/134.html",
+      "situation": "Sulla notices an alteration in Fundanus",
+      "audience": "Two friends comparing experience after an absence",
+      "limits": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        8585,
+        8702
+      ]
+    },
+    {
+      "id": "M33",
+      "file_id": "7",
+      "title": "On tranquillity of mind",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/135.html",
+      "situation": "A requested aid sent under pressure of time",
+      "audience": "Paccius",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        8703,
+        8865
+      ]
+    },
+    {
+      "id": "M34",
+      "file_id": "7",
+      "title": "On brotherly love",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/136.html",
+      "situation": "Childhood partnership and its adult trials",
+      "audience": "Brothers and those close to them",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        8866,
+        8965
+      ]
+    },
+    {
+      "id": "M35",
+      "file_id": "7",
+      "title": "On affection for offspring",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/137.html",
+      "situation": "An appeal from human conduct to the animals",
+      "audience": "Readers disputing the source of parental care",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        8966,
+        9022
+      ]
+    },
+    {
+      "id": "M36",
+      "file_id": "7",
+      "title": "Whether vice is sufficient to cause unhappiness",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/138.html",
+      "situation": "What is sufficient to make a life miserable",
+      "audience": "Hearers of an incomplete argument",
+      "limits": "Only the argument in the surviving passage is used. No missing conclusion is supplied.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        9023,
+        9039
+      ]
+    },
+    {
+      "id": "M37",
+      "file_id": "7",
+      "title": "Whether affections of the soul are worse than those of the body",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/139.html",
+      "situation": "Comparison of bodily distress and undiscovered illness of character",
+      "audience": "People reluctant to seek correction",
+      "limits": "Only the argument in the surviving passage is used. No missing conclusion is supplied.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        9040,
+        9059
+      ]
+    },
+    {
+      "id": "M38",
+      "file_id": "7",
+      "title": "On talkativeness",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/140.html",
+      "situation": "The difficulty of gaining a hearing from a talker",
+      "audience": "Those practising restraint in company",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        9060,
+        9179
+      ]
+    },
+    {
+      "id": "M39",
+      "file_id": "7",
+      "title": "On being a busybody",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/141.html",
+      "situation": "The direction given to an appetite for news",
+      "audience": "Those curious about private troubles",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        9180,
+        9258
+      ]
+    },
+    {
+      "id": "M40",
+      "file_id": "7",
+      "title": "On love of wealth",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/143.html",
+      "situation": "Changing uses for money and the expanding appetite",
+      "audience": "People inclined to justify acquisition by need",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        9260,
+        9307
+      ]
+    },
+    {
+      "id": "M41",
+      "file_id": "7",
+      "title": "On compliancy",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/144.html",
+      "situation": "Training a kindly disposition to refuse",
+      "audience": "People put under pressure by requests",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        9308,
+        9347
+      ]
+    },
+    {
+      "id": "M42",
+      "file_id": "7",
+      "title": "On envy and hate",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/145.html",
+      "situation": "Two passions compared in origin and extinction",
+      "audience": "Readers sorting dislike from envy",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        9348,
+        9358
+      ]
+    },
+    {
+      "id": "M43",
+      "file_id": "7",
+      "title": "On praising oneself inoffensively",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/146.html",
+      "situation": "Exceptions to the ban on self-commendation",
+      "audience": "Herculanus",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        9359,
+        9472
+      ]
+    },
+    {
+      "id": "M44",
+      "file_id": "7",
+      "title": "On the delays of divine vengeance",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/147.html",
+      "situation": "Conversation after the departure of an objector",
+      "audience": "Friends troubled by the delay of justice",
+      "limits": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        9473,
+        9574
+      ]
+    },
+    {
+      "id": "M45",
+      "file_id": "7",
+      "title": "On fate",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/148.html",
+      "situation": "An exposition of conditional order and agency",
+      "audience": "A correspondent requesting a short account",
+      "limits": "The reasoning or narrative belongs to this transmitted text. No independent support for identity, biography, diction or doctrine.",
+      "attribution": "Transmitted in the Moralia, authorship not assumed",
+      "whole_unit": [
+        9575,
+        9627
+      ]
+    },
+    {
+      "id": "M46",
+      "file_id": "7",
+      "title": "On the sign of Socrates",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/149.html",
+      "situation": "Competing accounts of a sign within the account of a revolt",
+      "audience": "Archedamus listening to Caphisias",
+      "limits": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        9628,
+        9774
+      ]
+    },
+    {
+      "id": "M47",
+      "file_id": "7",
+      "title": "On exile",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/150.html",
+      "situation": "A speech in aid of a banished friend",
+      "audience": "An exile",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        9775,
+        9916
+      ]
+    },
+    {
+      "id": "M48",
+      "file_id": "7",
+      "title": "Consolation to his wife",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/151.html",
+      "situation": "A letter on the death of a daughter",
+      "audience": "The child's mother",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        9917,
+        9934
+      ]
+    },
+    {
+      "id": "M49",
+      "file_id": "7",
+      "title": "Table talk",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/153.html",
+      "situation": "Recollected inquiries among guests on different occasions",
+      "audience": "Sosius Senecio and fellow diners",
+      "limits": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        9936,
+        10809
+      ]
+    },
+    {
+      "id": "M50",
+      "file_id": "7",
+      "title": "Dialogue on love",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/164.html",
+      "situation": "A debate at Thespiae retold in a family",
+      "audience": "Flavianus hearing Autobulus",
+      "limits": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        10811,
+        11076
+      ]
+    },
+    {
+      "id": "M51",
+      "file_id": "7",
+      "title": "Love stories",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/166.html",
+      "situation": "Five narratives of pursuit, violence and redress",
+      "audience": "Readers of the collected stories",
+      "limits": "The reasoning or narrative belongs to this transmitted text. No independent support for identity, biography, diction or doctrine.",
+      "attribution": "Transmitted in the Moralia, authorship not assumed",
+      "whole_unit": [
+        11078,
+        11089
+      ]
+    },
+    {
+      "id": "M52",
+      "file_id": "7",
+      "title": "A philosopher ought to converse especially with men in power",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/167.html",
+      "situation": "The use of philosophy to a person of influence",
+      "audience": "A friend of Sorcanus",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        11090,
+        11113
+      ]
+    },
+    {
+      "id": "M53",
+      "file_id": "7",
+      "title": "To an uneducated ruler",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/168.html",
+      "situation": "The education power cannot confer on its possessor",
+      "audience": "One who would rule",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        11114,
+        11144
+      ]
+    },
+    {
+      "id": "M54",
+      "file_id": "7",
+      "title": "Whether an old man should engage in public affairs",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/169.html",
+      "situation": "Work open to an older citizen",
+      "audience": "Euphanes",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        11145,
+        11245
+      ]
+    },
+    {
+      "id": "M55",
+      "file_id": "7",
+      "title": "Precepts of statecraft",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/170.html",
+      "situation": "Choice and exercise of a public career under Roman power",
+      "audience": "Menemachus",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        11246,
+        11401
+      ]
+    },
+    {
+      "id": "M56",
+      "file_id": "7",
+      "title": "On monarchy, democracy and oligarchy",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/171.html",
+      "situation": "The senses of a word for government",
+      "audience": "Hearers of a short surviving discussion",
+      "limits": "Only the argument in the surviving passage is used. No missing conclusion is supplied.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        11402,
+        11409
+      ]
+    },
+    {
+      "id": "M57",
+      "file_id": "7",
+      "title": "That we ought not to borrow",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/172.html",
+      "situation": "Debt, display and the resources at home",
+      "audience": "A prospective borrower",
+      "limits": "The occasion and level of training constrain the advice. Images illustrate the reasoning and embedded speakers keep their words.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        11410,
+        11442
+      ]
+    },
+    {
+      "id": "M58",
+      "file_id": "7",
+      "title": "Lives of the ten orators",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/173.html",
+      "situation": "Biographies, works and proposals for honours",
+      "audience": "Readers consulting an orators' dossier",
+      "limits": "The reasoning or narrative belongs to this transmitted text. No independent support for identity, biography, diction or doctrine.",
+      "attribution": "Transmitted in the Moralia, authorship not assumed",
+      "whole_unit": [
+        11443,
+        11515
+      ]
+    },
+    {
+      "id": "M59",
+      "file_id": "7",
+      "title": "Comparison between Aristophanes and Menander",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/174.html",
+      "situation": "A report of a critical preference",
+      "audience": "Readers of an epitome of literary criticism",
+      "limits": "A summariser selects the detail and wording. No additional independent witness to a parental text.",
+      "attribution": "Epitome, mediated report",
+      "whole_unit": [
+        11516,
+        11541
+      ]
+    },
+    {
+      "id": "M60",
+      "file_id": "7",
+      "title": "On the malice of Herodotus",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/176.html",
+      "situation": "Charges against the manner of a historian",
+      "audience": "Alexander and readers of Herodotus",
+      "limits": "A speech or polemic tests a case. Its adversary is heard here through a partisan selection.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        11543,
+        11608
+      ]
+    },
+    {
+      "id": "M61",
+      "file_id": "7",
+      "title": "On the opinions of the philosophers",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/177.html",
+      "situation": "Contrary opinions by subject and occasional adjudication",
+      "audience": "Readers comparing physical doctrines",
+      "limits": "The reasoning or narrative belongs to this transmitted text. No independent support for identity, biography, diction or doctrine.",
+      "attribution": "Transmitted in the Moralia, authorship not assumed",
+      "whole_unit": [
+        11609,
+        12099
+      ]
+    },
+    {
+      "id": "M62",
+      "file_id": "7",
+      "title": "Causes of natural phenomena",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/182.html#ncx13190",
+      "situation": "Puzzles about the behaviour of matter, plants and animals",
+      "audience": "Inquirers after causes",
+      "limits": "A candidate explanation may be a received opinion, a conjecture or a preferred reading. The form alone does not settle it.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        12100,
+        12212
+      ]
+    },
+    {
+      "id": "M63",
+      "file_id": "7",
+      "title": "On the face which appears in the orb of the moon",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/184.html",
+      "situation": "Sulla's deferred account and an inquiry into the moon",
+      "audience": "An assembly of disputants",
+      "limits": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        12214,
+        12309
+      ]
+    },
+    {
+      "id": "M64",
+      "file_id": "7",
+      "title": "On the principle of cold",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/185.html",
+      "situation": "Inquiry into the status and origin of cold",
+      "audience": "Favorinus",
+      "limits": "A candidate explanation may be a received opinion, a conjecture or a preferred reading. The form alone does not settle it.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        12310,
+        12365
+      ]
+    },
+    {
+      "id": "M65",
+      "file_id": "7",
+      "title": "Whether fire or water is more useful",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/186.html",
+      "situation": "Rival claims about necessity and utility",
+      "audience": "Hearers of a comparison",
+      "limits": "A speech or polemic tests a case. Its adversary is heard here through a partisan selection.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        12366,
+        12383
+      ]
+    },
+    {
+      "id": "M66",
+      "file_id": "7",
+      "title": "Whether land or sea animals are cleverer",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/187.html",
+      "situation": "An arranged contest over two classes of animal",
+      "audience": "The judges and advocates of the two sides",
+      "limits": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        12384,
+        12572
+      ]
+    },
+    {
+      "id": "M67",
+      "file_id": "7",
+      "title": "Beasts are rational",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/188.html",
+      "situation": "Odysseus and a transformed companion",
+      "audience": "Circe and the disputing parties",
+      "limits": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        12573,
+        12614
+      ]
+    },
+    {
+      "id": "M68",
+      "file_id": "7",
+      "title": "On the eating of flesh",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/189.html",
+      "situation": "The origin and continuation of meat eating",
+      "audience": "An audience asking why one should abstain",
+      "limits": "A speech or polemic tests a case. Its adversary is heard here through a partisan selection.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        12615,
+        12652
+      ]
+    },
+    {
+      "id": "M69",
+      "file_id": "7",
+      "title": "Platonic questions",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/191.html",
+      "situation": "Disputed details of Platonic arguments",
+      "audience": "Students of Plato",
+      "limits": "A candidate explanation may be a received opinion, a conjecture or a preferred reading. The form alone does not settle it.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        12654,
+        12742
+      ]
+    },
+    {
+      "id": "M70",
+      "file_id": "7",
+      "title": "On the birth of the spirit in Timaeus",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/192.html",
+      "situation": "A father's reading of the making of soul",
+      "audience": "Autobulus and Plutarch",
+      "limits": "A candidate explanation may be a received opinion, a conjecture or a preferred reading. The form alone does not settle it.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        12743,
+        12807
+      ]
+    },
+    {
+      "id": "M71",
+      "file_id": "7",
+      "title": "Summary of the birth of the spirit",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/192.html#ncx13960",
+      "situation": "A compressed report about a reading of the Timaeus",
+      "audience": "Readers of a derivative summary",
+      "limits": "A summariser selects the detail and wording. No additional independent witness to a parental text.",
+      "attribution": "Epitome, mediated report",
+      "whole_unit": [
+        12808,
+        12814
+      ]
+    },
+    {
+      "id": "M72",
+      "file_id": "7",
+      "title": "On Stoic self-contradictions",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/193.html",
+      "situation": "Testing claims about life against arguments and conduct",
+      "audience": "Readers of Stoic writings",
+      "limits": "A speech or polemic tests a case. Its adversary is heard here through a partisan selection.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        12815,
+        12909
+      ]
+    },
+    {
+      "id": "M73",
+      "file_id": "7",
+      "title": "The Stoics speak more paradoxically than the poets",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/194.html",
+      "situation": "A comparison of poetic impossibilities with paradoxes",
+      "audience": "An audience of philosophical disputants",
+      "limits": "A speech or polemic tests a case. Its adversary is heard here through a partisan selection.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        12910,
+        12924
+      ]
+    },
+    {
+      "id": "M74",
+      "file_id": "7",
+      "title": "Against the Stoics, on common conceptions",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/195.html",
+      "situation": "Diadumenus answers a question about common notions",
+      "audience": "Lamprias",
+      "limits": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        12925,
+        13040
+      ]
+    },
+    {
+      "id": "M75",
+      "file_id": "7",
+      "title": "That Epicurus actually makes a pleasant life impossible",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/197.html",
+      "situation": "A conversation about the possibility of living pleasantly",
+      "audience": "Listeners to a dispute with the Epicureans",
+      "limits": "Keep the speaker, the other voices and the frame distinct. The outcome of a conversation can remain open.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        13042,
+        13155
+      ]
+    },
+    {
+      "id": "M76",
+      "file_id": "7",
+      "title": "Reply to Colotes, in defence of other philosophers",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/198.html",
+      "situation": "A defence against the charge that other doctrines make living impossible",
+      "audience": "Readers of Colotes",
+      "limits": "A speech or polemic tests a case. Its adversary is heard here through a partisan selection.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        13156,
+        13241
+      ]
+    },
+    {
+      "id": "M77",
+      "file_id": "7",
+      "title": "Is “live unknown” a wise precept?",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/199.html",
+      "situation": "The publicity of a maxim against publicity",
+      "audience": "Listeners weighing the injunction to live unnoticed",
+      "limits": "A speech or polemic tests a case. Its adversary is heard here through a partisan selection.",
+      "attribution": "Plutarch",
+      "whole_unit": [
+        13242,
+        13274
+      ]
+    },
+    {
+      "id": "M78",
+      "file_id": "7",
+      "title": "On music",
+      "edition": "Moralia, Delphi 2013 English collection credited to F. C. Babbitt and W. W. Goodwin, Ops/201.html",
+      "situation": "A festival conversation on training and judgement",
+      "audience": "Onesicrates and his guests",
+      "limits": "The reasoning or narrative belongs to this transmitted text. No independent support for identity, biography, diction or doctrine.",
+      "attribution": "Transmitted in the Moralia, authorship not assumed",
+      "whole_unit": [
+        13275,
+        13370
+      ]
+    },
+    {
+      "id": "E328",
+      "file_id": "7",
+      "title": "Desire and distress",
+      "edition": "Delphi 2013 Greek, Ops/353.html",
+      "situation": "Question about the subject and cause of a passion",
+      "audience": "A philosophical reader",
+      "limits": "The text breaks off in §9. Authorship is not settled by its place in the collection.",
+      "attribution": "Transmitted Greek text",
+      "whole_unit": [
+        26484,
+        26496
+      ]
+    },
+    {
+      "id": "E329",
+      "file_id": "7",
+      "title": "Part or faculty",
+      "edition": "Delphi 2013 Greek, Ops/354.html",
+      "situation": "Rival descriptions of the affective life",
+      "audience": "A philosophical reader",
+      "limits": "The question breaks off in §7. The premise concerning animals cannot decide an independent dispute.",
+      "attribution": "Transmitted Greek text",
+      "whole_unit": [
+        26497,
+        26505
+      ]
+    },
+    {
+      "id": "E330",
+      "file_id": "7",
+      "title": "Fragmenta",
+      "edition": "Delphi 2013 Greek and Latin testimonia, Ops/355–356.html",
+      "situation": "Citations, excerpts and reports including pieces transmitted by Stobaeus",
+      "audience": "Later readers of lost and surviving works",
+      "limits": "Excerpts lack their lost setting. Their numbering is the local edition's. They cannot supply a continuous Life, a master's exact diction or independent confirmation of a passage they cite.",
+      "attribution": "Fragmentary tradition",
+      "whole_unit": [
+        26506,
+        27315
+      ]
+    },
+    {
+      "id": "E331",
+      "file_id": "7",
+      "title": "Proverbs used at Alexandria",
+      "edition": "Delphi 2013 Greek, Ops/357.html",
+      "situation": "An expression followed by an occasion for use",
+      "audience": "Collectors of proverbs",
+      "limits": "Transmission under a name is insufficient proof of authorship or of the event.",
+      "attribution": "Greek collection",
+      "whole_unit": [
+        27316,
+        27448
+      ]
+    },
+    {
+      "id": "E332",
+      "file_id": "7",
+      "title": "A selection of impossibilities",
+      "edition": "Delphi 2013 Greek, Ops/358.html",
+      "situation": "Series of short formulae",
+      "audience": "Collectors of proverbs",
+      "limits": "The verbal habit is the collection's. No secure personal occasion.",
+      "attribution": "Greek collection",
+      "whole_unit": [
+        27449,
+        27504
+      ]
+    },
+    {
+      "id": "E333",
+      "file_id": "7",
+      "title": "On the proverbs of the Alexandrians",
+      "edition": "Delphi 2013 Greek, Ops/359.html",
+      "situation": "Etiologies of proverbial phrases",
+      "audience": "Collectors of proverbs",
+      "limits": "No claim of authorial speech, independent attestation or historical origin.",
+      "attribution": "Greek collection",
+      "whole_unit": [
+        27505,
+        27568
+      ]
+    },
+    {
+      "id": "E335",
+      "file_id": "7",
+      "title": "Perrin on Plutarch",
+      "edition": "Delphi 2013 English, Ops/361.html",
+      "situation": "Chronology and purpose of a set of translations",
+      "audience": "Readers of the Lives",
+      "limits": "Editorial testimony only.",
+      "attribution": "Bernadotte Perrin",
+      "whole_unit": [
+        27571,
+        27574
+      ]
+    },
+    {
+      "id": "E336",
+      "file_id": "7",
+      "title": "Stewart on Plutarch",
+      "edition": "Delphi 2013 English, Ops/362.html",
+      "situation": "A life reconstructed from available notices",
+      "audience": "Readers of the Lives",
+      "limits": "Editorial testimony only.",
+      "attribution": "Aubrey Stewart",
+      "whole_unit": [
+        27575,
+        27594
+      ]
+    },
+    {
+      "id": "B9",
+      "file_id": "8",
+      "title": "Shilleto — On Education",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00004.html#pgepubid00009",
+      "situation": "Parallel translation of M01",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        12,
+        75
+      ],
+      "parallel_to": "M01"
+    },
+    {
+      "id": "B10",
+      "file_id": "8",
+      "title": "Shilleto — On Love To One's Offspring",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00005.html#pgepubid00010",
+      "situation": "Parallel translation of M35",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        76,
+        100
+      ],
+      "parallel_to": "M35"
+    },
+    {
+      "id": "B11",
+      "file_id": "8",
+      "title": "Shilleto — On Love",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00005.html#pgepubid00011",
+      "situation": "Parallel translation of M50",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        101,
+        254
+      ],
+      "parallel_to": "M50"
+    },
+    {
+      "id": "B12",
+      "file_id": "8",
+      "title": "Shilleto — Conjugal Precepts",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00008.html#pgepubid00012",
+      "situation": "Parallel translation of M12",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        255,
+        344
+      ],
+      "parallel_to": "M12"
+    },
+    {
+      "id": "B14",
+      "file_id": "8",
+      "title": "Shilleto — Consolatory Letter To His Wife",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00009.html#pgepubid00014",
+      "situation": "Parallel translation of M48",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        345,
+        371
+      ],
+      "parallel_to": "M48"
+    },
+    {
+      "id": "B15",
+      "file_id": "8",
+      "title": "Shilleto — That Virtue May Be Taught",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00010.html#pgepubid00015",
+      "situation": "Parallel translation of M30",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        372,
+        383
+      ],
+      "parallel_to": "M30"
+    },
+    {
+      "id": "B16",
+      "file_id": "8",
+      "title": "Shilleto — On Virtue And Vice",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00010.html#pgepubid00016",
+      "situation": "Parallel translation of M09",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        384,
+        397
+      ],
+      "parallel_to": "M09"
+    },
+    {
+      "id": "B17",
+      "file_id": "8",
+      "title": "Shilleto — On Moral Virtue",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00010.html#pgepubid00017",
+      "situation": "Parallel translation of M31",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        398,
+        450
+      ],
+      "parallel_to": "M31"
+    },
+    {
+      "id": "B18",
+      "file_id": "8",
+      "title": "Shilleto — How One May Be Aware Of One's Progress In Virtue",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00011.html#pgepubid00018",
+      "situation": "Parallel translation of M05",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        451,
+        528
+      ],
+      "parallel_to": "M05"
+    },
+    {
+      "id": "B19",
+      "file_id": "8",
+      "title": "Shilleto — Whether Vice Is Sufficient To Cause Unhappiness",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00012.html#pgepubid00019",
+      "situation": "Parallel translation of M36",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        529,
+        542
+      ],
+      "parallel_to": "M36"
+    },
+    {
+      "id": "B20",
+      "file_id": "8",
+      "title": "Shilleto — Whether The Disorders Of Mind Or Body Are Worse",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00013.html#pgepubid00020",
+      "situation": "Parallel translation of M37",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        543,
+        558
+      ],
+      "parallel_to": "M37"
+    },
+    {
+      "id": "B21",
+      "file_id": "8",
+      "title": "Shilleto — On Abundance Of Friends",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00013.html#pgepubid00021",
+      "situation": "Parallel translation of M07",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        559,
+        598
+      ],
+      "parallel_to": "M07"
+    },
+    {
+      "id": "B22",
+      "file_id": "8",
+      "title": "Shilleto — How One May Discern A Flatterer From A Friend",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00013.html#pgepubid00022",
+      "situation": "Parallel translation of M04",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        599,
+        822
+      ],
+      "parallel_to": "M04"
+    },
+    {
+      "id": "B23",
+      "file_id": "8",
+      "title": "Shilleto — How A Man May Be Benefited By His Enemies",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00017.html#pgepubid00023",
+      "situation": "Parallel translation of M06",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        823,
+        886
+      ],
+      "parallel_to": "M06"
+    },
+    {
+      "id": "B24",
+      "file_id": "8",
+      "title": "Shilleto — On Talkativeness",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00018.html#pgepubid00024",
+      "situation": "Parallel translation of M38",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        887,
+        994
+      ],
+      "parallel_to": "M38"
+    },
+    {
+      "id": "B25",
+      "file_id": "8",
+      "title": "Shilleto — On Curiosity",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00020.html#pgepubid00025",
+      "situation": "Parallel translation of M39",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        995,
+        1051
+      ],
+      "parallel_to": "M39"
+    },
+    {
+      "id": "B26",
+      "file_id": "8",
+      "title": "Shilleto — On Shyness",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00021.html#pgepubid00026",
+      "situation": "Parallel translation of M41",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        1052,
+        1120
+      ],
+      "parallel_to": "M41"
+    },
+    {
+      "id": "B27",
+      "file_id": "8",
+      "title": "Shilleto — On Restraining Anger",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00022.html#pgepubid00027",
+      "situation": "Parallel translation of M32",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        1121,
+        1202
+      ],
+      "parallel_to": "M32"
+    },
+    {
+      "id": "B29",
+      "file_id": "8",
+      "title": "Shilleto — On Contentedness Of Mind",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00023.html#pgepubid00029",
+      "situation": "Parallel translation of M33",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        1203,
+        1310
+      ],
+      "parallel_to": "M33"
+    },
+    {
+      "id": "B31",
+      "file_id": "8",
+      "title": "Shilleto — On Envy And Hatred",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00025.html#pgepubid00031",
+      "situation": "Parallel translation of M42",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        1311,
+        1325
+      ],
+      "parallel_to": "M42"
+    },
+    {
+      "id": "B32",
+      "file_id": "8",
+      "title": "Shilleto — How One Can Praise Oneself Without Exciting Envy",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00025.html#pgepubid00032",
+      "situation": "Parallel translation of M43",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        1326,
+        1410
+      ],
+      "parallel_to": "M43"
+    },
+    {
+      "id": "B33",
+      "file_id": "8",
+      "title": "Shilleto — On Those Who Are Punished By The Deity Late",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00026.html#pgepubid00033",
+      "situation": "Parallel translation of M44",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        1411,
+        1522
+      ],
+      "parallel_to": "M44"
+    },
+    {
+      "id": "B34",
+      "file_id": "8",
+      "title": "Shilleto — Against Borrowing Money",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00028.html#pgepubid00034",
+      "situation": "Parallel translation of M57",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        1523,
+        1549
+      ],
+      "parallel_to": "M57"
+    },
+    {
+      "id": "B35",
+      "file_id": "8",
+      "title": "Shilleto — Whether \"Live Unknown\" Be A Wise Precept",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00029.html#pgepubid00035",
+      "situation": "Parallel translation of M77",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        1550,
+        1578
+      ],
+      "parallel_to": "M77"
+    },
+    {
+      "id": "B36",
+      "file_id": "8",
+      "title": "Shilleto — On Exile",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00029.html#pgepubid00036",
+      "situation": "Parallel translation of M47",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        1579,
+        1653
+      ],
+      "parallel_to": "M47"
+    },
+    {
+      "id": "B37",
+      "file_id": "8",
+      "title": "Shilleto — On Fortune",
+      "edition": "DigiCat, A. R. Shilleto, preface dated March 1888, OEBPS/text/00030.html#pgepubid00037",
+      "situation": "Parallel translation of M08",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        1654,
+        1678
+      ],
+      "parallel_to": "M08"
+    },
+    {
+      "id": "P62",
+      "file_id": "9E",
+      "title": "Waterfield — In consolation to his wife",
+      "edition": "Penguin, R. Waterfield, English only, text/part0061.html",
+      "situation": "Parallel translation of M48",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        1,
+        16
+      ],
+      "parallel_to": "M48"
+    },
+    {
+      "id": "P63",
+      "file_id": "9E",
+      "title": "Waterfield — On being aware of moral progress",
+      "edition": "Penguin, R. Waterfield, English only, text/part0062.html",
+      "situation": "Parallel translation of M05",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        17,
+        56
+      ],
+      "parallel_to": "M05"
+    },
+    {
+      "id": "P64",
+      "file_id": "9E",
+      "title": "Waterfield — On the avoidance of anger",
+      "edition": "Penguin, R. Waterfield, English only, text/part0063.html",
+      "situation": "Parallel translation of M32",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        57,
+        110
+      ],
+      "parallel_to": "M32"
+    },
+    {
+      "id": "P65",
+      "file_id": "9E",
+      "title": "Waterfield — On contentment",
+      "edition": "Penguin, R. Waterfield, English only, text/part0064.html",
+      "situation": "Parallel translation of M33",
+      "audience": "Readers of the selected essays",
+      "limits": "A comparison of renderings. Same work and scene, no separate witness to conduct or vote for a trait.",
+      "attribution": "English translation and editorial notes",
+      "whole_unit": [
+        111,
+        158
+      ],
+      "parallel_to": "M33"
+    }
+  ]
+}

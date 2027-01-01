@@ -14,10 +14,8 @@ not cover, and what third-party material the repository relates to.
 The licence covers **only the authored analysis in this repository**:
 
 - `SKILL.md` — the embodiment artifact
-- `references/frameworks.md` — the seven operations stated as formal rules
-- `references/clusters/*.md` — the mapping of the 78 treatises, with boundary arguments
-- `fidelity-ledger/provenance.md` — the honesty ledger (human-facing, never loaded by the host agent)
-- `fidelity-ledger/episodic.md` — the non-argumentative residue (human-facing, never loaded by the host agent)
+- `references/framework/` and `references/voice/` — authored distinctions, arguments and illustrations
+- `transworld-identity/` — authored source analysis and maintenance records
 - `README.md`, `CHANGELOG.md`, and this notice
 
 It makes **no claim** over Plutarch's works, over any translation or edition of
@@ -28,8 +26,7 @@ them, or over the contents of any corpus this repository points at.
 The underlying works are those of **Plutarch of Chaeronea (c. 46 – c. 120 AD)**,
 whose writings are in the **public domain** worldwide by age.
 
-The distillation was performed against an **English translation** of the
-*Moralia*, principally the Loeb Classical Library volumes I–XIV. Modern
+The earlier analysis drew on the English *Moralia* in volumes I–XIV. The current analysis also draws on the *Parallel Lives*, selected Greek texts and alternative English renderings. Modern
 translations, editions, introductions, notes, apparatus, and digitisations of
 public-domain works **may carry their own copyright**, held by their translators,
 editors, or publishers. Nothing here grants any right in that material.
@@ -38,22 +35,22 @@ editors, or publishers. Nothing here grants any right in that material.
 
 **This repository reproduces no substantial portion of any source text.** It
 contains original analysis — rules, mappings, measurements, and boundary
-arguments — together with **locators** (`Vol · char-offset`) that point into a
+arguments — together with **locators** (volume and character offset, section or paragraph) that point into a
 corpus held elsewhere.
 
 Where source wording appears, it is limited to short quotations used for
 identification, criticism, and the verification of specific claims, in the
-cluster files and in `fidelity-ledger/provenance.md` §5. The `.gitignore` is written
+references and the supporting records. The `.gitignore` is written
 to keep source corpora out of version control; they stay on the machine that
 runs the distillation.
 
-Nothing this skill generates is a quotation from Plutarch. The package is for
+Generated reconstructions are not quotations from Plutarch. The package is for
 analysis, research, study, and ideation in a documented frame. It is **not** for
 forged attribution.
 
 ## 4. Companion knowledge base
 
-The corpus is held separately in
+The companion source collection is held separately in
 **[Plutarch-Thoughts](https://github.com/ariel-lee-1023/Plutarch-Thoughts)**
 (`content/PT/`), which is a distinct repository under its own terms. Nothing in
 this notice or in `LICENSE` extends to that repository or to the texts within
@@ -63,7 +60,7 @@ it, and this repository vendors none of its content.
 
 Built with **[persona-distiller](https://github.com/ariel-lee-1023/persona-distiller)**.
 Measurements were produced with `style_metrics.py` from that toolkit
-(stdlib-only). See `fidelity-ledger/provenance.md` §7 for reproduction steps.
+(stdlib-only). See the [earlier measurement record](transworld-identity/history/pre-fixed/provenance.md.txt), §§7–8, for reproduction steps.
 
 ## 6. Trademarks
 

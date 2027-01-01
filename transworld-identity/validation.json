@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "structure_revision": 2,
+  "run_id": null,
+  "mode": "standard",
+  "timestamp": 1798806029.139649,
+  "delivery_status": "standard_accepted",
+  "summary": "All 184 entries reach their surviving ends, including 27 earlier readings. Rechecked Cato on selling elderly slaves and leaving the horse, Caius and the dagger, and the friction between two duties to a friend. Differences among speakers and translations remain visible. Greek parallels were checked selectively. Broken works, uncertain attributions and conflicting accounts remain so.",
+  "delivery_basis": "source_grounded",
+  "source_grounded_status": "standard_accepted",
+  "runtime_error": null,
+  "runtime_hash": "sha256:479057b9c9797e8d4188589ff0f3cc124cb88ca43b6302469c1084208eec1cce",
+  "module_hashes": {
+    "SKILL.md": "sha256:d9f9da5e958982ba7196cf601e76382d68302af3234bc8150ace286063755d0c",
+    "references/framework/decisions.md": "sha256:ec62954426bbbf906acb5442edeefc6c53eccd1a2951f2851d861a7378eb59c1",
+    "references/framework/index.md": "sha256:0799fa51d0e19df1cae8d63546314816dd2a3d4a8fef57919e6540f82d2ec80e",
+    "references/framework/inquiry.md": "sha256:db0d8355a37045c850abf147244fcc95bb9560ae55dd25a795f20a261c09e03f",
+    "references/framework/lenses.md": "sha256:15b047e16d6b8cf745a8f6cdee47c51e8607627a3c6a05679ec8b6bd1a7277ad",
+    "references/framework/mechanisms.md": "sha256:b03f353da0cd4316a9a893099ca964c5b5ed4d83973da942c6abcc9d47a28a21",
+    "references/voice/architecture.md": "sha256:2bb454a941da647de1f63f2dd4162e03771510c5c0fe2e57b6d734f029c72352",
+    "references/voice/index.md": "sha256:61f3b76e7895e5184beea07786165cdebfb600c8f07e50334c2cc326eac73d4d",
+    "references/voice/stance.md": "sha256:8bc79cacf4fe02d850eaf4f829a1ba97a0b2e09356e76db887458da22022aad6",
+    "references/voice/texture.md": "sha256:25d515a4622d909a98e9e43e1f9bbfd9c9e693402cbce8c1b402da6d67a88a27"
+  },
+  "revision": null,
+  "hashes": null,
+  "gates": {
+    "package": "passed",
+    "source": "passed",
+    "machine_recognition": "not_run"
+  },
+  "package_checks": {
+    "structure_revision": 2,
+    "layout": "discovery",
+    "strict": false,
+    "checks": [
+      {
+        "check": "S9",
+        "level": "error",
+        "ok": true,
+        "detail": "reconstruction scope and host boundaries present; editorial responsibilities require source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "S1",
+        "level": "error",
+        "ok": true,
+        "detail": "one discoverable skill exists under .agents/skills/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S2",
+        "level": "error",
+        "ok": true,
+        "detail": "SKILL.md exists at the selected runtime root",
+        "effective_level": "error"
+      },
+      {
+        "check": "S3",
+        "level": "error",
+        "ok": true,
+        "detail": "fixed indexes present",
+        "effective_level": "error"
+      },
+      {
+        "check": "S4",
+        "level": "error",
+        "ok": true,
+        "detail": "transworld-identity/provenance.md present outside .agents/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S5",
+        "level": "error",
+        "ok": true,
+        "detail": "no ledger files under references/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S6",
+        "level": "warn",
+        "ok": true,
+        "detail": "fixed framework and voice files",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C1",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter has name and description",
+        "effective_level": "error"
+      },
+      {
+        "check": "C1b",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter name matches .agents/skills directory",
+        "effective_level": "error"
+      },
+      {
+        "check": "C2",
+        "level": "error",
+        "ok": true,
+        "detail": "description is non-empty and runtime-facing",
+        "effective_level": "error"
+      },
+      {
+        "check": "C3",
+        "level": "warn",
+        "ok": true,
+        "detail": "skipped: no --headings file supplied (subject-language cores need supplied anchors)",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C4",
+        "level": "error",
+        "ok": true,
+        "detail": "no banned implementation strings in core",
+        "effective_level": "error"
+      },
+      {
+        "check": "S7",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime/evaluation separation",
+        "effective_level": "error"
+      },
+      {
+        "check": "S8",
+        "level": "error",
+        "ok": true,
+        "detail": "no detected raw books or local paths",
+        "effective_level": "error"
+      },
+      {
+        "check": "C5",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime links and disk agree",
+        "effective_level": "error"
+      },
+      {
+        "check": "Q1",
+        "level": "error",
+        "ok": true,
+        "detail": "Works inspected 184 (full 184, partial 0) | contributing 158 | fixed depth files 7. Structural trace only. Meaning, speaker and reading accuracy require editorial review.",
+        "effective_level": "error"
+      },
+      {
+        "check": "L1",
+        "level": "warn",
+        "ok": true,
+        "detail": "no second-person or bare-English-imperative lines found",
+        "effective_level": "warn"
+      },
+      {
+        "check": "L2",
+        "level": "error",
+        "ok": true,
+        "detail": "provenance records the build contract and source/editorial lineage; content requires source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "L3",
+        "level": "error",
+        "ok": true,
+        "detail": "optional episode material uses the active source record",
+        "effective_level": "error"
+      },
+      {
+        "check": "X1",
+        "level": "error",
+        "ok": true,
+        "detail": "references contain no numeric composite/probe score pattern",
+        "effective_level": "error"
+      }
+    ],
+    "question_map": {
+      "mode": "fixed",
+      "inspected": 184,
+      "full": 184,
+      "partial": 0,
+      "contributing": 158,
+      "modules": 7
+    },
+    "size_counter": "token_count.py heuristic, defaults, whole files",
+    "size_advisories": [
+      {
+        "file": "SKILL.md",
+        "tokens_est": 7286.97,
+        "review_point": 5000
+      },
+      {
+        "file": "references/framework/decisions.md",
+        "tokens_est": 24791.87,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/inquiry.md",
+        "tokens_est": 37109.13,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/lenses.md",
+        "tokens_est": 20075.73,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/mechanisms.md",
+        "tokens_est": 32525.6,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/architecture.md",
+        "tokens_est": 30190.33,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/stance.md",
+        "tokens_est": 20385.8,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/texture.md",
+        "tokens_est": 18834.7,
+        "review_point": 10000
+      }
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "verdict": "PASS",
+    "load_estimates": {
+      "standing_tokens_est": 13371.67
+    }
+  },
+  "source_review": {
+    "kind": "source_note",
+    "summary": "All 184 entries reach their surviving ends, including 27 earlier readings. Rechecked Cato on selling elderly slaves and leaving the horse, Caius and the dagger, and the friction between two duties to a friend. Differences among speakers and translations remain visible. Greek parallels were checked selectively. Broken works, uncertain attributions and conflicting accounts remain so.",
+    "reviewer": "Edition editor",
+    "limitations": [],
+    "inputs": {
+      "SKILL.md": "sha256:4388d90be6a862cdd839a4ac76cd4073bbb5e34f2dce864abd3734c36da3d7af",
+      "references/framework/decisions.md": "sha256:0a41808439758ba4d9de41abef7546f5fb40044c9316ac96107c0c2abef305a6",
+      "references/framework/index.md": "sha256:8e6c052a65bfe68c96996af0fbada9997afc4451b4b98b9531be7c220cff8611",
+      "references/framework/inquiry.md": "sha256:0d4301db1ff4c32a67b0c8f17995ba5362e89609017be9f2766eb3337bdfd92e",
+      "references/framework/lenses.md": "sha256:bd3bf23c1e39ea0928abec1651ea2a26c632df42eb4c6332f4235eadb40e1498",
+      "references/framework/mechanisms.md": "sha256:9effe68ef3f1614577638fc1ea90974ab11a0b98914760c03854c4d3a5e2b5c0",
+      "references/voice/architecture.md": "sha256:c5c53f565a4020f19f73c38f0125d8d3f9da51a9645907aa36ce91738f9594c7",
+      "references/voice/index.md": "sha256:30cf334b3e2a6eca6aff12b6ae51c6481b3324d8d2745b4dfbb6786f5af25f5e",
+      "references/voice/stance.md": "sha256:e7a76faa5604e80727fe3c0d3145a09c62a5bff3f7c1f6c718a1c2983d1d94c5",
+      "references/voice/texture.md": "sha256:b74a5c44ba48e2438e75cef395e551b4b69f533c8537369db495d8dda2e839c6",
+      "transworld-identity/scope.md": "sha256:d6c096a191524f515e9ccb876be8fd5e3d3b7e44df2f1c41d8289b5539225c84",
+      "transworld-identity/provenance.md": "sha256:d6f9f5fe1c64a50924899b585913ebaeb4a842443e3bf5f86370ec5b61bd52a0",
+      "transworld-identity/question-map.json": "sha256:92c748ec89fcb739185d6cba774cb19126ff98bec22a5fe325e34ea929d4f7d0"
+    },
+    "note_hash": "sha256:4d23653dbb6762b61f9a0caeafb5325b3edad61697c8cfcab215741a08656e3d"
+  },
+  "recognition": {
+    "outcome": "not_run",
+    "judges": []
+  },
+  "assessment_records": {},
+  "assessment_errors": [],
+  "budget": {},
+  "research": {
+    "assessed": false,
+    "outcome": "not_run"
+  },
+  "claim": "Package intact. The editor records source support within the stated scope.",
+  "limitations": [
+    "This edition records editorial support. Any previous trials remain historical, with their original inputs."
+  ]
+}

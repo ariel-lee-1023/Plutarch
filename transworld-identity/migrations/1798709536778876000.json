@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "status": "migrated",
+  "baseline": {
+    "runtime_files": {
+      "SKILL.md": "sha256:d64acd5ed91fe09e79a8dd8340c38d0508e65febaeaefebf2423659c990be7bb",
+      "references/catalogue-boundaries.md": "sha256:97cd7c1ca680deb091ae04af6010a72ed474a84de057220cda41d54461344ce4",
+      "references/clusters/aetiological.md": "sha256:e19843aae9bed5339a16e2e9273e24e0d0dcb75241b4eb0aa3efd7cfcfc08316",
+      "references/clusters/allegorical.md": "sha256:dc606b2bb531f14a7ce524b3c985c7c086c54872d51703927514c56668fa1343",
+      "references/clusters/criterial.md": "sha256:db44662d855fe35d6f212fa84062ae585e96cf062921bbe524c26a211e312907",
+      "references/clusters/dialectical.md": "sha256:db5bcf451684492e7c60887d72a01354a9136832740bcf5068254176fefba676",
+      "references/clusters/exemplary.md": "sha256:9dfe8a557d46152e0020e5d034cf3e76944cbe60656a3dc8c843365b5ab4eba9",
+      "references/clusters/practical-syllogism.md": "sha256:c33d415b4c53ed0cab9380480a6b23cf7dc0eab783d999333ffad6c031063928",
+      "references/clusters/refutative.md": "sha256:1983dbb249438d32c3a1e055451423f2a88d59081c00be8e3d4f197aa773deeb",
+      "references/frameworks.md": "sha256:a8626b79b99101b27fb153bc061f71eaf0da9f725d19a440662590dd24b77f8b",
+      "references/voice.md": "sha256:6888ed8a396c2f8ff4da5453268df3a9017630010ac1b793ae7b5c5db0e6217b"
+    },
+    "runtime_layout": ".",
+    "evaluation_record": null,
+    "revision": null,
+    "working_tree": null
+  },
+  "files": {
+    "episodic.md": "1b9126804c4eaf8fabb6cae987914b5ce8b175a550c4f07f324ab1284dfb6521",
+    "provenance.md": "9a52a64e040abe5ac4aabacebad40009be069af5bc88e9e2b16fbc4550d25a98",
+    "skill-readme-alignment-2026-10-31.json": "b05fb08a2979750843a1fe505d00ef9cb638b5362984c22cfd8f5fe7a0a2fc5b"
+  },
+  "relocation": {
+    "fidelity-ledger/": "transworld-identity/"
+  },
+  "active_files_updated": [
+    "README.md"
+  ],
+  "operational_updates": [],
+  "model_calls": 0,
+  "assessment": "Historical outcomes retain original inputs; no new acceptance inferred."
+}

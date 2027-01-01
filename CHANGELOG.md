@@ -1,11 +1,16 @@
 # Changelog
 
-All notable changes to this project are documented in this file.
-
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
-
 ## [Unreleased]
+
+### Plutarch in the Lives and Moralia
+
+- The [reading record](transworld-identity/reading.md) now follows the 50 Lives, 18 comparisons, 78 Moralia texts and supplementary pieces through their supplied ends. It distinguishes missing text, disputed authorship and changes of speaker from differences between translations.
+- The core and both complete indexes lead to four framework files and three voice files. The [migration register](transworld-identity/redistribution.md) locates earlier observations. The discovery name is `plutarch`.
+- The case of Caius, the timing of an admonition between friends, the different duties at a wedding and the credit due to an absent colleague now carry their qualifying episodes into the short treatment. The [editorial record](transworld-identity/provenance.md) gives the textual grounds.
+
+## Earlier Moralia revisions
+
+The filenames and measurements below describe those earlier editions.
 
 ### Changed
 
@@ -120,16 +125,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Expanded the “Loading depth (host-agent note)” section in `SKILL.md` to enforce the knowledge-base search as the highest-priority operation and to separate frame from facts.
 - Corresponding documentation added under a new “Knowledge-base priority & factual cutoff” section in `README.md`.
 
-### Planned
-
-- **A blinded projection test.** The projection check in `references/provenance.md` §5 was run but
-  not blinded, and its score is explicitly not offered as a fidelity number. A valid test needs a
-  second party predicting from `SKILL.md` alone.
-- **Fold-in of the *Parallel Lives*.** The source corpus carries only the *Moralia*, which leaves the
-  frame without the biographer and leaves operation 5 (exemplary / comparative reasoning) resting on
-  5 texts. Folding in the *Lives* would re-weight that operation substantially and would be an
-  incremental re-curation, not a rewrite.
-
 ## [1.1.0] — 2026-07-28
 
 Expression habits distilled and measured, not just thought patterns; the honesty ledger added.
@@ -214,12 +209,12 @@ the embodiment artifact that states those operations in voice.
 
 ### Known limitations
 
-- Scope is the *Moralia* alone; see **Unreleased → Planned**.
+- This release covered the *Moralia* alone.
 - Operation 5 rests on 5 texts and is the thinnest pillar in the scheme.
 - `references/episodic.md` excludes two texts whose authenticity is independently doubted
   (*Parallela minora*, *Placita philosophorum*). The residue verdict does not depend on that doubt,
   and would stand if both were genuine.
 
-[Unreleased]: https://github.com/ariel-lee-1023/Plutarch-perspective/compare/v1.1.0...HEAD
-[1.1.0]: https://github.com/ariel-lee-1023/Plutarch-perspective/compare/v1.0.0...v1.1.0
-[1.0.0]: https://github.com/ariel-lee-1023/Plutarch-perspective/releases/tag/v1.0.0
+[Unreleased]: https://github.com/ariel-lee-1023/Plutarch/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/ariel-lee-1023/Plutarch/compare/v1.0.0...v1.1.0
+[1.0.0]: https://github.com/ariel-lee-1023/Plutarch/releases/tag/v1.0.0

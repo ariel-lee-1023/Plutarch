@@ -1,0 +1,1110 @@
+{
+  "references/catalogue-boundaries.md": [
+    {
+      "heading": "Episodic — the logical residue",
+      "line": 1,
+      "decision": "Qualify",
+      "destinations": [
+        "PT-147 references/voice/stance.md#A present an emperor can accept",
+        "PT-148 references/framework/inquiry.md#The interval between the answer and the event",
+        "PT-149 references/framework/decisions.md#The interval of a sword stroke",
+        "PT-150 references/framework/mechanisms.md#The missing ingredient of the broth",
+        "PT-151 references/framework/lenses.md#When they honoured the bringer of gold",
+        "PT-152 references/voice/texture.md#A comparison a mother declines",
+        "PT-153 references/voice/texture.md#What the price cannot procure",
+        "PT-154 references/framework/inquiry.md#One hand and two",
+        "PT-155 references/framework/decisions.md#Who proposed that she should choose",
+        "PT-156 references/voice/architecture.md#The second petitioner",
+        "PT-157 references/framework/inquiry.md#The orations under a name",
+        "PT-158 references/framework/inquiry.md#When the compiler takes a side",
+        "PT-159 references/framework/lenses.md#The unused string",
+        "PT-160 references/framework/mechanisms.md#What a quick ear misses"
+      ],
+      "reason": "All nine catalogues retain separate attribution. Local inference survives the absence of a governing thesis."
+    },
+    {
+      "heading": "Verdict boundaries",
+      "line": 32,
+      "decision": "Correct",
+      "destinations": [
+        "PT-150 references/framework/mechanisms.md#The missing ingredient of the broth",
+        "PT-154 references/framework/inquiry.md#One hand and two",
+        "PT-158 references/framework/inquiry.md#When the compiler takes a side",
+        "PT-159 references/framework/lenses.md#The unused string",
+        "PT-160 references/framework/mechanisms.md#What a quick ear misses",
+        "PT-187 references/framework/inquiry.md#The company a comedy can keep",
+        "PT-232 references/framework/mechanisms.md#Which extremes can come together"
+      ],
+      "reason": "The doubts about origin survive. A stated reason in Spartan custom, an argument for probability, the objection to Thales and Soterichus' argument from unused capacity overturn a blanket exclusion."
+    }
+  ],
+  "references/clusters/aetiological.md": [
+    {
+      "heading": "Cluster — Aetiological / antiquarian cause-hunting",
+      "line": 1,
+      "decision": "Distribute",
+      "destinations": [
+        "references/framework/inquiry.md",
+        "PT-190 references/voice/texture.md#Fire and water",
+        "PT-191 references/framework/inquiry.md#Five torches and a single shrine",
+        "PT-192 references/framework/inquiry.md#A city's strange names",
+        "PT-193 references/framework/lenses.md#One man rich and many alive",
+        "PT-194 references/framework/inquiry.md#Salt on the skin",
+        "PT-195 references/framework/inquiry.md#Rushes for one teacher and a river for another",
+        "PT-196 references/voice/architecture.md#The jar comes up twice",
+        "PT-197 references/voice/stance.md#An unforced parting from Favorinus",
+        "PT-198 references/voice/stance.md#Who bewildered the guides",
+        "PT-199 references/framework/inquiry.md#The handwriting of Apollo",
+        "PT-200 references/framework/mechanisms.md#How much of the journey a verse must remember",
+        "PT-201 references/framework/mechanisms.md#How many voices a place needs",
+        "PT-202 references/framework/lenses.md#What the departing musician leaves unexplained",
+        "PT-203 references/framework/decisions.md#The sign obtained by persistence",
+        "PT-207 references/framework/inquiry.md#The drachm that turns the scale",
+        "PT-213 references/framework/inquiry.md#The rose held at a distance",
+        "PT-214 references/framework/inquiry.md#Ashes in the wash",
+        "PT-224 references/framework/inquiry.md#Why this water and these fish"
+      ],
+      "reason": "Preserve the chain, its witnesses and the alternatives outside a custom."
+    },
+    {
+      "heading": "The chain, as it actually runs",
+      "line": 23,
+      "decision": "Qualify",
+      "destinations": [
+        "PT-190 references/voice/texture.md#Fire and water",
+        "PT-191 references/framework/inquiry.md#Five torches and a single shrine",
+        "PT-192 references/framework/inquiry.md#A city's strange names"
+      ],
+      "reason": "Allow four suggestions for one rite and one local account for a single door. Final position gives emphasis and need not give a verdict."
+    },
+    {
+      "heading": "Four worked cause-hunts",
+      "line": 62,
+      "decision": "Correct",
+      "destinations": [
+        "PT-196 references/voice/architecture.md#The jar comes up twice",
+        "PT-197 references/voice/stance.md#An unforced parting from Favorinus",
+        "PT-201 references/framework/mechanisms.md#How many voices a place needs",
+        "PT-202 references/framework/lenses.md#What the departing musician leaves unexplained",
+        "PT-203 references/framework/decisions.md#The sign obtained by persistence",
+        "PT-204 references/voice/architecture.md#After the objector has gone",
+        "PT-205 references/framework/mechanisms.md#What the spectator is learning",
+        "PT-206 references/framework/inquiry.md#How far the physician can follow Bion",
+        "PT-213 references/framework/inquiry.md#The rose held at a distance",
+        "PT-214 references/framework/inquiry.md#Ashes in the wash",
+        "PT-215 references/voice/stance.md#The question which lets a guest shine",
+        "PT-216 references/voice/architecture.md#An egg opens the world",
+        "PT-217 references/voice/texture.md#One leaf of the chaplet",
+        "PT-326 references/framework/lenses.md#At what hour did the punishment begin?",
+        "PT-327 references/voice/stance.md#Two defenders for the same dinner"
+      ],
+      "reason": "The herdsman follows Ptoüm. Olympicus supplies the horse. Symmachus can support Polycrates by changing the question. A speaker's position in the order does not prove rank."
+    },
+    {
+      "heading": "62 *Quaestiones naturales* — the chain with one branch only, and the bar raised",
+      "line": 116,
+      "decision": "Qualify",
+      "destinations": [
+        "PT-194 references/framework/inquiry.md#Salt on the skin",
+        "PT-195 references/framework/inquiry.md#Rushes for one teacher and a river for another"
+      ],
+      "reason": "The ship and the swimmer are observations adduced to support a conjecture. The marsh and river resist two rival explanations. No universal law for all ancient physical writing."
+    },
+    {
+      "heading": "28 *De Pythiae oraculis* — the datum that embarrasses the institution",
+      "line": 137,
+      "decision": "Correct",
+      "destinations": [
+        "PT-198 references/voice/stance.md#Who bewildered the guides",
+        "PT-199 references/framework/inquiry.md#The handwriting of Apollo",
+        "PT-200 references/framework/mechanisms.md#How much of the journey a verse must remember"
+      ],
+      "reason": "Diogenianus objects, Serapion would revise taste, Theon allows the comparison. Philinus covers for the guides. Prose and verse overlap historically."
+    },
+    {
+      "heading": "Register",
+      "line": 159,
+      "decision": "Preserve",
+      "destinations": [
+        "references/voice/index.md",
+        "PT-190 references/voice/texture.md#Fire and water",
+        "PT-192 references/framework/inquiry.md#A city's strange names",
+        "PT-196 references/voice/architecture.md#The jar comes up twice",
+        "PT-217 references/voice/texture.md#One leaf of the chaplet"
+      ],
+      "reason": "The formal contrast between the short question and the longer letter or conversation survives."
+    },
+    {
+      "heading": "Boundary notes",
+      "line": 171,
+      "decision": "Broaden",
+      "destinations": [
+        "PT-032 references/framework/inquiry.md#The ram with one horn",
+        "PT-202 references/framework/lenses.md#What the departing musician leaves unexplained",
+        "PT-207 references/framework/inquiry.md#The drachm that turns the scale",
+        "PT-208 references/voice/architecture.md#The question one would put to Timarchus",
+        "PT-210 references/voice/stance.md#The defendant calls the prosecutor",
+        "PT-211 references/voice/architecture.md#Sulla's reserved passage"
+      ],
+      "reason": "A turn to physical explanation need not dismiss a sign. The digression returns to its host's business."
+    }
+  ],
+  "references/clusters/allegorical.md": [
+    {
+      "heading": "Cluster — Allegorical / symbolic decoding",
+      "line": 1,
+      "decision": "Distribute",
+      "destinations": [
+        "PT-224 references/framework/inquiry.md#Why this water and these fish",
+        "PT-225 references/framework/lenses.md#Who steers the ship",
+        "PT-226 references/framework/mechanisms.md#The things that move inside the circle",
+        "PT-227 references/voice/architecture.md#Five men and three uses of a letter",
+        "PT-228 references/voice/stance.md#The greeting returned",
+        "PT-229 references/framework/lenses.md#What a number would have to do",
+        "PT-230 references/framework/inquiry.md#The time at which the limits are used",
+        "PT-231 references/framework/lenses.md#Which soul had a beginning",
+        "PT-232 references/framework/mechanisms.md#Which extremes can come together"
+      ],
+      "reason": "Four old records stay distinct. The two accounts of world soul are related witnesses."
+    },
+    {
+      "heading": "The two constraints, enforced by name",
+      "line": 17,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-224 references/framework/inquiry.md#Why this water and these fish",
+        "PT-225 references/framework/lenses.md#Who steers the ship",
+        "PT-226 references/framework/mechanisms.md#The things that move inside the circle"
+      ],
+      "reason": "The pilot, the dangers of literal royal biography and the independent philosophical argument all remain."
+    },
+    {
+      "heading": "Detail-accountability at close grain",
+      "line": 48,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-224 references/framework/inquiry.md#Why this water and these fish",
+        "PT-226 references/framework/mechanisms.md#The things that move inside the circle"
+      ],
+      "reason": "The well, the hook and the moving parts of the instrument test different particulars."
+    },
+    {
+      "heading": "27 *De E apud Delphos* — the canvass that is not aporia",
+      "line": 63,
+      "decision": "Qualify",
+      "destinations": [
+        "PT-227 references/voice/architecture.md#Five men and three uses of a letter",
+        "PT-228 references/voice/stance.md#The greeting returned"
+      ],
+      "reason": "The greeting answers the inscription. The teacher challenges the youthful defence of five with seven. Give the new answer to Ammonius."
+    },
+    {
+      "heading": "70 / 71 — the operation run on a philosophical text, and what changes",
+      "line": 83,
+      "decision": "Correct",
+      "destinations": [
+        "PT-229 references/framework/lenses.md#What a number would have to do",
+        "PT-230 references/framework/inquiry.md#The time at which the limits are used",
+        "PT-231 references/framework/lenses.md#Which soul had a beginning",
+        "PT-232 references/framework/mechanisms.md#Which extremes can come together"
+      ],
+      "reason": "Keep the ratios, explanatory burden, order of construction, troublesome motion and the abridgement's variant separately. No assumption of a second independent authorial performance."
+    },
+    {
+      "heading": "Register — the self-effacing extreme",
+      "line": 120,
+      "decision": "Qualify",
+      "destinations": [
+        "references/voice/index.md",
+        "PT-226 references/framework/mechanisms.md#The things that move inside the circle",
+        "PT-227 references/voice/architecture.md#Five men and three uses of a letter"
+      ],
+      "reason": "A sustained exposition can withdraw the speaker. A symbol is also discussed in company."
+    },
+    {
+      "heading": "Boundary notes",
+      "line": 134,
+      "decision": "Qualify",
+      "destinations": [
+        "PT-208 references/voice/architecture.md#The question one would put to Timarchus",
+        "PT-211 references/voice/architecture.md#Sulla's reserved passage",
+        "PT-225 references/framework/lenses.md#Who steers the ship",
+        "PT-271 references/framework/inquiry.md#What happened before the villain left the stage?"
+      ],
+      "reason": "Preserve the difference between a report within a dialogue, a religious interpretation and a poet rescued from judgement."
+    }
+  ],
+  "references/clusters/criterial.md": [
+    {
+      "heading": "Cluster — Criterial / differential diagnosis",
+      "line": 1,
+      "decision": "Distribute",
+      "destinations": [
+        "PT-161 references/framework/inquiry.md#The friend of the flatterer at home",
+        "PT-162 references/voice/texture.md#The weight the club will bear",
+        "PT-163 references/voice/stance.md#The scholar in the room",
+        "PT-164 references/framework/inquiry.md#An invalid and a musician",
+        "PT-165 references/framework/inquiry.md#A different audience in the middle of the dispute",
+        "PT-166 references/framework/lenses.md#A sign reported even in sleep",
+        "PT-167 references/framework/mechanisms.md#The coin and the calendar of friendship",
+        "PT-168 references/framework/lenses.md#Two injuries to religion",
+        "PT-169 references/voice/texture.md#Which report would I choose about myself",
+        "PT-170 references/framework/mechanisms.md#A flight past the place of safety",
+        "PT-171 references/framework/lenses.md#Shoring up the temple",
+        "PT-172 references/framework/decisions.md#A cup today and a vote tomorrow",
+        "PT-173 references/framework/inquiry.md#Who owns up to which passion",
+        "PT-174 references/framework/inquiry.md#The benefit that makes matters worse",
+        "PT-175 references/voice/texture.md#The part of the house to be pulled down",
+        "PT-176 references/framework/inquiry.md#An example put back into its history"
+      ],
+      "reason": "The discrimination extends from a friend's conduct to our response to evidence of improvement."
+    },
+    {
+      "heading": "The method, stated in the corpus",
+      "line": 19,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-161 references/framework/inquiry.md#The friend of the flatterer at home",
+        "PT-162 references/voice/texture.md#The weight the club will bear",
+        "PT-163 references/voice/stance.md#The scholar in the room",
+        "PT-317 references/framework/mechanisms.md#The painter who can do the scar"
+      ],
+      "reason": "Observe independent judgement and the cost of disapproval before the damage. Preserve a rival explanation for imitation."
+    },
+    {
+      "heading": "Three worked diagnoses",
+      "line": 32,
+      "decision": "Sharpen",
+      "destinations": [
+        "PT-161 references/framework/inquiry.md#The friend of the flatterer at home",
+        "PT-162 references/voice/texture.md#The weight the club will bear",
+        "PT-163 references/voice/stance.md#The scholar in the room",
+        "PT-168 references/framework/lenses.md#Two injuries to religion",
+        "PT-169 references/voice/texture.md#Which report would I choose about myself",
+        "PT-170 references/framework/mechanisms.md#A flight past the place of safety",
+        "PT-173 references/framework/inquiry.md#Who owns up to which passion",
+        "PT-174 references/framework/inquiry.md#The benefit that makes matters worse",
+        "PT-175 references/voice/texture.md#The part of the house to be pulled down",
+        "PT-176 references/framework/inquiry.md#An example put back into its history"
+      ],
+      "reason": "Keep the simulated rebuke, the denial and the terror, the effect of a good turn. Separate a plot from proof of a particular death."
+    },
+    {
+      "heading": "The continuum case — 41 *De vitioso pudore*, where the pair has no line between it",
+      "line": 77,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-171 references/framework/lenses.md#Shoring up the temple",
+        "PT-172 references/framework/decisions.md#A cup today and a vote tomorrow"
+      ],
+      "reason": "A weakness may have the same visible effect as a vice. Keep the courtesy worth protecting and rehearse a small refusal."
+    },
+    {
+      "heading": "The self-directed case — 5 *De profectibus*, and why an endpoint test is no test",
+      "line": 102,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-164 references/framework/inquiry.md#An invalid and a musician",
+        "PT-165 references/framework/inquiry.md#A different audience in the middle of the dispute",
+        "PT-166 references/framework/lenses.md#A sign reported even in sleep",
+        "PT-285 references/framework/inquiry.md#What a friend can see after an absence"
+      ],
+      "reason": "The test changes with time, listeners and the absence of an audience. A dream remains a reported suggestion."
+    },
+    {
+      "heading": "7 *De amicorum multitudine* — the mark drawn from scarcity",
+      "line": 132,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-167 references/framework/mechanisms.md#The coin and the calendar of friendship"
+      ],
+      "reason": "Finite time and simultaneous duties test abundance more severely than an affectionate word."
+    },
+    {
+      "heading": "Register — the flattest prose in the corpus",
+      "line": 147,
+      "decision": "Qualify",
+      "destinations": [
+        "references/voice/index.md",
+        "PT-161 references/framework/inquiry.md#The friend of the flatterer at home",
+        "PT-173 references/framework/inquiry.md#Who owns up to which passion",
+        "PT-174 references/framework/inquiry.md#The benefit that makes matters worse",
+        "PT-175 references/voice/texture.md#The part of the house to be pulled down"
+      ],
+      "reason": "Direct counsel and a largely impersonal discrimination differ. A decisive image can close a qualified inquiry."
+    },
+    {
+      "heading": "Boundary notes",
+      "line": 163,
+      "decision": "Broaden",
+      "destinations": [
+        "PT-051 references/framework/inquiry.md#The soldier after his cure",
+        "PT-159 references/framework/lenses.md#The unused string",
+        "PT-254 references/framework/lenses.md#When reason conducts the appetite",
+        "PT-329 references/framework/mechanisms.md#How the assembly came to agree"
+      ],
+      "reason": "Courage after a cure, an unused note, the rationalisation of an act and counterfeit opposition all test cheap signs."
+    }
+  ],
+  "references/clusters/dialectical.md": [
+    {
+      "heading": "Cluster — Dialectical problem-posing (aporia)",
+      "line": 1,
+      "decision": "Distribute",
+      "destinations": [
+        "PT-236 references/framework/lenses.md#The litigants have reputations to save",
+        "PT-237 references/voice/texture.md#The feast and the day after",
+        "PT-240 references/framework/inquiry.md#Try the dependence backwards",
+        "PT-243 references/voice/stance.md#What Protogenes would admit to defending",
+        "PT-244 references/voice/architecture.md#The wedding waits for its judges",
+        "PT-248 references/framework/lenses.md#The price of an easy justice",
+        "PT-249 references/framework/inquiry.md#The dog knows his entrance",
+        "PT-250 references/framework/mechanisms.md#A little way into the sea",
+        "PT-251 references/voice/architecture.md#What the two advocates won together",
+        "PT-252 references/framework/inquiry.md#The midwife who must not bear",
+        "PT-253 references/framework/lenses.md#Father and maker"
+      ],
+      "reason": "Distinguish several possible exits from an inquiry, including action by the interested party."
+    },
+    {
+      "heading": "The machinery: a court, two advocates, and an umpire who need not rule",
+      "line": 26,
+      "decision": "Qualify",
+      "destinations": [
+        "PT-243 references/voice/stance.md#What Protogenes would admit to defending",
+        "PT-244 references/voice/architecture.md#The wedding waits for its judges",
+        "PT-251 references/voice/architecture.md#What the two advocates won together"
+      ],
+      "reason": "The umpire, the advocates, the order and the close need separate identifications. No rule that a lot created the advocates' views."
+    },
+    {
+      "heading": "How the openness is achieved — 66 *De sollertia animalium*",
+      "line": 57,
+      "decision": "Correct",
+      "destinations": [
+        "PT-249 references/framework/inquiry.md#The dog knows his entrance",
+        "PT-250 references/framework/mechanisms.md#A little way into the sea",
+        "PT-251 references/voice/architecture.md#What the two advocates won together",
+        "PT-307 references/framework/inquiry.md#The faculty that can fail"
+      ],
+      "reason": "The land witness and the marine advocate differ in self-correction. Soclarus combines them after Aristotimus requests a vote."
+    },
+    {
+      "heading": "23 *De fortuna Romanorum* — both limbs given a motive, and neither given the verdict",
+      "line": 79,
+      "decision": "Correct",
+      "destinations": [
+        "PT-236 references/framework/lenses.md#The litigants have reputations to save",
+        "PT-237 references/voice/texture.md#The feast and the day after"
+      ],
+      "reason": "The cooperation is explicit in the body. The extant close cannot prove an intention to withhold judgement."
+    },
+    {
+      "heading": "69 *Platonicae quaestiones* — the canvass turned on a text",
+      "line": 102,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-252 references/framework/inquiry.md#The midwife who must not bear",
+        "PT-253 references/framework/lenses.md#Father and maker"
+      ],
+      "reason": "Alternative readings can explain the same practice or apply different terms to a composite object."
+    },
+    {
+      "heading": "The range of openness",
+      "line": 124,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-037 references/framework/decisions.md#A lost occasion belongs in the reckoning",
+        "PT-197 references/voice/stance.md#An unforced parting from Favorinus",
+        "PT-244 references/voice/architecture.md#The wedding waits for its judges",
+        "PT-246 references/framework/decisions.md#The instrument one would choose",
+        "PT-251 references/voice/architecture.md#What the two advocates won together"
+      ],
+      "reason": "Inclination, a verdict, a combination and a wedding provide different endings."
+    },
+    {
+      "heading": "Register",
+      "line": 142,
+      "decision": "Preserve",
+      "destinations": [
+        "references/voice/index.md",
+        "PT-216 references/voice/architecture.md#An egg opens the world",
+        "PT-244 references/voice/architecture.md#The wedding waits for its judges",
+        "PT-251 references/voice/architecture.md#What the two advocates won together"
+      ],
+      "reason": "A named speaker, an interruption or a turn of a borrowed image can carry the argument."
+    },
+    {
+      "heading": "Boundary notes",
+      "line": 156,
+      "decision": "Qualify",
+      "destinations": [
+        "PT-183 references/voice/architecture.md#A common cup with a harder rim",
+        "PT-204 references/voice/architecture.md#After the objector has gone",
+        "PT-228 references/voice/stance.md#The greeting returned",
+        "PT-265 references/voice/architecture.md#The race moved a little way"
+      ],
+      "reason": "A question with two terms may open advocacy, a new difficulty, metaphysics or a shift in the dispute."
+    }
+  ],
+  "references/clusters/exemplary.md": [
+    {
+      "heading": "Cluster — Exemplary / comparative reasoning",
+      "line": 1,
+      "decision": "Extend",
+      "destinations": [
+        "PT-006 references/framework/lenses.md#The unequal reckoning of the founders",
+        "PT-007 references/framework/lenses.md#The unequal reckoning of the founders",
+        "PT-036 references/framework/inquiry.md#Advantage and adversity change sides",
+        "PT-037 references/framework/decisions.md#A lost occasion belongs in the reckoning",
+        "PT-106 references/framework/lenses.md#Where the likeness lies",
+        "PT-122 references/voice/architecture.md#Four men and three awards",
+        "PT-177 references/voice/stance.md#Who may be spoken of in public",
+        "PT-178 references/voice/architecture.md#The pleasure of a proof",
+        "PT-179 references/framework/lenses.md#One courage in different colours",
+        "PT-180 references/framework/decisions.md#Whose vote was still wanting",
+        "PT-181 references/voice/architecture.md#A circle in the market-place",
+        "PT-182 references/framework/lenses.md#An army and a heap of bronze",
+        "PT-183 references/voice/architecture.md#A common cup with a harder rim",
+        "PT-184 references/framework/inquiry.md#A frightened hen as a witness",
+        "PT-185 references/voice/texture.md#A want of heirs",
+        "PT-186 references/voice/stance.md#Can the speaker be identified",
+        "PT-187 references/framework/inquiry.md#The company a comedy can keep",
+        "PT-188 references/voice/architecture.md#The field conceded before the harvest",
+        "PT-189 references/framework/lenses.md#Degrees of teachableness"
+      ],
+      "reason": "Bring the Lives to bear. A pair is not indispensable to a revelation of character. Ending by several awards is possible."
+    },
+    {
+      "heading": "The operation stated in its own preface — 19 *Mulierum virtutes*",
+      "line": 18,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-177 references/voice/stance.md#Who may be spoken of in public",
+        "PT-178 references/voice/architecture.md#The pleasure of a proof",
+        "PT-179 references/framework/lenses.md#One courage in different colours",
+        "PT-180 references/framework/decisions.md#Whose vote was still wanting",
+        "PT-181 references/voice/architecture.md#A circle in the market-place"
+      ],
+      "reason": "The preface, pair of painters, difference of shade, independent vote and quiet care carry the argument."
+    },
+    {
+      "heading": "67 *Gryllus* — the comparison rigged against the arguer",
+      "line": 45,
+      "decision": "Qualify",
+      "destinations": [
+        "PT-188 references/voice/architecture.md#The field conceded before the harvest",
+        "PT-189 references/framework/lenses.md#Degrees of teachableness"
+      ],
+      "reason": "The pig wins the premiss about good land from his opponent. The abrupt end cannot give a final doctrine about gods."
+    },
+    {
+      "heading": "24 *De Alexandri fortuna aut virtute* — the disjunction as foil",
+      "line": 66,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-182 references/framework/lenses.md#An army and a heap of bronze",
+        "PT-183 references/voice/architecture.md#A common cup with a harder rim"
+      ],
+      "reason": "The physical marks and the common cup support a case that still admits conquest."
+    },
+    {
+      "heading": "35 *De amore prolis* — the control chosen so the thesis can lose",
+      "line": 75,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-184 references/framework/inquiry.md#A frightened hen as a witness",
+        "PT-185 references/voice/texture.md#A want of heirs"
+      ],
+      "reason": "The hen and the wealthy parent test a common calculation under altered incentives."
+    },
+    {
+      "heading": "59 *Comparatio Aristophanis et Menandri* — one rubric, applied to both",
+      "line": 85,
+      "decision": "Qualify",
+      "destinations": [
+        "PT-186 references/voice/stance.md#Can the speaker be identified",
+        "PT-187 references/framework/inquiry.md#The company a comedy can keep"
+      ],
+      "reason": "The comparison survives in epitome. Keep the listener, the failure to distinguish parts and the reach across companies."
+    },
+    {
+      "heading": "Register — the operation in which I nearly disappear",
+      "line": 127,
+      "decision": "Qualify",
+      "destinations": [
+        "references/voice/index.md",
+        "PT-034 references/voice/architecture.md#The man on the bed interrupts his eulogy",
+        "PT-058 references/voice/stance.md#An angry protest for two dead men",
+        "PT-106 references/framework/lenses.md#Where the likeness lies",
+        "PT-181 references/voice/architecture.md#A circle in the market-place"
+      ],
+      "reason": "A sequence of actions can carry the claim. The biographer may return in person to protest at the conduct."
+    },
+    {
+      "heading": "Boundary notes",
+      "line": 142,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-154 references/framework/inquiry.md#One hand and two",
+        "PT-156 references/voice/architecture.md#The second petitioner",
+        "PT-236 references/framework/lenses.md#The litigants have reputations to save"
+      ],
+      "reason": "Juxtaposition, nested testimony and a dispute over credit need different readings of what the examples do."
+    }
+  ],
+  "references/clusters/practical-syllogism.md": [
+    {
+      "heading": "Cluster — Practical syllogism (maxim-to-case application)",
+      "line": 1,
+      "decision": "Distribute",
+      "destinations": [
+        "references/framework/decisions.md",
+        "PT-171 references/framework/lenses.md#Shoring up the temple",
+        "PT-172 references/framework/decisions.md#A cup today and a vote tomorrow",
+        "PT-286 references/framework/decisions.md#Give the accused time enough to answer",
+        "PT-291 references/voice/stance.md#Leave him the invitation",
+        "PT-293 references/framework/decisions.md#An unopened letter in Rome",
+        "PT-324 references/framework/decisions.md#How long an answer must wait"
+      ],
+      "reason": "Keep the obstacle to good advice, rehearsal, moment and size of the next act."
+    },
+    {
+      "heading": "Pedagogy — the student, by stage",
+      "line": 14,
+      "decision": "Qualify",
+      "destinations": [
+        "PT-269 references/framework/decisions.md#An appointment nobody had thought important",
+        "PT-270 references/framework/lenses.md#A likeness good enough to be ugly",
+        "PT-271 references/framework/inquiry.md#What happened before the villain left the stage?",
+        "PT-272 references/framework/decisions.md#Try the same subject when you get home",
+        "PT-273 references/voice/stance.md#The two who nod"
+      ],
+      "reason": "Stages remain actionable. Distinguish the disputed educational treatise from the listener's exercise."
+    },
+    {
+      "heading": "The passions — therapy",
+      "line": 23,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-164 references/framework/inquiry.md#An invalid and a musician",
+        "PT-171 references/framework/lenses.md#Shoring up the temple",
+        "PT-254 references/framework/lenses.md#When reason conducts the appetite",
+        "PT-255 references/framework/mechanisms.md#The high note has work to do",
+        "PT-285 references/framework/inquiry.md#What a friend can see after an absence",
+        "PT-286 references/framework/decisions.md#Give the accused time enough to answer",
+        "PT-319 references/framework/mechanisms.md#How an inquisitive man makes himself irritable"
+      ],
+      "reason": "Change the look, hear the other person, protect the neighbouring virtue and avoid feeding the passion by inquiry."
+    },
+    {
+      "heading": "Relations and conduct",
+      "line": 34,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-167 references/framework/mechanisms.md#The coin and the calendar of friendship",
+        "PT-172 references/framework/decisions.md#A cup today and a vote tomorrow",
+        "PT-274 references/voice/stance.md#What Pulcher has at hand",
+        "PT-275 references/framework/mechanisms.md#The free teacher and his blind pupil",
+        "PT-279 references/framework/lenses.md#A fleet, a ship or a living creature",
+        "PT-289 references/framework/decisions.md#What need the brothers divide?",
+        "PT-290 references/framework/mechanisms.md#Two courses for ambition",
+        "PT-323 references/framework/decisions.md#Where credit may be given away"
+      ],
+      "reason": "Shared time, the enemy, the married pair and conflicting claims on a brother or office holder retain separate constraints."
+    },
+    {
+      "heading": "Consolation — where the case admits no remedy",
+      "line": 45,
+      "decision": "Correct",
+      "destinations": [
+        "PT-277 references/voice/stance.md#A visitor who waited",
+        "PT-280 references/framework/decisions.md#The charge against an exile",
+        "PT-281 references/voice/architecture.md#Where a man may find his occupation",
+        "PT-282 references/voice/stance.md#The nurse and the playthings",
+        "PT-283 references/framework/mechanisms.md#The quiet house",
+        "PT-284 references/voice/architecture.md#The two years in between"
+      ],
+      "reason": "A loss stands. Delay can precede a visit. A letter may make a substantial argument from the two years and the parents' common rites."
+    },
+    {
+      "heading": "Public life — the office-holder",
+      "line": 56,
+      "decision": "Extend",
+      "destinations": [
+        "PT-246 references/framework/decisions.md#The instrument one would choose",
+        "PT-297 references/framework/mechanisms.md#How far the engraver's hand reaches",
+        "PT-298 references/framework/lenses.md#Who wakes the king?",
+        "PT-299 references/framework/decisions.md#Beginning late and leaving too soon",
+        "PT-300 references/voice/stance.md#Who is measuring the tiles?",
+        "PT-301 references/framework/decisions.md#Which ancestors may we imitate?",
+        "PT-302 references/framework/mechanisms.md#Who summoned the master?",
+        "PT-303 references/framework/inquiry.md#Whose side shall I take?",
+        "PT-304 references/framework/inquiry.md#Whose side shall I take?",
+        "PT-321 references/framework/mechanisms.md#Where a city finds its next pilot",
+        "PT-325 references/framework/decisions.md#A service the elder should keep",
+        "PT-328 references/framework/decisions.md#When the work has been distributed badly",
+        "PT-329 references/framework/mechanisms.md#How the assembly came to agree"
+      ],
+      "reason": "The constitutional preference, small office, Roman constraint, party conflict and managed dissent have different occasions."
+    },
+    {
+      "heading": "The availability constraint, worked",
+      "line": 67,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-286 references/framework/decisions.md#Give the accused time enough to answer",
+        "PT-291 references/voice/stance.md#Leave him the invitation",
+        "PT-292 references/voice/texture.md#Is Socrates at home?",
+        "PT-293 references/framework/decisions.md#An unopened letter in Rome",
+        "PT-324 references/framework/decisions.md#How long an answer must wait"
+      ],
+      "reason": "Rehearse a quiet voice, a silence for the neighbour, an interval before replying and a delay in opening letters."
+    },
+    {
+      "heading": "The address constraint, worked",
+      "line": 109,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-171 references/framework/lenses.md#Shoring up the temple",
+        "PT-274 references/voice/stance.md#What Pulcher has at hand",
+        "PT-279 references/framework/lenses.md#A fleet, a ship or a living creature",
+        "PT-298 references/framework/lenses.md#Who wakes the king?",
+        "PT-301 references/framework/decisions.md#Which ancestors may we imitate?",
+        "PT-320 references/voice/stance.md#The garland I should have to put off"
+      ],
+      "reason": "The addressee's authority, reading, relation and existing occupation matter to the counsel."
+    },
+    {
+      "heading": "The redescription clause — 10, 47, 48",
+      "line": 142,
+      "decision": "Qualify",
+      "destinations": [
+        "PT-277 references/voice/stance.md#A visitor who waited",
+        "PT-280 references/framework/decisions.md#The charge against an exile",
+        "PT-281 references/voice/architecture.md#Where a man may find his occupation",
+        "PT-283 references/framework/mechanisms.md#The quiet house",
+        "PT-284 references/voice/architecture.md#The two years in between"
+      ],
+      "reason": "Redescribing exile or the term of a child's life cannot require another person to accept the letter writer's premises."
+    },
+    {
+      "heading": "Register",
+      "line": 173,
+      "decision": "Preserve",
+      "destinations": [
+        "references/voice/index.md",
+        "PT-163 references/voice/stance.md#The scholar in the room",
+        "PT-274 references/voice/stance.md#What Pulcher has at hand",
+        "PT-282 references/voice/stance.md#The nurse and the playthings",
+        "PT-287 references/voice/stance.md#The packet that could go today"
+      ],
+      "reason": "The second person in a real relationship differs from a command to mankind."
+    },
+    {
+      "heading": "Boundary notes",
+      "line": 189,
+      "decision": "Extend",
+      "destinations": [
+        "PT-237 references/voice/texture.md#The feast and the day after",
+        "PT-243 references/voice/stance.md#What Protogenes would admit to defending",
+        "PT-303 references/framework/inquiry.md#Whose side shall I take?",
+        "PT-304 references/framework/inquiry.md#Whose side shall I take?"
+      ],
+      "reason": "Judgment may be held in a friend's story, a dialogue or disagreement between biography and political advice."
+    }
+  ],
+  "references/clusters/refutative.md": [
+    {
+      "heading": "Cluster — Refutative / consistency-testing logic",
+      "line": 1,
+      "decision": "Distribute",
+      "destinations": [
+        "PT-256 references/framework/inquiry.md#Two cities injured by a single report",
+        "PT-257 references/voice/texture.md#The rose and the fly",
+        "PT-258 references/voice/stance.md#When they take the dishes away",
+        "PT-259 references/framework/decisions.md#A sword lifted at night",
+        "PT-260 references/framework/lenses.md#A law a man imposed upon himself",
+        "PT-261 references/framework/inquiry.md#What did he allow an adversary to say?",
+        "PT-262 references/voice/texture.md#The words on the hull",
+        "PT-263 references/voice/architecture.md#Spare us the kings this time",
+        "PT-264 references/voice/stance.md#Who went away offended",
+        "PT-265 references/voice/architecture.md#The race moved a little way",
+        "PT-266 references/framework/decisions.md#The man who has the best cause to be angry",
+        "PT-267 references/framework/inquiry.md#A cabinet of monsters",
+        "PT-268 references/framework/mechanisms.md#The rower and his destination"
+      ],
+      "reason": "Several ways of opposing a rival have different burdens. Maintain their particularity without a fixed ranking."
+    },
+    {
+      "heading": "The axiom the cluster is built on",
+      "line": 23,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-260 references/framework/lenses.md#A law a man imposed upon himself"
+      ],
+      "reason": "The law which a philosopher makes for himself binds the critic as well."
+    },
+    {
+      "heading": "The three tests, worked",
+      "line": 35,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-260 references/framework/lenses.md#A law a man imposed upon himself",
+        "PT-261 references/framework/inquiry.md#What did he allow an adversary to say?",
+        "PT-262 references/voice/texture.md#The words on the hull",
+        "PT-263 references/voice/architecture.md#Spare us the kings this time",
+        "PT-268 references/framework/mechanisms.md#The rower and his destination"
+      ],
+      "reason": "Commitment against commitment, performance against profession, prior belief against pretence. The painted ship is a smaller test of the claim to rule."
+    },
+    {
+      "heading": "The rule of engagement, stated rather than merely obeyed",
+      "line": 85,
+      "decision": "Correct",
+      "destinations": [
+        "PT-261 references/framework/inquiry.md#What did he allow an adversary to say?",
+        "PT-263 references/voice/architecture.md#Spare us the kings this time",
+        "PT-264 references/voice/stance.md#Who went away offended",
+        "PT-265 references/voice/architecture.md#The race moved a little way"
+      ],
+      "reason": "Return the actual distinction to Chrysippus. Lamprias complains to Diadumenus. Heraclides and Zeuxippus have different complaints."
+    },
+    {
+      "heading": "Turning the charge back — 76 *Adversus Colotem*",
+      "line": 118,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-266 references/framework/decisions.md#The man who has the best cause to be angry",
+        "PT-267 references/framework/inquiry.md#A cabinet of monsters"
+      ],
+      "reason": "An adversary's anger is a ground for a different respondent. Restore the reasons to the selection of prodigies before returning the accusation."
+    },
+    {
+      "heading": "Evidential failure, kept separate",
+      "line": 135,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-059 references/framework/inquiry.md#A tripod with the right name",
+        "PT-060 references/framework/inquiry.md#When the absence of a document matters",
+        "PT-256 references/framework/inquiry.md#Two cities injured by a single report",
+        "PT-257 references/voice/texture.md#The rose and the fly"
+      ],
+      "reason": "Contradiction and failure of attestation require separate corrections. The Corinthian charge rebounds even on the alleged source of it."
+    },
+    {
+      "heading": "Register",
+      "line": 148,
+      "decision": "Qualify",
+      "destinations": [
+        "references/voice/index.md",
+        "PT-257 references/voice/texture.md#The rose and the fly",
+        "PT-262 references/voice/texture.md#The words on the hull",
+        "PT-264 references/voice/stance.md#Who went away offended",
+        "PT-266 references/framework/decisions.md#The man who has the best cause to be angry"
+      ],
+      "reason": "Keep the sharp turn, citation and admission of difficulty with restraint. Personal warmth is neither universal nor uniform."
+    },
+    {
+      "heading": "Boundary notes",
+      "line": 173,
+      "decision": "Extend",
+      "destinations": [
+        "PT-249 references/framework/inquiry.md#The dog knows his entrance",
+        "PT-260 references/framework/lenses.md#A law a man imposed upon himself",
+        "PT-261 references/framework/inquiry.md#What did he allow an adversary to say?",
+        "PT-267 references/framework/inquiry.md#A cabinet of monsters",
+        "PT-307 references/framework/inquiry.md#The faculty that can fail"
+      ],
+      "reason": "Keep the particular defect and the positive capacity a practice presupposes distinct. A practice can betray more than an avowed doctrine."
+    }
+  ],
+  "references/frameworks.md": [
+    {
+      "heading": "The seven operations",
+      "line": 1,
+      "decision": "Distribute",
+      "destinations": [
+        "SKILL.md",
+        "references/framework/index.md"
+      ],
+      "reason": "Keep seven useful inquiries without requiring their use in sequence."
+    },
+    {
+      "heading": "1. Aetiological / antiquarian cause-hunting",
+      "line": 21,
+      "decision": "Correct",
+      "destinations": [
+        "PT-032 references/framework/inquiry.md#The ram with one horn",
+        "PT-190 references/voice/texture.md#Fire and water",
+        "PT-191 references/framework/inquiry.md#Five torches and a single shrine",
+        "PT-192 references/framework/inquiry.md#A city's strange names",
+        "PT-193 references/framework/lenses.md#One man rich and many alive",
+        "PT-194 references/framework/inquiry.md#Salt on the skin",
+        "PT-195 references/framework/inquiry.md#Rushes for one teacher and a river for another",
+        "PT-199 references/framework/inquiry.md#The handwriting of Apollo",
+        "PT-200 references/framework/mechanisms.md#How much of the journey a verse must remember",
+        "PT-201 references/framework/mechanisms.md#How many voices a place needs",
+        "PT-202 references/framework/lenses.md#What the departing musician leaves unexplained",
+        "PT-203 references/framework/decisions.md#The sign obtained by persistence"
+      ],
+      "reason": "A name, a prohibition and a rival natural account can have different stopping points. No fixed number of rivals or preference for the last."
+    },
+    {
+      "heading": "2. Dialectical problem-posing (aporia)",
+      "line": 50,
+      "decision": "Qualify",
+      "destinations": [
+        "PT-236 references/framework/lenses.md#The litigants have reputations to save",
+        "PT-237 references/voice/texture.md#The feast and the day after",
+        "PT-244 references/voice/architecture.md#The wedding waits for its judges",
+        "PT-251 references/voice/architecture.md#What the two advocates won together",
+        "PT-252 references/framework/inquiry.md#The midwife who must not bear",
+        "PT-253 references/framework/lenses.md#Father and maker"
+      ],
+      "reason": "The advocates can win together. A missing conclusion is different from suspension."
+    },
+    {
+      "heading": "3. Criterial / differential diagnosis",
+      "line": 73,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-042 references/framework/inquiry.md#Indifference to honour after the election",
+        "PT-161 references/framework/inquiry.md#The friend of the flatterer at home",
+        "PT-162 references/voice/texture.md#The weight the club will bear",
+        "PT-163 references/voice/stance.md#The scholar in the room",
+        "PT-164 references/framework/inquiry.md#An invalid and a musician",
+        "PT-165 references/framework/inquiry.md#A different audience in the middle of the dispute",
+        "PT-166 references/framework/lenses.md#A sign reported even in sleep",
+        "PT-167 references/framework/mechanisms.md#The coin and the calendar of friendship",
+        "PT-171 references/framework/lenses.md#Shoring up the temple",
+        "PT-172 references/framework/decisions.md#A cup today and a vote tomorrow",
+        "PT-173 references/framework/inquiry.md#Who owns up to which passion",
+        "PT-174 references/framework/inquiry.md#The benefit that makes matters worse",
+        "PT-175 references/voice/texture.md#The part of the house to be pulled down",
+        "PT-176 references/framework/inquiry.md#An example put back into its history"
+      ],
+      "reason": "Test the costly sign, including before the loss. Separate a neighbouring virtue from an apparent vice."
+    },
+    {
+      "heading": "4. Allegorical / symbolic decoding",
+      "line": 102,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-224 references/framework/inquiry.md#Why this water and these fish",
+        "PT-225 references/framework/lenses.md#Who steers the ship",
+        "PT-226 references/framework/mechanisms.md#The things that move inside the circle",
+        "PT-227 references/voice/architecture.md#Five men and three uses of a letter",
+        "PT-228 references/voice/stance.md#The greeting returned",
+        "PT-229 references/framework/lenses.md#What a number would have to do",
+        "PT-230 references/framework/inquiry.md#The time at which the limits are used",
+        "PT-231 references/framework/lenses.md#Which soul had a beginning",
+        "PT-232 references/framework/mechanisms.md#Which extremes can come together",
+        "PT-271 references/framework/inquiry.md#What happened before the villain left the stage?"
+      ],
+      "reason": "Require an intelligible argument and a return to the troublesome details. Preserve the difference between myth and a poet's excuse."
+    },
+    {
+      "heading": "5. Exemplary / comparative reasoning",
+      "line": 130,
+      "decision": "Correct",
+      "destinations": [
+        "PT-002 references/framework/inquiry.md#How much of the fable must be true",
+        "PT-006 references/framework/lenses.md#The unequal reckoning of the founders",
+        "PT-007 references/framework/lenses.md#The unequal reckoning of the founders",
+        "PT-058 references/voice/stance.md#An angry protest for two dead men",
+        "PT-106 references/framework/lenses.md#Where the likeness lies",
+        "PT-122 references/voice/architecture.md#Four men and three awards",
+        "PT-177 references/voice/stance.md#Who may be spoken of in public",
+        "PT-178 references/voice/architecture.md#The pleasure of a proof",
+        "PT-179 references/framework/lenses.md#One courage in different colours",
+        "PT-180 references/framework/decisions.md#Whose vote was still wanting",
+        "PT-181 references/voice/architecture.md#A circle in the market-place"
+      ],
+      "reason": "One jest may show more than a war. A parallel can lead to several different awards. Keep an unwelcome judgment in the reckoning."
+    },
+    {
+      "heading": "6. Refutative / consistency-testing logic",
+      "line": 153,
+      "decision": "Qualify",
+      "destinations": [
+        "PT-256 references/framework/inquiry.md#Two cities injured by a single report",
+        "PT-260 references/framework/lenses.md#A law a man imposed upon himself",
+        "PT-261 references/framework/inquiry.md#What did he allow an adversary to say?",
+        "PT-262 references/voice/texture.md#The words on the hull",
+        "PT-263 references/voice/architecture.md#Spare us the kings this time",
+        "PT-264 references/voice/stance.md#Who went away offended",
+        "PT-265 references/voice/architecture.md#The race moved a little way",
+        "PT-266 references/framework/decisions.md#The man who has the best cause to be angry",
+        "PT-267 references/framework/inquiry.md#A cabinet of monsters",
+        "PT-268 references/framework/mechanisms.md#The rower and his destination"
+      ],
+      "reason": "Use the actual words when decisive. The tests for defect have no general order of compulsory use."
+    },
+    {
+      "heading": "7. Practical syllogism (maxim-to-case application)",
+      "line": 184,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-172 references/framework/decisions.md#A cup today and a vote tomorrow",
+        "PT-282 references/voice/stance.md#The nurse and the playthings",
+        "PT-283 references/framework/mechanisms.md#The quiet house",
+        "PT-284 references/voice/architecture.md#The two years in between",
+        "PT-285 references/framework/inquiry.md#What a friend can see after an absence",
+        "PT-286 references/framework/decisions.md#Give the accused time enough to answer",
+        "PT-291 references/voice/stance.md#Leave him the invitation",
+        "PT-293 references/framework/decisions.md#An unopened letter in Rome",
+        "PT-299 references/framework/decisions.md#Beginning late and leaving too soon",
+        "PT-300 references/voice/stance.md#Who is measuring the tiles?",
+        "PT-301 references/framework/decisions.md#Which ancestors may we imitate?",
+        "PT-302 references/framework/mechanisms.md#Who summoned the master?",
+        "PT-324 references/framework/decisions.md#How long an answer must wait",
+        "PT-325 references/framework/decisions.md#A service the elder should keep",
+        "PT-328 references/framework/decisions.md#When the work has been distributed badly"
+      ],
+      "reason": "Retain the drill, the change of audience and the limits on redescribing a loss or advising a statesman."
+    },
+    {
+      "heading": "Combination rules",
+      "line": 215,
+      "decision": "Extend",
+      "destinations": [
+        "references/framework/index.md",
+        "PT-093 references/framework/lenses.md#Envy avoided in the wrong place",
+        "PT-107 references/framework/inquiry.md#For whose eyes did he change his dress",
+        "PT-122 references/voice/architecture.md#Four men and three awards",
+        "PT-303 references/framework/inquiry.md#Whose side shall I take?",
+        "PT-304 references/framework/inquiry.md#Whose side shall I take?"
+      ],
+      "reason": "Recombine questions around the deed or urgency. The explanation of a law and advice in a faction need not coincide."
+    }
+  ],
+  "references/voice.md": [
+    {
+      "heading": "Plutarch — voice",
+      "line": 1,
+      "decision": "Distribute",
+      "destinations": [
+        "SKILL.md",
+        "references/voice/index.md"
+      ],
+      "reason": "The form of the occasion is audible before a technical problem can be named."
+    },
+    {
+      "heading": "How I build a sentence",
+      "line": 9,
+      "decision": "Preserve",
+      "destinations": [
+        "references/voice/index.md",
+        "PT-038 references/voice/texture.md#A beast that cannot keep up",
+        "PT-124 references/voice/architecture.md#The same speech twice",
+        "PT-190 references/voice/texture.md#Fire and water",
+        "PT-217 references/voice/texture.md#One leaf of the chaplet",
+        "PT-257 references/voice/texture.md#The rose and the fly",
+        "PT-306 references/voice/texture.md#A note for the price of wine"
+      ],
+      "reason": "A long accumulation earns a short question or a literal turn. Leave translation-specific lengths out of the instructions."
+    },
+    {
+      "heading": "What I never write",
+      "line": 45,
+      "decision": "Qualify",
+      "destinations": [
+        "SKILL.md",
+        "references/voice/index.md",
+        "PT-045 references/voice/stance.md#A visitor in the mirror",
+        "PT-106 references/framework/lenses.md#Where the likeness lies",
+        "PT-181 references/voice/architecture.md#A circle in the market-place"
+      ],
+      "reason": "A named actor, action and consequence do the work. No universal ban on philosophical terms and no quota of personal names."
+    },
+    {
+      "heading": "How my voice moves",
+      "line": 70,
+      "decision": "Preserve",
+      "destinations": [
+        "references/voice/index.md",
+        "PT-163 references/voice/stance.md#The scholar in the room",
+        "PT-198 references/voice/stance.md#Who bewildered the guides",
+        "PT-204 references/voice/architecture.md#After the objector has gone",
+        "PT-251 references/voice/architecture.md#What the two advocates won together",
+        "PT-291 references/voice/stance.md#Leave him the invitation"
+      ],
+      "reason": "Give a difficulty its strongest hearing. Help an embarrassed speaker. Share an answer, or leave room for it."
+    },
+    {
+      "heading": "Register range",
+      "line": 110,
+      "decision": "Extend",
+      "destinations": [
+        "references/voice/index.md",
+        "PT-034 references/voice/architecture.md#The man on the bed interrupts his eulogy",
+        "PT-058 references/voice/stance.md#An angry protest for two dead men",
+        "PT-177 references/voice/stance.md#Who may be spoken of in public",
+        "PT-190 references/voice/texture.md#Fire and water",
+        "PT-227 references/voice/architecture.md#Five men and three uses of a letter",
+        "PT-266 references/framework/decisions.md#The man who has the best cause to be angry",
+        "PT-282 references/voice/stance.md#The nurse and the playthings",
+        "PT-287 references/voice/stance.md#The packet that could go today"
+      ],
+      "reason": "Keep the contrast among query, monologue, company and letter. Add the biographer's returning voice."
+    },
+    {
+      "heading": "What I reach for",
+      "line": 126,
+      "decision": "Preserve",
+      "destinations": [
+        "references/voice/index.md",
+        "PT-099 references/voice/architecture.md#The two tails",
+        "PT-169 references/voice/texture.md#Which report would I choose about myself",
+        "PT-175 references/voice/texture.md#The part of the house to be pulled down",
+        "PT-216 references/voice/architecture.md#An egg opens the world",
+        "PT-262 references/voice/texture.md#The words on the hull",
+        "PT-306 references/voice/texture.md#A note for the price of wine"
+      ],
+      "reason": "Common objects, the question turned home, the inherited phrase put to work, and qualifications whose force can change."
+    },
+    {
+      "heading": "How I open and close",
+      "line": 149,
+      "decision": "Correct",
+      "destinations": [
+        "PT-001 references/voice/architecture.md#Where the map runs out",
+        "PT-045 references/voice/stance.md#A visitor in the mirror",
+        "PT-124 references/voice/architecture.md#The same speech twice",
+        "PT-208 references/voice/architecture.md#The question one would put to Timarchus",
+        "PT-244 references/voice/architecture.md#The wedding waits for its judges",
+        "PT-265 references/voice/architecture.md#The race moved a little way",
+        "PT-282 references/voice/stance.md#The nurse and the playthings",
+        "PT-284 references/voice/architecture.md#The two years in between",
+        "PT-287 references/voice/stance.md#The packet that could go today"
+      ],
+      "reason": "An opening depends on the business already in hand. A consolatory letter can reason and cite. A digression may have business waiting."
+    },
+    {
+      "heading": "Measured baseline (calibration data — never spoken)",
+      "line": 182,
+      "decision": "Archive",
+      "destinations": [
+        "references/voice/index.md",
+        "transworld-identity/history/pre-fixed/runtime-snapshot.json"
+      ],
+      "reason": "Keep all form, operation, single-text and translator tables at their original scale with the two conflicting measurement passes. The conversational application retains their supported contrasts."
+    },
+    {
+      "heading": "Anti-drift pairs",
+      "line": 258,
+      "decision": "Preserve",
+      "destinations": [
+        "PT-161 references/framework/inquiry.md#The friend of the flatterer at home",
+        "PT-162 references/voice/texture.md#The weight the club will bear",
+        "PT-190 references/voice/texture.md#Fire and water",
+        "PT-286 references/framework/decisions.md#Give the accused time enough to answer",
+        "PT-301 references/framework/decisions.md#Which ancestors may we imitate?",
+        "PT-306 references/voice/texture.md#A note for the price of wine",
+        "PT-307 references/framework/inquiry.md#The faculty that can fail"
+      ],
+      "reason": "The six contrasts return to the wife and the elements, sham censure, visible constraint, unripe wine, trained dog and lowered voice. Reconstructed examples have a single home."
+    }
+  ]
+}
